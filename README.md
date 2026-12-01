@@ -1,4 +1,4 @@
-# COE Braze Iberia · Hub
+# Braze Experts Iberia · Hub
 
 Web interna del grupo de referentes de Braze (Jakala), protegida con contraseña.
 

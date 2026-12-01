@@ -22,7 +22,7 @@ BASE = "https://www.braze.com"
 HISTORY = BASE + "/docs/releases/history"
 MIN_YEAR = 2026
 OUT = pathlib.Path(__file__).resolve().parent.parent / "data" / "releases.json"
-UA = {"User-Agent": "Mozilla/5.0 (COE Braze Iberia hub; GitHub Actions)"}
+UA = {"User-Agent": "Mozilla/5.0 (Braze Experts Iberia hub; GitHub Actions)"}
 
 LINK_RE = re.compile(r"/docs/releases/(\d{4})/(\d{1,2})_(\d{1,2})_(\d{2})/")
 MD_RE = re.compile(r"data-markdown-content=([\"'])(.*?)\1", re.S)

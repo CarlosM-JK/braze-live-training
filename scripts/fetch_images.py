@@ -25,7 +25,7 @@ def official(url):
 
 def og_image(url):
     req = urllib.request.Request(url, headers={
-        "User-Agent": "Mozilla/5.0 (COE Braze Iberia hub; +https://github.com)",
+        "User-Agent": "Mozilla/5.0 (Braze Experts Iberia hub; +https://github.com)",
         "Accept": "text/html"})
     with urllib.request.urlopen(req, timeout=20) as r:
         page = r.read(600_000).decode("utf-8", "replace")

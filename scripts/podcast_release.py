@@ -3,7 +3,7 @@
 
 1. Busca en data/releases.json las releases (desde PRIMERA) sin pódcast, de la más reciente a la más antigua.
 2. Monta la ficha en Markdown (data/podcasts/ficha-AAAA-MM-DD.md) con sus novedades,
-   las valoraciones del grupo (data/releases_notas.json) y el contexto del COE.
+   las valoraciones del grupo (data/releases_notas.json) y el contexto del grupo.
 3. Con notebooklm-py (librería NO oficial): crea un cuaderno, sube la ficha, genera el
    resumen de audio con scripts/podcast_instrucciones.txt y descarga el audio a
    assets/podcasts/release-AAAA-MM-DD.m4a.
@@ -56,7 +56,7 @@ def ficha(rel, notas):
             secciones.append(it["section"])
     n_ga = sum(1 for i in items if i.get("label") == "ga")
     out = [
-        f"# Release de Braze del {fecha_larga(rel['date'])}: ficha para el pódcast del COE Braze Iberia",
+        f"# Release de Braze del {fecha_larga(rel['date'])}: ficha para el pódcast de Braze Experts Iberia",
         "",
         f"> Fuente: release notes oficiales de Braze, {rel['url']}",
         "> Audiencia: consultores de Marketing Automation de Jakala que trabajan con Braze en proyectos de cliente.",
@@ -83,7 +83,7 @@ def ficha(rel, notas):
                 if n.get("responsable"): extra.append(f"Responsable de su explotación: {n['responsable']}.")
                 if n.get("comentario"): extra.append(f"Comentario: {n['comentario']}")
                 if extra:
-                    out += ["Valoración del COE: " + " ".join(extra), ""]
+                    out += ["Valoración de Braze Experts Iberia: " + " ".join(extra), ""]
     if sdk:
         out += ["## SDK (solo para equipos técnicos)", "",
                 "Hay actualizaciones de SDK. Basta con mencionarlas y recomendar revisar los changelogs "
@@ -151,7 +151,7 @@ def generar(rel, notas, index, solo_ficha):
     if solo_ficha:
         return False
 
-    nb = find_id(nlm("create", f"Braze release {rel['date']} · COE Braze Iberia"))
+    nb = find_id(nlm("create", f"Braze release {rel['date']} · Braze Experts Iberia"))
     src = find_id(nlm("source", "add", str(fpath), "--type", "file", "--title", f"Release {rel['date']}", "-n", nb), ("source_id", "id"))
     nlm("source", "wait", src, "-n", nb, "--timeout", "300")
     try:  # segunda fuente: la página oficial con el texto completo (opcional)

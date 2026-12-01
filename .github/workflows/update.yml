@@ -107,7 +107,7 @@ jobs:
             --short \
             --remember 30 \
             --template ../scripts/staticrypt_template.html \
-            --template-title "COE Braze Iberia" \
+            --template-title "Braze Experts Iberia" \
             --template-instructions "Introduce la contraseña del grupo · Enter the group password" \
             --template-placeholder "Contraseña / Password" \
             --template-button "Entrar / Enter" \

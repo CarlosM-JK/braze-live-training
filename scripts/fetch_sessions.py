@@ -27,7 +27,7 @@ def main() -> int:
     }
     url = f"{ENDPOINT}?{urllib.parse.urlencode(params)}"
     req = urllib.request.Request(url, headers={
-        "User-Agent": "Mozilla/5.0 (braze-live-training calendar; GitHub Actions)",
+        "User-Agent": "Mozilla/5.0 (experts-live-training calendar; GitHub Actions)",
         "Accept": "application/json",
     })
     try:

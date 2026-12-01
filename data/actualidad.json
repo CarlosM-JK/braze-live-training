@@ -1,7 +1,26 @@
 {
  "_ayuda": "Actualidad Braze. Lo prepara Claude cada semana. noticias: cat = producto | casos | mercado | eventos | corporativo. salesforce.items: status = anunciado | rumoreado | disponible | analisis. hitos: state = done | next | todo. Deja image vacío: el robot busca la imagen oficial de la fuente (solo braze.com y salesforce.com). source: nombre corto y neutro de la fuente (Braze Blog, Business Wire, Salesforce, CIO.com…).",
- "updated": "2026-11-25",
+ "updated": "2026-12-01",
  "noticias": [
+  {
+   "date": "2026-11-30",
+   "cat": "casos",
+   "source": "Financial News",
+   "url": "https://en.fnnews.com/news/202611301239342906",
+   "image": "",
+   "title": {
+    "es": "Naver amplía Braze a Mapas, Viajes y KREAM de la mano de CJ OliveNetworks",
+    "en": "Naver extends Braze to Map, Travel and KREAM with CJ OliveNetworks",
+    "fr": "Naver étend Braze à Map, Travel et KREAM avec CJ OliveNetworks",
+    "it": "Naver estende Braze a Map, Travel e KREAM con CJ OliveNetworks"
+   },
+   "why": {
+    "es": "Retail y marketplace: CRM por etapa de compra, cupones de instalación y gamificación (ruleta, check-in) en push, in-app y SMS; patrón reutilizable para superapps y e-commerce.",
+    "en": "Retail and marketplaces: purchase-stage CRM, app-install coupons and gamification (roulette, check-ins) across push, in-app and SMS; a reusable pattern for super-apps and e-commerce.",
+    "fr": "Retail et marketplaces : CRM par étape d'achat, coupons d'installation et gamification (roue, check-in) en push, in-app et SMS ; un modèle réutilisable pour super-apps et e-commerce.",
+    "it": "Retail e marketplace: CRM per fase d'acquisto, coupon di installazione e gamification (ruota, check-in) su push, in-app e SMS; schema riutilizzabile per super-app ed e-commerce."
+   }
+  },
   {
    "date": "2026-11-23",
    "cat": "eventos",
@@ -182,7 +201,7 @@
    },
    {
     "state": "next",
-    "date": "",
+    "date": "2027-01-12",
     "title": {
      "es": "Aprobación de los accionistas de Braze",
      "en": "Braze shareholder approval",
@@ -190,10 +209,10 @@
      "it": "Approvazione degli azionisti di Braze"
     },
     "note": {
-     "es": "Proxy preliminar presentado el 20 nov 2026 · junta sin fecha",
-     "en": "Preliminary proxy filed 20 Nov 2026 · meeting date TBD",
-     "fr": "Circulaire préliminaire déposée le 20 nov. 2026 · date d'assemblée à fixer",
-     "it": "Proxy preliminare depositata il 20 nov 2026 · data assemblea da definire"
+     "es": "Proxy definitivo 30 nov 2026 · junta virtual 12 ene 2027",
+     "en": "Definitive proxy 30 Nov 2026 · virtual meeting 12 Jan 2027",
+     "fr": "Circulaire définitive 30 nov. 2026 · assemblée virtuelle 12 janv. 2027",
+     "it": "Proxy definitiva 30 nov 2026 · assemblea virtuale 12 gen 2027"
     }
    },
    {
@@ -230,6 +249,25 @@
    }
   ],
   "items": [
+   {
+    "date": "2026-11-30",
+    "status": "anunciado",
+    "source": "SEC (Braze)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1676238/000114036126045933/ny20084397x2_defm14a.htm",
+    "image": "",
+    "title": {
+     "es": "Braze fija para el 12 de enero de 2027 la votación de los accionistas",
+     "en": "Braze sets 12 January 2027 shareholder vote",
+     "fr": "Braze fixe au 12 janvier 2027 le vote des actionnaires",
+     "it": "Braze fissa al 12 gennaio 2027 il voto degli azionisti"
+    },
+    "text": {
+     "es": "Proxy definitivo presentado el 30/11: junta virtual el 12/01/2027, fecha de registro 2/12/2026. Se necesita mayoría de acciones Clase A. Siguen pendientes las autorizaciones regulatorias.",
+     "en": "Definitive proxy filed 30 Nov: virtual meeting on 12 Jan 2027, record date 2 Dec 2026. A majority of Class A shares is required. Regulatory clearances still pending.",
+     "fr": "Circulaire définitive déposée le 30/11 : assemblée virtuelle le 12/01/2027, date d'enregistrement le 2/12/2026. Majorité des actions de classe A requise. Autorisations réglementaires toujours en attente.",
+     "it": "Proxy definitiva depositata il 30/11: assemblea virtuale il 12/01/2027, record date 2/12/2026. Serve la maggioranza delle azioni di Classe A. Autorizzazioni regolamentari ancora in sospeso."
+    }
+   },
    {
     "date": "2026-11-20",
     "status": "anunciado",

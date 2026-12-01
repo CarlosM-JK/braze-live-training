@@ -1,6 +1,6 @@
 """Monta la web en la carpeta _site antes de cifrarla.
 
-- Copia las páginas (portada, sesiones/ y releases/) y la carpeta assets/.
+- Copia las páginas (home del hub y apartado braze/ con sesiones, releases y actualidad) y la carpeta assets/.
 - Inserta los datos (sesiones, releases, valoraciones del grupo y observatorio) dentro de
   cada página que los usa, para que queden cifrados junto con la página y no se publiquen sueltos.
 Lo ejecuta GitHub Actions (.github/workflows/update.yml).
@@ -11,7 +11,13 @@ import shutil
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = ROOT / "_site"
-PAGES = ["index.html", "sesiones/index.html", "releases/index.html", "actualidad/index.html"]
+PAGES = [
+    "index.html",
+    "braze/index.html",
+    "braze/sesiones/index.html",
+    "braze/releases/index.html",
+    "braze/actualidad/index.html",
+]
 DATA = {
     "/*__SESSIONS__*/null": "sessions.json",
     "/*__RELEASES__*/null": "releases.json",

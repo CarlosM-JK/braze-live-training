@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Sesiones Braze Live Training · Braze Experts Iberia</title>
-<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="icon" type="image/png" href="../../assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -212,7 +212,7 @@ footer .meta{display:flex;flex-direction:column;gap:4px;max-width:70ch}
 
 <nav class="topnav" aria-label="Cabecera">
   <div class="container">
-    <div class="brand"><a href="../" class="home-link" data-i18n-title="home"><img src="../assets/jakala-logo-full.png" alt="JAKALA"></a><i class="sep"></i><span>Braze Experts Iberia</span></div>
+    <div class="brand"><a href="../../" class="home-link" data-i18n-title="home"><img src="../../assets/jakala-logo-full.png" alt="JAKALA"></a><i class="sep"></i><span>Braze Experts Iberia</span></div>
     <div class="secnav"><a class="back" href="../"><span aria-hidden="true">←</span> <span data-i18n="home"></span></a>
       <nav class="sections" aria-label="Secciones"><a href="./" aria-current="page" data-i18n="nav1"></a><a href="../releases/" data-i18n="nav2"></a><a href="../actualidad/" data-i18n="nav3"></a></nav></div>
     <div class="langs" role="group" aria-label="Idioma / Language">
@@ -282,7 +282,7 @@ footer .meta{display:flex;flex-direction:column;gap:4px;max-width:70ch}
 
 <footer>
   <div class="container">
-    <img src="../assets/jakala-logo-white.png" alt="JAKALA">
+    <img src="../../assets/jakala-logo-white.png" alt="JAKALA">
     <div class="meta">
       <span id="srcLine"></span>
       <span data-i18n-html="source"></span>
@@ -619,7 +619,7 @@ document.getElementById("tabMonth").onclick=()=>setView("month");
 
 applyStatic();
 const INLINE = /*__SESSIONS__*/null;
-(INLINE ? Promise.resolve(INLINE) : fetch("../data/sessions.json",{cache:"no-store"}).then(r=>{ if(!r.ok) throw new Error(r.status); return r.json(); }))
+(INLINE ? Promise.resolve(INLINE) : fetch("../../data/sessions.json",{cache:"no-store"}).then(r=>{ if(!r.ok) throw new Error(r.status); return r.json(); }))
   .then(j=>{ EVENTS = build(j.events||[]); UPDATED = new Date(j.updated); LOADED = true; renderAll(); })
   .catch(()=>{ FAILED = true; renderAll(); });
 </script>

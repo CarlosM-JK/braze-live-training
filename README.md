@@ -1,18 +1,20 @@
-# Braze Experts Iberia · Hub
+# Experts Iberia · Hub
 
-Web interna del grupo de referentes de Braze (Jakala), protegida con contraseña.
+Web interna de los grupos de referentes de Marketing Automation de Jakala, protegida con contraseña.
 
-- **Portada** (`index.html`): presentación del hub con Chroco, próximas sesiones en horario ES, las últimas releases y Actualidad Braze.
-- **Actualidad** (`actualidad/index.html`): noticias sobre Braze seleccionadas cada semana, con filtros por categoría, y el seguimiento de la compra por Salesforce.
-- **Sesiones** (`sesiones/index.html`): calendario de las sesiones en directo de [Braze Learning](https://learning.braze.com/calendar) en hora de Madrid.
-- **Releases** (`releases/index.html`): lanzamientos de Braze desde 2026 en una cronología con índice por meses; cada lanzamiento se despliega y muestra sus novedades en pestañas por sección, con la valoración del grupo. La portada muestra los cuatro últimos.
+- **Home** (`index.html`): elige herramienta. Braze está activa; Adobe y Salesforce, «Próximamente». Logos oficiales en `assets/logos/`.
+- **Braze · Portada** (`braze/index.html`): apartado del grupo Braze Experts Iberia con Chroco, próximas sesiones en horario ES, las últimas releases y Actualidad Braze.
+- **Actualidad** (`braze/actualidad/index.html`): noticias sobre Braze seleccionadas cada semana, con filtros por categoría, y el seguimiento de la compra por Salesforce.
+- **Sesiones** (`braze/sesiones/index.html`): calendario de las sesiones en directo de [Braze Learning](https://learning.braze.com/calendar) en hora de Madrid.
+- **Releases** (`braze/releases/index.html`): lanzamientos de Braze desde 2026 en una cronología con índice por meses; cada lanzamiento se despliega y muestra sus novedades en pestañas por sección, con la valoración del grupo. La portada muestra los cuatro últimos.
 
 ## Cómo funciona
 
 | Archivo | Qué hace |
 |---|---|
-| `index.html`, `sesiones/index.html` | Las páginas (diseño y textos en ES/EN/FR/IT). |
-| `assets/` | Logos de Jakala y las tres poses de Chroco. |
+| `index.html`, `braze/…/index.html` | Las páginas (diseño y textos en ES/EN/FR/IT). |
+| `scripts/redirects/` | Redirigen las direcciones antiguas (`/sesiones/`, `/releases/`, `/actualidad/`) a `/braze/…`. |
+| `assets/` | Logos de Jakala, logos de las herramientas (`logos/`) y las tres poses de Chroco. |
 | `data/sessions.json` | Sesiones de Braze Learning. Lo actualiza el robot. |
 | `data/releases.json` | Release notes de Braze desde 2026. Lo actualiza el robot. |
 | `data/releases_notas.json` | Valoración del grupo por funcionalidad (casos de uso, si la tenemos, si pedirla, responsable). Se edita a mano. |

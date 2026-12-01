@@ -107,13 +107,17 @@ jobs:
             --short \
             --remember 30 \
             --template ../scripts/staticrypt_template.html \
-            --template-title "Braze Experts Iberia" \
+            --template-title "Experts Iberia" \
             --template-instructions "Introduce la contraseña del grupo · Enter the group password" \
             --template-placeholder "Contraseña / Password" \
             --template-button "Entrar / Enter" \
             --template-remember "Recordarme 30 días / Remember me" \
             --template-error "Contraseña incorrecta / Wrong password"
-          test -f ../_enc/_site/index.html && test -f ../_enc/_site/sesiones/index.html && test -f ../_enc/_site/releases/index.html && test -f ../_enc/_site/actualidad/index.html
+          test -f ../_enc/_site/index.html && test -f ../_enc/_site/braze/index.html && test -f ../_enc/_site/braze/sesiones/index.html && test -f ../_enc/_site/braze/releases/index.html && test -f ../_enc/_site/braze/actualidad/index.html
+
+      - name: Redirigir las direcciones antiguas (sesiones, releases, actualidad) a /braze/
+        # Páginas sin contenido, solo redirigen; se añaden sin cifrar para que los enlaces antiguos sigan funcionando
+        run: cp -r scripts/redirects/. _enc/_site/
 
       - uses: actions/configure-pages@v5
 

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Releases de Braze · Braze Experts Iberia</title>
-<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="icon" type="image/png" href="../../assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -121,7 +121,7 @@ footer img{height:18px;display:block}
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="../"><img src="../assets/jakala-logo-full.png" alt="JAKALA"><i></i><span>Braze Experts Iberia</span></a>
+    <a class="brand" href="../../"><img src="../../assets/jakala-logo-full.png" alt="JAKALA"><i></i><span>Braze Experts Iberia</span></a>
     <nav class="nav" aria-label="Secciones">
       <a class="back" href="../"><span aria-hidden="true">←</span> <span data-t="home"></span></a>
       <a href="../sesiones/" data-t="nav1"></a>
@@ -153,7 +153,7 @@ footer img{height:18px;display:block}
 
 <footer>
   <div class="wrap">
-    <img src="../assets/jakala-logo-white.png" alt="JAKALA">
+    <img src="../../assets/jakala-logo-white.png" alt="JAKALA">
     <span id="src"></span>
   </div>
 </footer>
@@ -239,7 +239,7 @@ function panel(r){
   const its=r.items.filter(i=>i.section===cur);
   const pod=PODS&&PODS.podcasts&&PODS.podcasts[r.date];
   return `<div class="panel">
-    ${pod?`<div class="pod"><b>${T().pod}</b><span>${T().podT}</span><audio controls preload="none" src="../${esc(pod.audio)}"></audio></div>`:""}
+    ${pod?`<div class="pod"><b>${T().pod}</b><span>${T().podT}</span><audio controls preload="none" src="../../${esc(pod.audio)}"></audio></div>`:""}
     <div class="tabs" role="tablist">${secs.map(([s,n])=>`<button type="button" class="tab" role="tab" data-d="${r.date}" data-s="${esc(s)}" aria-selected="${s===cur}">${esc(s)}<span>${n}</span></button>`).join("")}</div>
     <div class="grid" role="tabpanel">${its.map(it=>`
       <article class="item" id="${esc(r.date+"-"+it.id)}">
@@ -297,9 +297,9 @@ function init(){
 }
 window.addEventListener("hashchange",()=>{const h=decodeURIComponent(location.hash.slice(1)); if(/^\d{4}-\d{2}-\d{2}$/.test(h)&&REL().some(r=>r.date===h)) openRel(h,true);});
 init();
-if(!DATA) fetch("../data/releases.json").then(r=>r.json()).then(j=>{DATA=j;init();}).catch(()=>{});
-if(!PODS) fetch("../data/podcasts.json").then(r=>r.json()).then(j=>{PODS=j;renderTimeline();}).catch(()=>{});
-if(!NOTES) fetch("../data/releases_notas.json").then(r=>r.json()).then(j=>{NOTES=j;renderTimeline();}).catch(()=>{});
+if(!DATA) fetch("../../data/releases.json").then(r=>r.json()).then(j=>{DATA=j;init();}).catch(()=>{});
+if(!PODS) fetch("../../data/podcasts.json").then(r=>r.json()).then(j=>{PODS=j;renderTimeline();}).catch(()=>{});
+if(!NOTES) fetch("../../data/releases_notas.json").then(r=>r.json()).then(j=>{NOTES=j;renderTimeline();}).catch(()=>{});
 </script>
 </body>
 </html>

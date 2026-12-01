@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Actualidad Braze · Braze Experts Iberia</title>
-<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="icon" type="image/png" href="../../assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -114,7 +114,7 @@ footer img{height:18px;display:block}
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="../"><img src="../assets/jakala-logo-full.png" alt="JAKALA"><i></i><span>Braze Experts Iberia</span></a>
+    <a class="brand" href="../../"><img src="../../assets/jakala-logo-full.png" alt="JAKALA"><i></i><span>Braze Experts Iberia</span></a>
     <nav class="nav" aria-label="Secciones">
       <a class="back" href="../"><span aria-hidden="true">←</span> <span data-t="home"></span></a>
       <a href="../sesiones/" data-t="nav1"></a>
@@ -148,7 +148,7 @@ footer img{height:18px;display:block}
 
 <footer>
   <div class="wrap">
-    <img src="../assets/jakala-logo-white.png" alt="JAKALA">
+    <img src="../../assets/jakala-logo-white.png" alt="JAKALA">
     <span id="src"></span>
   </div>
 </footer>
@@ -209,7 +209,7 @@ function ilus(it, base){
   return `${base}assets/ilustraciones/${cat}-${h%3+1}.svg`;
 }
 function pic(it,k){
-  const src=it.image||ilus(it,"../");
+  const src=it.image||ilus(it,"../../");
   return `<div class="pic" style="background-image:url('${esc(src)}')${it.image?"":";background-position:66% center"}" ${it.image?`role="img" aria-label="${esc(tr(it.title))}"`:'aria-hidden="true"'}></div>`;
 }
 function renderFilters(){
@@ -249,7 +249,7 @@ function renderAll(){
 }
 document.querySelectorAll(".langs button").forEach(b=>b.onclick=()=>{LANG=b.dataset.lang;try{localStorage.setItem("blt-lang",LANG);}catch(e){}renderAll();});
 renderAll();
-if(!DATA) fetch("../data/actualidad.json").then(r=>r.json()).then(j=>{DATA=j;renderAll();}).catch(()=>{});
+if(!DATA) fetch("../../data/actualidad.json").then(r=>r.json()).then(j=>{DATA=j;renderAll();}).catch(()=>{});
 </script>
 </body>
 </html>

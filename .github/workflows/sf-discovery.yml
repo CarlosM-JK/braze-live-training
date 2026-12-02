@@ -11,7 +11,3 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python scripts/tmp/sf_discovery.py
-      - uses: actions/upload-artifact@v4
-        with:
-          name: sfdiag
-          path: sfdiag/

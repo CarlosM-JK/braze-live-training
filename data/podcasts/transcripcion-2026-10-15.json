@@ -1,0 +1,2162 @@
+{
+ "date": "2026-10-15",
+ "model": "faster-whisper small",
+ "duration": 1140.4,
+ "segments": [
+  {
+   "start": 0.1,
+   "end": 4.1,
+   "text": "Bueno, a veces parece que el trabajo de consultor de marketing automation es, no sé,"
+  },
+  {
+   "start": 4.1,
+   "end": 7.1,
+   "text": "como pilotar un avión comercial de los años 80."
+  },
+  {
+   "start": 7.1,
+   "end": 9.1,
+   "text": "Ya ves, totalmente en manual."
+  },
+  {
+   "start": 9.1,
+   "end": 13.1,
+   "text": "Exacto. Antes volábamos en manual. Cada palanca que movías en la plataforma era"
+  },
+  {
+   "start": 13.1,
+   "end": 18.1,
+   "text": "pues un envío manual, una segmentación súper estática, un disparador aislado"
+  },
+  {
+   "start": 18.1,
+   "end": 23.1,
+   "text": "y si algo fallaba básicamente mirabas por la ventanilla a ver si el mensaje había llegado o se había estrellado."
+  },
+  {
+   "start": 23.1,
+   "end": 25.1,
+   "text": "Era un vuelo visual, ¿eh?"
+  },
+  {
+   "start": 25.1,
+   "end": 29.1,
+   "text": "Se sudaba tinta, madre mía, para que un simple flujo llegara a su destino"
+  },
+  {
+   "start": 29.1,
+   "end": 33.1,
+   "text": "y cruzarlos de dos, bueno, es que formaba parte de la arquitectura técnica, casi."
+  },
+  {
+   "start": 33.1,
+   "end": 34.1,
+   "text": "Tal cual."
+  },
+  {
+   "start": 34.1,
+   "end": 37.1,
+   "text": "Pero claro, ese escenario ha cambiado de una forma radical."
+  },
+  {
+   "start": 37.1,
+   "end": 42.1,
+   "text": "Hoy entras a la plataforma y el panel de mandos parece, vamos, el de un caza de última generación."
+  },
+  {
+   "start": 42.1,
+   "end": 47.1,
+   "text": "Cientos de indicadores, pilotos automáticos evaluando miles de variables por segundo"
+  },
+  {
+   "start": 47.1,
+   "end": 49.1,
+   "text": "y decisiones que toma la máquina sola."
+  },
+  {
+   "start": 49.1,
+   "end": 54.1,
+   "text": "¿Y ese vértigo? Esa sensación de, a ver, ¿quién manda aquí el consultor o la máquina?"
+  },
+  {
+   "start": 54.1,
+   "end": 57.1,
+   "text": "Es justo por lo que tenemos que hacer esta inmersión a fondo."
+  },
+  {
+   "start": 57.1,
+   "end": 58.1,
+   "text": "Eso es."
+  },
+  {
+   "start": 58.1,
+   "end": 63.1,
+   "text": "Por eso, damos la bienvenida a todo el equipo a este espacio interno de nuestro centro de excelencia,"
+  },
+  {
+   "start": 63.1,
+   "end": 65.1,
+   "text": "el Coe Brace Iberia de Hakala."
+  },
+  {
+   "start": 65.1,
+   "end": 70.1,
+   "text": "El objetivo de esta sesión es desgranar las notas de la release oficial de Brace del 15 de octubre"
+  },
+  {
+   "start": 70.1,
+   "end": 73.1,
+   "text": "para que podáis aplicar estas novedades ya mismo en los proyectos."
+  },
+  {
+   "start": 73.1,
+   "end": 77.1,
+   "text": "Que falta nos hace, porque entender las entrañas de este panel ya no es opcional,"
+  },
+  {
+   "start": 77.1,
+   "end": 80.1,
+   "text": "o sea, es el requisito mínimo para aportar valor a los clientes."
+  },
+  {
+   "start": 80.1,
+   "end": 81.1,
+   "text": "Exacto."
+  },
+  {
+   "start": 81.1,
+   "end": 84.1,
+   "text": "Y para quienes nos escucháis, os lanzo el gran titular,"
+  },
+  {
+   "start": 84.1,
+   "end": 86.1,
+   "text": "el resumen ejecutivo en 30 segundos."
+  },
+  {
+   "start": 86.1,
+   "end": 92.1,
+   "text": "Tenemos sobre la mesa 18 novedades, 12 de ellas ya están en general a bailability o GA,"
+  },
+  {
+   "start": 92.1,
+   "end": 95.1,
+   "text": "y esta actualización pisa el acelerador en tres frentes clarísimos."
+  },
+  {
+   "start": 95.1,
+   "end": 96.1,
+   "text": "A ver, ¿cuáles son?"
+  },
+  {
+   "start": 96.1,
+   "end": 100.1,
+   "text": "Pues mira, primero, una gestión de datos organizativos mucho más granular."
+  },
+  {
+   "start": 100.1,
+   "end": 104.1,
+   "text": "Segundo, un salto brutal en cómo Brace Iberia toma decisiones por nosotros."
+  },
+  {
+   "start": 104.1,
+   "end": 108.1,
+   "text": "Y tercero, una flexibilidad histórica para absorber datos de Shopify."
+  },
+  {
+   "start": 108.1,
+   "end": 112.1,
+   "text": "Todo pensado para destapar cuello de botella técnicos en vuestro día a día."
+  },
+  {
+   "start": 112.1,
+   "end": 114.1,
+   "text": "El planteamiento es perfecto."
+  },
+  {
+   "start": 114.1,
+   "end": 118.1,
+   "text": "Porque, a ver, aunque la inteligencia artificial siempre se lleva a las portadas,"
+  },
+  {
+   "start": 118.1,
+   "end": 120.1,
+   "text": "la realidad técnica del día a día es otra."
+  },
+  {
+   "start": 120.1,
+   "end": 121.1,
+   "text": "Claro, los cimientos."
+  },
+  {
+   "start": 121.1,
+   "end": 124.1,
+   "text": "Eso es ningún algoritmo, por muy avanzado que sea."
+  },
+  {
+   "start": 124.1,
+   "end": 127.1,
+   "text": "Puede tomar decisiones buenas si los datos son un desastre,"
+  },
+  {
+   "start": 127.1,
+   "end": 129.1,
+   "text": "o si los equipos se pisan entre ellos."
+  },
+  {
+   "start": 129.1,
+   "end": 131.1,
+   "text": "O sea, la base es la gobernanza de datos."
+  },
+  {
+   "start": 131.1,
+   "end": 132.1,
+   "text": "Y por ahí vamos a empezar."
+  },
+  {
+   "start": 132.1,
+   "end": 135.1,
+   "text": "Porque dentro de este bloque de datos y reportes,"
+  },
+  {
+   "start": 135.1,
+   "end": 137.1,
+   "text": "hay una función, en general availability,"
+  },
+  {
+   "start": 137.1,
+   "end": 140.1,
+   "text": "que viene a resolver un problema histórico."
+  },
+  {
+   "start": 140.1,
+   "end": 142.1,
+   "text": "El messaging observability."
+  },
+  {
+   "start": 142.1,
+   "end": 143.1,
+   "text": "Uff, por fin."
+  },
+  {
+   "start": 143.1,
+   "end": 144.1,
+   "text": "Ya te digo."
+  },
+  {
+   "start": 144.1,
+   "end": 148.1,
+   "text": "La premisa es que ahora puedes rastrear los eventos a lo largo de un canvas"
+  },
+  {
+   "start": 148.1,
+   "end": 149.1,
+   "text": "o de una campaña multicanal."
+  },
+  {
+   "start": 149.1,
+   "end": 151.1,
+   "text": "Todo desde un único panel centralizado."
+  },
+  {
+   "start": 151.1,
+   "end": 154.1,
+   "text": "Entradas, supresiones, fallos, envíos, todo ahí."
+  },
+  {
+   "start": 154.1,
+   "end": 156.1,
+   "text": "Es un cambio enorme."
+  },
+  {
+   "start": 156.1,
+   "end": 159.1,
+   "text": "O sea, para visualizarlo, es como pasar de tener una mensajería"
+  },
+  {
+   "start": 159.1,
+   "end": 162.1,
+   "text": "que solo te dice, paquete entregado o perdido."
+  },
+  {
+   "start": 162.1,
+   "end": 164.1,
+   "text": "A tener un GPS en tiempo real que te dice,"
+  },
+  {
+   "start": 164.1,
+   "end": 166.1,
+   "text": "oye, ¿en qué calle, en qué semáforo,"
+  },
+  {
+   "start": 166.1,
+   "end": 168.1,
+   "text": "y por qué motivo exacto se desvió la furgoneta?"
+  },
+  {
+   "start": 168.1,
+   "end": 171.1,
+   "text": "Es que el GPS es la metáfora perfecta."
+  },
+  {
+   "start": 171.1,
+   "end": 172.1,
+   "text": "Fijaos en un caso real."
+  },
+  {
+   "start": 172.1,
+   "end": 174.1,
+   "text": "Un Black Friday, por ejemplo."
+  },
+  {
+   "start": 174.1,
+   "end": 177.1,
+   "text": "Lanzas un journey complejísimo de carritos abandonados."
+  },
+  {
+   "start": 177.1,
+   "end": 180.1,
+   "text": "Y de repente el cliente te abre un ticket preguntando"
+  },
+  {
+   "start": 180.1,
+   "end": 182.1,
+   "text": "¿por qué un segmento de usuarios VIP"
+  },
+  {
+   "start": 182.1,
+   "end": 184.1,
+   "text": "no ha recibido el push con el descuento?"
+  },
+  {
+   "start": 184.1,
+   "end": 186.1,
+   "text": "Madre mía, el pánico."
+  },
+  {
+   "start": 186.1,
+   "end": 188.1,
+   "text": "Claro, el pánico absoluto."
+  },
+  {
+   "start": 188.1,
+   "end": 191.1,
+   "text": "Hasta ahora, auditar eso era, bueno, un calvario."
+  },
+  {
+   "start": 191.1,
+   "end": 195.1,
+   "text": "Tenías que exportar logs de envío, cruzarlo con reglas de entrada,"
+  },
+  {
+   "start": 195.1,
+   "end": 197.1,
+   "text": "revisar los límites de frecuencia de ese día,"
+  },
+  {
+   "start": 197.1,
+   "end": 200.1,
+   "text": "horas buscando una aguja en un pajar."
+  },
+  {
+   "start": 200.1,
+   "end": 202.1,
+   "text": "Básicamente, arqueología de datos."
+  },
+  {
+   "start": 202.1,
+   "end": 204.1,
+   "text": "Totalmente, arqueología pura."
+  },
+  {
+   "start": 204.1,
+   "end": 206.1,
+   "text": "Pues lo que hace el messaging observability"
+  },
+  {
+   "start": 206.1,
+   "end": 208.1,
+   "text": "es separar conceptualmente, digamos,"
+  },
+  {
+   "start": 208.1,
+   "end": 210.1,
+   "text": "el progreso del usuario en el journey"
+  },
+  {
+   "start": 210.1,
+   "end": 212.1,
+   "text": "de lo que es el intento de envío del mensaje."
+  },
+  {
+   "start": 212.1,
+   "end": 215.1,
+   "text": "Ah, vale. O sea, ahí es la del comportamiento."
+  },
+  {
+   "start": 215.1,
+   "end": 216.1,
+   "text": "Exacto."
+  },
+  {
+   "start": 216.1,
+   "end": 219.1,
+   "text": "Los eventos de progresión te muestran la radiografía del usuario"
+  },
+  {
+   "start": 219.1,
+   "end": 223.1,
+   "text": "dentro del canvas. Con dos clicks, ves que el usuario VIP"
+  },
+  {
+   "start": 223.1,
+   "end": 228.1,
+   "text": "entró, avanzó, pero, ojo, fue bloqueado por una regla de fatiga publicitaria"
+  },
+  {
+   "start": 228.1,
+   "end": 231.1,
+   "text": "tres pasos antes de que el servidor intentara generar el push."
+  },
+  {
+   "start": 231.1,
+   "end": 233.1,
+   "text": "Qué maravilla."
+  },
+  {
+   "start": 233.1,
+   "end": 236.1,
+   "text": "El ahorro en horas de investigación técnica es incalculable."
+  },
+  {
+   "start": 236.1,
+   "end": 237.1,
+   "text": "Te salva la vida."
+  },
+  {
+   "start": 237.1,
+   "end": 240.1,
+   "text": "Y siguiendo con esta línea de poner orden en casa,"
+  },
+  {
+   "start": 240.1,
+   "end": 242.1,
+   "text": "tenemos el team support for catalogs,"
+  },
+  {
+   "start": 242.1,
+   "end": 244.1,
+   "text": "también in general availability."
+  },
+  {
+   "start": 244.1,
+   "end": 247.1,
+   "text": "Básicamente, los administradores ahora pueden dar permisos"
+  },
+  {
+   "start": 247.1,
+   "end": 249.1,
+   "text": "a nivel de equipo supergranulares."
+  },
+  {
+   "start": 249.1,
+   "end": 251.1,
+   "text": "Esto es crítico para agencias."
+  },
+  {
+   "start": 251.1,
+   "end": 254.1,
+   "text": "Es que puedes dar permisos solo para ver o editar o exportar"
+  },
+  {
+   "start": 254.1,
+   "end": 257.1,
+   "text": "un catálogo específico sin tener que darle las llaves"
+  },
+  {
+   "start": 257.1,
+   "end": 259.1,
+   "text": "de todo el workspace a ese usuario."
+  },
+  {
+   "start": 259.1,
+   "end": 263.1,
+   "text": "Claro. Es que quienes trabajáis con clientes multimarca o multi país,"
+  },
+  {
+   "start": 263.1,
+   "end": 266.1,
+   "text": "sabéis que esto era un riesgo operativo brutal."
+  },
+  {
+   "start": 266.1,
+   "end": 268.1,
+   "text": "Imagínate una gran corporación de moda rápida,"
+  },
+  {
+   "start": 268.1,
+   "end": 271.1,
+   "text": "un solo workspace, pero con equipos en cada país."
+  },
+  {
+   "start": 271.1,
+   "end": 273.1,
+   "text": "Peligro de colisión inminente."
+  },
+  {
+   "start": 273.1,
+   "end": 277.1,
+   "text": "Claro. El equipo de España necesita actualizar su catálogo de rebajas."
+  },
+  {
+   "start": 277.1,
+   "end": 281.1,
+   "text": "Antes, darles acceso implicaba el riesgo de que por un clic tonto"
+  },
+  {
+   "start": 281.1,
+   "end": 283.1,
+   "text": "borraran el catálogo de Italia."
+  },
+  {
+   "start": 283.1,
+   "end": 286.1,
+   "text": "Un desastre que te paraliza las ventas de un país entero."
+  },
+  {
+   "start": 286.1,
+   "end": 288.1,
+   "text": "Un escenario de crisis."
+  },
+  {
+   "start": 288.1,
+   "end": 291.1,
+   "text": "Ahora, al aislar los datos con permisos a nivel de equipo,"
+  },
+  {
+   "start": 291.1,
+   "end": 293.1,
+   "text": "democratizas el acceso."
+  },
+  {
+   "start": 293.1,
+   "end": 295.1,
+   "text": "España gestiona sus productos."
+  },
+  {
+   "start": 295.1,
+   "end": 299.1,
+   "text": "Y el equipo técnico duerme tranquilo sabiendo que el catálogo de Italia es intocable."
+  },
+  {
+   "start": 299.1,
+   "end": 302.1,
+   "text": "Mitigación de riesgos de manual."
+  },
+  {
+   "start": 302.1,
+   "end": 304.1,
+   "text": "Para cerrar esta capa de analítica,"
+  },
+  {
+   "start": 304.1,
+   "end": 307.1,
+   "text": "hay que mencionar el Industry Benchmarks Dashboard,"
+  },
+  {
+   "start": 307.1,
+   "end": 310.1,
+   "text": "que también pasa a General Availability."
+  },
+  {
+   "start": 310.1,
+   "end": 315.1,
+   "text": "Es un panel para comparar el rendimiento de e-mail, push, content cards y SMS,"
+  },
+  {
+   "start": 315.1,
+   "end": 320.1,
+   "text": "pero frente a datos agregados de tu sector, tu región y tu subsector."
+  },
+  {
+   "start": 320.1,
+   "end": 324.1,
+   "text": "Esto, a simple vista, parece una herramienta muy de ventas, muy comercial,"
+  },
+  {
+   "start": 324.1,
+   "end": 327.1,
+   "text": "pero el valor real es la gestión de expectativas con el cliente."
+  },
+  {
+   "start": 327.1,
+   "end": 330.1,
+   "text": "Para las reuniones trimestrales, las QBRs."
+  },
+  {
+   "start": 330.1,
+   "end": 333.1,
+   "text": "Es muy típico que un director de marketing se frustre"
+  },
+  {
+   "start": 333.1,
+   "end": 337.1,
+   "text": "porque su campaña de SMS tiene, no sé, un 5% de clics."
+  },
+  {
+   "start": 337.1,
+   "end": 340.1,
+   "text": "Y claro, sin contexto, ese número es abstracto."
+  },
+  {
+   "start": 340.1,
+   "end": 341.1,
+   "text": "No significa nada."
+  },
+  {
+   "start": 341.1,
+   "end": 342.1,
+   "text": "Nada."
+  },
+  {
+   "start": 342.1,
+   "end": 344.1,
+   "text": "Este panel te permite contextualizar empíricamente."
+  },
+  {
+   "start": 344.1,
+   "end": 348.1,
+   "text": "Si la demuestras que la media del subsector en esa región es del 3%,"
+  },
+  {
+   "start": 348.1,
+   "end": 349.1,
+   "text": "le cambias la narrativa."
+  },
+  {
+   "start": 349.1,
+   "end": 353.1,
+   "text": "Transformas algo que parecía un fracaso en una victoria absoluta"
+  },
+  {
+   "start": 353.1,
+   "end": 354.1,
+   "text": "basada en datos de mercado."
+  },
+  {
+   "start": 354.1,
+   "end": 356.1,
+   "text": "Te da una autoridad analítica brutal."
+  },
+  {
+   "start": 356.1,
+   "end": 360.1,
+   "text": "Bueno, pues una vez que los datos están blindados y contextualizados,"
+  },
+  {
+   "start": 360.1,
+   "end": 363.1,
+   "text": "el siguiente paso es cederle volante a la máquina."
+  },
+  {
+   "start": 363.1,
+   "end": 365.1,
+   "text": "Entramos de lleno en Brace AI."
+  },
+  {
+   "start": 365.1,
+   "end": 368.1,
+   "text": "Y aquí el panorama cambia con el Brace AI Decisioning Studio Go,"
+  },
+  {
+   "start": 368.1,
+   "end": 370.1,
+   "text": "que ya está en general la availability."
+  },
+  {
+   "start": 370.1,
+   "end": 375.1,
+   "text": "Esto, fíjate, altera cómo entendemos los tests AB de toda la vida."
+  },
+  {
+   "start": 375.1,
+   "end": 377.1,
+   "text": "Es un salto de gigante."
+  },
+  {
+   "start": 377.1,
+   "end": 382.1,
+   "text": "A ver, este agente de IA está diseñado para programas de correo recurrentes,"
+  },
+  {
+   "start": 382.1,
+   "end": 383.1,
+   "text": "tipo newsletters."
+  },
+  {
+   "start": 383.1,
+   "end": 387.1,
+   "text": "Y la ruptura es que la máquina ya no busca un único asunto ganador"
+  },
+  {
+   "start": 387.1,
+   "end": 389.1,
+   "text": "o una hora ideal para toda la audiencia."
+  },
+  {
+   "start": 389.1,
+   "end": 391.1,
+   "text": "Claro, saca vuel café para todos."
+  },
+  {
+   "start": 391.1,
+   "end": 392.1,
+   "text": "Exacto."
+  },
+  {
+   "start": 392.1,
+   "end": 396.1,
+   "text": "Evalúa el engagement histórico de cada perfil y selecciona la combinación óptima,"
+  },
+  {
+   "start": 396.1,
+   "end": 399.1,
+   "text": "el asunto o la hora, la imagen, para esa persona en concreto."
+  },
+  {
+   "start": 399.1,
+   "end": 401.1,
+   "text": "Microoptimización a la bestia."
+  },
+  {
+   "start": 401.1,
+   "end": 405.1,
+   "text": "Y además, mete un grupo de control aleatorio para medir el lift, el incremento real."
+  },
+  {
+   "start": 405.1,
+   "end": 407.1,
+   "text": "Es brillante, ¿eh?"
+  },
+  {
+   "start": 407.1,
+   "end": 410.1,
+   "text": "Porque solucione el fallo de optimizar para el usuario promedio,"
+  },
+  {
+   "start": 410.1,
+   "end": 412.1,
+   "text": "que estadísticamente no existe."
+  },
+  {
+   "start": 412.1,
+   "end": 417.1,
+   "text": "Pero, ojo, hay un obstáculo estratégico importante al venderle esto al cliente."
+  },
+  {
+   "start": 417.1,
+   "end": 419.1,
+   "text": "Ya, es lo que estaba pensando."
+  },
+  {
+   "start": 419.1,
+   "end": 423.1,
+   "text": "Si te pones en la piel del cliente, del director de marca, la objeción es clarísima."
+  },
+  {
+   "start": 423.1,
+   "end": 428.1,
+   "text": "¿Le estás pidiendo que ceda el control del asunto, la hora y la imagen a un algoritmo?"
+  },
+  {
+   "start": 428.1,
+   "end": 430.1,
+   "text": "Es meter la campaña en una caja negra."
+  },
+  {
+   "start": 430.1,
+   "end": 431.1,
+   "text": "Totalmente."
+  },
+  {
+   "start": 431.1,
+   "end": 435.1,
+   "text": "¿Cómo defiendes eso ante un equipo de marketing que sea un poco conservador"
+  },
+  {
+   "start": 435.1,
+   "end": 437.1,
+   "text": "y no quiera perder el control?"
+  },
+  {
+   "start": 437.1,
+   "end": 440.1,
+   "text": "Pues el argumento defensivo, el seguro de vida del consultor,"
+  },
+  {
+   "start": 440.1,
+   "end": 444.1,
+   "text": "es precisamente ese grupo de control aleatorio que mencionabas."
+  },
+  {
+   "start": 444.1,
+   "end": 447.1,
+   "text": "El miedo a la caja negra solo se rebate con datos estadísticos."
+  },
+  {
+   "start": 447.1,
+   "end": 449.1,
+   "text": "Ya, con resultados contantes y sonantes."
+  },
+  {
+   "start": 449.1,
+   "end": 452.1,
+   "text": "Claro, la plataforma aísla a un porcentaje de la audiencia,"
+  },
+  {
+   "start": 452.1,
+   "end": 456.1,
+   "text": "les manda la versión estándar humana y el resto se va con la IA."
+  },
+  {
+   "start": 456.1,
+   "end": 458.1,
+   "text": "Al final, no le pides un acto de fe al cliente."
+  },
+  {
+   "start": 458.1,
+   "end": 461.1,
+   "text": "Le pones encima de la mesa los ingresos de ambos grupos."
+  },
+  {
+   "start": 461.1,
+   "end": 465.1,
+   "text": "El retorno de inversión justifica que no hayan tocado los botones a mano."
+  },
+  {
+   "start": 465.1,
+   "end": 468.1,
+   "text": "El rendimiento mata al miedo. Me lo apunto."
+  },
+  {
+   "start": 468.1,
+   "end": 472.1,
+   "text": "Y en esta línea de Delegar, tenemos el Content Optimizer, también en GA."
+  },
+  {
+   "start": 472.1,
+   "end": 475.1,
+   "text": "Pero este es distinto, es un paso nuevo dentro del Canvas."
+  },
+  {
+   "start": 475.1,
+   "end": 478.1,
+   "text": "Permite testear volúmenes masivos de variantes de contenido a la vez,"
+  },
+  {
+   "start": 478.1,
+   "end": 481.1,
+   "text": "en e-mail, PUS, SMS, RCS,"
+  },
+  {
+   "start": 481.1,
+   "end": 484.1,
+   "text": "y la máquina redistribuye el tráfico hacia lo que mejor funciona."
+  },
+  {
+   "start": 484.1,
+   "end": 485.1,
+   "text": "Son complementarios."
+  },
+  {
+   "start": 485.1,
+   "end": 488.1,
+   "text": "Decisioning Studios es para los envíos recurrentes."
+  },
+  {
+   "start": 488.1,
+   "end": 492.1,
+   "text": "Y el Content Optimizer es como un motor de supervivencia del más apto."
+  },
+  {
+   "start": 492.1,
+   "end": 494.1,
+   "text": "Pero dentro de un journey multi-canal,"
+  },
+  {
+   "start": 494.1,
+   "end": 496.1,
+   "text": "descartando lo que no funciona sobre la marcha."
+  },
+  {
+   "start": 496.1,
+   "end": 499.1,
+   "text": "Es alucinante como la IA nos quita esa carga de encima."
+  },
+  {
+   "start": 499.1,
+   "end": 502.1,
+   "text": "Pero donde de verdad, esto se mete en las tripas de nuestro trabajo,"
+  },
+  {
+   "start": 502.1,
+   "end": 504.1,
+   "text": "es con los agentique standards."
+  },
+  {
+   "start": 504.1,
+   "end": 506.1,
+   "text": "Que, ojo, están en beta."
+  },
+  {
+   "start": 506.1,
+   "end": 508.1,
+   "text": "Esto permite definir reglas de marca,"
+  },
+  {
+   "start": 508.1,
+   "end": 512.1,
+   "text": "convenciones organizativas y requisitos técnicos a nivel de Canvas y campaña."
+  },
+  {
+   "start": 512.1,
+   "end": 515.1,
+   "text": "Es que esto cambie el juego de la gobernanza de marca."
+  },
+  {
+   "start": 515.1,
+   "end": 516.1,
+   "text": "Fijaos en el flujo."
+  },
+  {
+   "start": 516.1,
+   "end": 519.1,
+   "text": "Con el asistente de IA, que se llama Operator,"
+  },
+  {
+   "start": 519.1,
+   "end": 521.1,
+   "text": "tú le redactas reglas en lenguaje natural."
+  },
+  {
+   "start": 521.1,
+   "end": 525.1,
+   "text": "Le dices, oye, el tono debe ser financiero sobrio."
+  },
+  {
+   "start": 525.1,
+   "end": 526.1,
+   "text": "Cero emojis."
+  },
+  {
+   "start": 526.1,
+   "end": 529.1,
+   "text": "Y es obligatorio incluir una etiqueta de facturación."
+  },
+  {
+   "start": 529.1,
+   "end": 531.1,
+   "text": "O sea, un corrector ortográfico,"
+  },
+  {
+   "start": 531.1,
+   "end": 533.1,
+   "text": "pero con conocimientos de estrategia y legalidad técnica."
+  },
+  {
+   "start": 533.1,
+   "end": 534.1,
+   "text": "Exactamente."
+  },
+  {
+   "start": 534.1,
+   "end": 538.1,
+   "text": "Imagínate a un consultor junior o alguien nuevo en el equipo del cliente."
+  },
+  {
+   "start": 538.1,
+   "end": 541.1,
+   "text": "Está configurando una alerta para un banco tradicional"
+  },
+  {
+   "start": 541.1,
+   "end": 544.1,
+   "text": "y, sin querer, planta una exclamación festiva"
+  },
+  {
+   "start": 544.1,
+   "end": 546.1,
+   "text": "o se olvida de la etiqueta del SMS."
+  },
+  {
+   "start": 546.1,
+   "end": 548.1,
+   "text": "Madre mía, la que salía."
+  },
+  {
+   "start": 548.1,
+   "end": 551.1,
+   "text": "Pues al intentar enviar, el agente de IA lo paraliza."
+  },
+  {
+   "start": 551.1,
+   "end": 554.1,
+   "text": "Evalúa la campaña y te lanza un aviso bloqueante."
+  },
+  {
+   "start": 554.1,
+   "end": 556.1,
+   "text": "Oye, el tono infringe el manual."
+  },
+  {
+   "start": 556.1,
+   "end": 558.1,
+   "text": "Y falta un parámetro. No sale."
+  },
+  {
+   "start": 558.1,
+   "end": 560.1,
+   "text": "Qué maravilla."
+  },
+  {
+   "start": 560.1,
+   "end": 562.1,
+   "text": "El impacto en rentabilidad para nosotros es directo."
+  },
+  {
+   "start": 562.1,
+   "end": 564.1,
+   "text": "Te ahorras todas las horas de un perfil senio"
+  },
+  {
+   "start": 564.1,
+   "end": 566.1,
+   "text": "revisando comas y etiquetas a mano."
+  },
+  {
+   "start": 566.1,
+   "end": 568.1,
+   "text": "La plataforma hace de auditor."
+  },
+  {
+   "start": 568.1,
+   "end": 572.1,
+   "text": "Tal cual te garantiza que no sale nada que no cumple el estándar."
+  },
+  {
+   "start": 572.1,
+   "end": 574.1,
+   "text": "Pero claro, de nada sirve tener el mensaje perfecto"
+  },
+  {
+   "start": 574.1,
+   "end": 576.1,
+   "text": "y auditado por IA,"
+  },
+  {
+   "start": 576.1,
+   "end": 578.1,
+   "text": "si luego se queda aplascado en un embudo saturado"
+  },
+  {
+   "start": 578.1,
+   "end": 580.1,
+   "text": "al llegar al móvil del usuario."
+  },
+  {
+   "start": 580.1,
+   "end": 582.1,
+   "text": "Y eso nos lleva a la Orquestación Pura."
+  },
+  {
+   "start": 582.1,
+   "end": 586.1,
+   "text": "Se lanza en general a la bailabilití el Message Prioritization."
+  },
+  {
+   "start": 586.1,
+   "end": 588.1,
+   "text": "Este es de mis favoritos, ¿eh?"
+  },
+  {
+   "start": 588.1,
+   "end": 590.1,
+   "text": "De los motores lógicos más elegantes que han sacado."
+  },
+  {
+   "start": 590.1,
+   "end": 593.1,
+   "text": "Actúa como una capa por encima del Frequency Capping,"
+  },
+  {
+   "start": 593.1,
+   "end": 596.1,
+   "text": "el límite de frecuencia de toda la vida,"
+  },
+  {
+   "start": 596.1,
+   "end": 598.1,
+   "text": "que solía ser súper rígido."
+  },
+  {
+   "start": 598.1,
+   "end": 600.1,
+   "text": "Sí, la analogía aquí es la del portero de discoteca."
+  },
+  {
+   "start": 600.1,
+   "end": 603.1,
+   "text": "Hasta ahora el límite de frecuencia era orden de llegada."
+  },
+  {
+   "start": 603.1,
+   "end": 605.1,
+   "text": "Si el límite era un mensaje al día,"
+  },
+  {
+   "start": 605.1,
+   "end": 607.1,
+   "text": "el primero que se programaba entraba."
+  },
+  {
+   "start": 607.1,
+   "end": 610.1,
+   "text": "Pero con esto de las categorías es más listo."
+  },
+  {
+   "start": 610.1,
+   "end": 612.1,
+   "text": "A ver, explícalo."
+  },
+  {
+   "start": 612.1,
+   "end": 615.1,
+   "text": "Pues si el portero sabe que en media hora llegan los VIPs,"
+  },
+  {
+   "start": 615.1,
+   "end": 618.1,
+   "text": "es decir, una alerta transaccional crítica o una promo flash,"
+  },
+  {
+   "start": 618.1,
+   "end": 622.1,
+   "text": "no dejan entrar a los mensajes rutinarios que intentan colarse antes."
+  },
+  {
+   "start": 622.1,
+   "end": 625.1,
+   "text": "Los bloquea, les dice que se den una vuelta y vuelvan luego."
+  },
+  {
+   "start": 625.1,
+   "end": 627.1,
+   "text": "Esa sala de espera es la clave técnica, ¿eh?"
+  },
+  {
+   "start": 627.1,
+   "end": 631.1,
+   "text": "Brace retiene el envío menos prioritario para dejarle hueco al importante."
+  },
+  {
+   "start": 631.1,
+   "end": 634.1,
+   "text": "Y el matiz es la ventana de reintento."
+  },
+  {
+   "start": 634.1,
+   "end": 637.1,
+   "text": "El mensaje no se cancela, se queda en pausa y vuelve a probar luego,"
+  },
+  {
+   "start": 637.1,
+   "end": 639.1,
+   "text": "dentro de un tiempo definido."
+  },
+  {
+   "start": 639.1,
+   "end": 642.1,
+   "text": "Es un control quirúrgico de la saturación del usuario."
+  },
+  {
+   "start": 642.1,
+   "end": 644.1,
+   "text": "Retener sin cancelar. Me encanta."
+  },
+  {
+   "start": 644.1,
+   "end": 647.1,
+   "text": "Por otro lado, pasando a la inmediatez pura,"
+  },
+  {
+   "start": 647.1,
+   "end": 652.1,
+   "text": "hay una actualización vital en GA, el Real Time Updates for Content Cards."
+  },
+  {
+   "start": 652.1,
+   "end": 655.1,
+   "text": "Ahora las tarjetas llegan al dispositivo en tiempo real durante la sesión,"
+  },
+  {
+   "start": 655.1,
+   "end": 658.1,
+   "text": "sin que el usuario tenga que refrescar a mano."
+  },
+  {
+   "start": 658.1,
+   "end": 660.1,
+   "text": "Esto arquitectónicamente es un salto."
+  },
+  {
+   "start": 660.1,
+   "end": 663.1,
+   "text": "Antes la app dependía de peticiones esporádicas."
+  },
+  {
+   "start": 663.1,
+   "end": 667.1,
+   "text": "El usuario tenía que tirar de la pantalla para abajo o remiciarla para ver las novedades."
+  },
+  {
+   "start": 667.1,
+   "end": 671.1,
+   "text": "Ahora el SDK mantiene un socket abierto continuo mientras la app está en primer plano."
+  },
+  {
+   "start": 671.1,
+   "end": 673.1,
+   "text": "Es una experiencia súper fluida."
+  },
+  {
+   "start": 673.1,
+   "end": 677.1,
+   "text": "Muchísimo. Pero, y aquí viene la advertencia técnica para el equipo,"
+  },
+  {
+   "start": 677.1,
+   "end": 679.1,
+   "text": "hay un prerequisito estricto."
+  },
+  {
+   "start": 679.1,
+   "end": 682.1,
+   "text": "Las apps del cliente tienen que estar actualizadas sí o sí."
+  },
+  {
+   "start": 682.1,
+   "end": 683.1,
+   "text": "Ojo con esto."
+  },
+  {
+   "start": 683.1,
+   "end": 690.1,
+   "text": "Sí, concretamente Swift SDK versión 18 superior, Android SDK 43.1.1 en adelante,"
+  },
+  {
+   "start": 690.1,
+   "end": 693.1,
+   "text": "y Web SDK 6.12.0."
+  },
+  {
+   "start": 693.1,
+   "end": 697.1,
+   "text": "Si el cliente tiene integraciones antiguas, la magia del tiempo real ni arranca."
+  },
+  {
+   "start": 697.1,
+   "end": 699.1,
+   "text": "Hay que auditar esto antes de proponer nada."
+  },
+  {
+   "start": 699.1,
+   "end": 703.1,
+   "text": "Básicamente para no vender humo sobre una base tecnológica que no lo soporta."
+  },
+  {
+   "start": 703.1,
+   "end": 706.1,
+   "text": "Y hablando de saltarnos cuello de botella de desarrollo,"
+  },
+  {
+   "start": 706.1,
+   "end": 708.1,
+   "text": "hay una novedad en Early Access."
+  },
+  {
+   "start": 708.1,
+   "end": 712.1,
+   "text": "Ojo, Early Access, que es el Web Targeting for Banners."
+  },
+  {
+   "start": 712.1,
+   "end": 717.1,
+   "text": "Puedes insertar banners en la web usando selectores de CSS directamente desde Brace."
+  },
+  {
+   "start": 717.1,
+   "end": 719.1,
+   "text": "Es que el beneficio es instantáneo."
+  },
+  {
+   "start": 719.1,
+   "end": 722.1,
+   "text": "Haces una configuración inicial y el equipo de marketing ya es independiente."
+  },
+  {
+   "start": 722.1,
+   "end": 726.1,
+   "text": "Pone campañas apuntando a clases de CSS sin abrir un ticket"
+  },
+  {
+   "start": 726.1,
+   "end": 729.1,
+   "text": "y esperar semanas a que desarrollo les haga caso."
+  },
+  {
+   "start": 729.1,
+   "end": 731.1,
+   "text": "Agilidad organizativa en vena."
+  },
+  {
+   "start": 731.1,
+   "end": 735.1,
+   "text": "Venga, vamos a entrar en una ráfaga rápida de novedades de canales directos."
+  },
+  {
+   "start": 735.1,
+   "end": 741.1,
+   "text": "Empezamos por móvil, soporte en General Availability para Twilio RCS."
+  },
+  {
+   "start": 741.1,
+   "end": 743.1,
+   "text": "Esto es genial para los que ya usan Twilio."
+  },
+  {
+   "start": 743.1,
+   "end": 745.1,
+   "text": "Se suma a lo de InfoVip."
+  },
+  {
+   "start": 745.1,
+   "end": 749.1,
+   "text": "Y en email, también en GA, el email NPS SurveyBlock."
+  },
+  {
+   "start": 749.1,
+   "end": 752.1,
+   "text": "Un bloque de encuesta de 0 a 10 que arrastras al email."
+  },
+  {
+   "start": 752.1,
+   "end": 755.1,
+   "text": "Fíjate lo bueno es que el usuario hace click en el propio correo"
+  },
+  {
+   "start": 755.1,
+   "end": 758.1,
+   "text": "y aterrisa en una página de Brace que guarda el dato."
+  },
+  {
+   "start": 758.1,
+   "end": 759.1,
+   "text": "Cero fricción."
+  },
+  {
+   "start": 759.1,
+   "end": 760.1,
+   "text": "Totalmente."
+  },
+  {
+   "start": 760.1,
+   "end": 763.1,
+   "text": "Siguiente, que suena muy técnico pero es clave."
+  },
+  {
+   "start": 763.1,
+   "end": 765.1,
+   "text": "El Apex Proxing en GA."
+  },
+  {
+   "start": 765.1,
+   "end": 770.1,
+   "text": "Básicamente, los dominios acortados pasan a usar registros A y AA,"
+  },
+  {
+   "start": 770.1,
+   "end": 773.1,
+   "text": "directo a Brace, abandonando los CNAME."
+  },
+  {
+   "start": 773.1,
+   "end": 775.1,
+   "text": "A ver, para los que no tocamos servidores."
+  },
+  {
+   "start": 775.1,
+   "end": 777.1,
+   "text": "¿Por qué esto es tan crítico?"
+  },
+  {
+   "start": 777.1,
+   "end": 780.1,
+   "text": "Es un tema de latencia y estabilidad, o sea de milisegundos."
+  },
+  {
+   "start": 780.1,
+   "end": 782.1,
+   "text": "Un CNAME es como un alias."
+  },
+  {
+   "start": 782.1,
+   "end": 785.1,
+   "text": "El usuario hace click, el navegador pregunta al DNS,"
+  },
+  {
+   "start": 785.1,
+   "end": 789.1,
+   "text": "este le da otro dominio y tiene que volver a preguntar para sacar la IP."
+  },
+  {
+   "start": 789.1,
+   "end": 790.1,
+   "text": "Muchos saltos, ¿no?"
+  },
+  {
+   "start": 790.1,
+   "end": 791.1,
+   "text": "Demasiados."
+  },
+  {
+   "start": 791.1,
+   "end": 795.1,
+   "text": "Esos saltos aumentan la probabilidad de que el protocolo SSL falle."
+  },
+  {
+   "start": 795.1,
+   "end": 798.1,
+   "text": "Y ahí te sale el maldito mensaje de conexión no privada,"
+  },
+  {
+   "start": 798.1,
+   "end": 800.1,
+   "text": "que te hunde la conversión."
+  },
+  {
+   "start": 800.1,
+   "end": 803.1,
+   "text": "Claro, si no carga el enlace, has tirado la campaña a la basura."
+  },
+  {
+   "start": 803.1,
+   "end": 804.1,
+   "text": "Tal cual."
+  },
+  {
+   "start": 804.1,
+   "end": 809.1,
+   "text": "Con los registros A y AA, apuntas directo a la IP numérica de Brace."
+  },
+  {
+   "start": 809.1,
+   "end": 812.1,
+   "text": "Te cargas al intermediario, la resolución es inmediata"
+  },
+  {
+   "start": 812.1,
+   "end": 814.1,
+   "text": "y evitas fallos de seguridad."
+  },
+  {
+   "start": 814.1,
+   "end": 817.1,
+   "text": "Eliminar intermediarios, siempre bien."
+  },
+  {
+   "start": 817.1,
+   "end": 819.1,
+   "text": "Y para cerrar los canales,"
+  },
+  {
+   "start": 819.1,
+   "end": 822.1,
+   "text": "IP-based bot click filtering, NGA,"
+  },
+  {
+   "start": 822.1,
+   "end": 824.1,
+   "text": "filtrado de bots para SMS y RCS."
+  },
+  {
+   "start": 824.1,
+   "end": 827.1,
+   "text": "Esto es vital para la limpieza del reporte."
+  },
+  {
+   "start": 827.1,
+   "end": 831.1,
+   "text": "Cuando envías un SMS, las operadoras usan bots para hacer click en los enlaces"
+  },
+  {
+   "start": 831.1,
+   "end": 833.1,
+   "text": "y comprobar que no sea phishing."
+  },
+  {
+   "start": 833.1,
+   "end": 837.1,
+   "text": "El problema es que antes Brace contaba esos clicks de seguridad como clicks reales."
+  },
+  {
+   "start": 837.1,
+   "end": 841.1,
+   "text": "Claro, y tú veías un CTR del 80%, montabas una fiesta"
+  },
+  {
+   "start": 841.1,
+   "end": 844.1,
+   "text": "y resulta que eran máquinas leyendo el enlace."
+  },
+  {
+   "start": 844.1,
+   "end": 845.1,
+   "text": "Exacto."
+  },
+  {
+   "start": 845.1,
+   "end": 849.1,
+   "text": "Ahora el sistema cruza la IP y el user agent con bases de datos de bots."
+  },
+  {
+   "start": 849.1,
+   "end": 851.1,
+   "text": "Si es una máquina, lo purga de las métricas."
+  },
+  {
+   "start": 851.1,
+   "end": 853.1,
+   "text": "Limpiar este ruido es fundamental."
+  },
+  {
+   "start": 853.1,
+   "end": 857.1,
+   "text": "Una métrica contaminada te hace tomar decisiones desastrosas, desde luego."
+  },
+  {
+   "start": 857.1,
+   "end": 860.1,
+   "text": "Bueno, pasamos al ecosistema exterior y las integraciones."
+  },
+  {
+   "start": 860.1,
+   "end": 862.1,
+   "text": "Que esto a los proyectos de e-commerce les interesa muchísimo."
+  },
+  {
+   "start": 862.1,
+   "end": 865.1,
+   "text": "Hay una actualización bestial en GA para Shopify."
+  },
+  {
+   "start": 865.1,
+   "end": 868.1,
+   "text": "Las Shopify Historical Backfill Updates."
+  },
+  {
+   "start": 868.1,
+   "end": 871.1,
+   "text": "Uff, el impacto de esto en migraciones de retail es enorme."
+  },
+  {
+   "start": 871.1,
+   "end": 873.1,
+   "text": "A ver, recordemos como era antes."
+  },
+  {
+   "start": 873.1,
+   "end": 877.1,
+   "text": "Sí, antes conectaba Shopify y había una restricción fija."
+  },
+  {
+   "start": 877.1,
+   "end": 881.1,
+   "text": "Sólo podías importar pedidos de los últimos 90 días y usuarios de un año."
+  },
+  {
+   "start": 881.1,
+   "end": 883.1,
+   "text": "Ya está, cero flexibilidad."
+  },
+  {
+   "start": 883.1,
+   "end": 887.1,
+   "text": "Pero ahora, durante el setup, puedes elegir pedidos a 90 días,"
+  },
+  {
+   "start": 887.1,
+   "end": 889.1,
+   "text": "un año o dos años."
+  },
+  {
+   "start": 889.1,
+   "end": 892.1,
+   "text": "Y clientes a un año, dos años o atención."
+  },
+  {
+   "start": 892.1,
+   "end": 894.1,
+   "text": "Todo el histórico completo."
+  },
+  {
+   "start": 894.1,
+   "end": 895.1,
+   "text": "Una locura."
+  },
+  {
+   "start": 895.1,
+   "end": 897.1,
+   "text": "A ver, yo cuando leí esto pensé,"
+  },
+  {
+   "start": 897.1,
+   "end": 901.1,
+   "text": "¿por qué alguien querría limitar sus pedidos a sólo 90 días?"
+  },
+  {
+   "start": 901.1,
+   "end": 904.1,
+   "text": "¿No es mejor tener todos los datos posibles, siempre?"
+  },
+  {
+   "start": 904.1,
+   "end": 905.1,
+   "text": "Es una pregunta muy lógica."
+  },
+  {
+   "start": 905.1,
+   "end": 908.1,
+   "text": "Pero ahí entra el peligro de la entropía de los datos."
+  },
+  {
+   "start": 908.1,
+   "end": 912.1,
+   "text": "Importar 10 años de pedidos transaccionales cuesta muchísimo computacionalmente."
+  },
+  {
+   "start": 912.1,
+   "end": 914.1,
+   "text": "Pero lo peor es el ruido."
+  },
+  {
+   "start": 914.1,
+   "end": 916.1,
+   "text": "Si alguien compró pañales hace 7 años,"
+  },
+  {
+   "start": 916.1,
+   "end": 918.1,
+   "text": "ese dato hoy te ensucia la segmentación."
+  },
+  {
+   "start": 918.1,
+   "end": 919.1,
+   "text": "Su vida ha cambiado."
+  },
+  {
+   "start": 919.1,
+   "end": 921.1,
+   "text": "Claro, tiene todo el sentido."
+  },
+  {
+   "start": 921.1,
+   "end": 923.1,
+   "text": "Por eso te dan opciones modulares"
+  },
+  {
+   "start": 923.1,
+   "end": 926.1,
+   "text": "para equilibrar coste de proceso con valor comercial real."
+  },
+  {
+   "start": 926.1,
+   "end": 927.1,
+   "text": "Entendido."
+  },
+  {
+   "start": 927.1,
+   "end": 929.1,
+   "text": "Pero para los casos grandes,"
+  },
+  {
+   "start": 929.1,
+   "end": 931.1,
+   "text": "donde sí necesitas ver a largo plazo,"
+  },
+  {
+   "start": 931.1,
+   "end": 934.1,
+   "text": "poder meter todo el histórico y dos años de pedidos es oro."
+  },
+  {
+   "start": 934.1,
+   "end": 938.1,
+   "text": "En el cohe, cuando migras a un cliente corporativo enorme,"
+  },
+  {
+   "start": 938.1,
+   "end": 941.1,
+   "text": "la plataforma antes entraba como en amnesia."
+  },
+  {
+   "start": 941.1,
+   "end": 943.1,
+   "text": "Tardaba meses en aprender los patrones."
+  },
+  {
+   "start": 943.1,
+   "end": 945.1,
+   "text": "Exacto. Era empezar de cero, casi."
+  },
+  {
+   "start": 945.1,
+   "end": 947.1,
+   "text": "Ahora inyectas 24 meses de golpe"
+  },
+  {
+   "start": 947.1,
+   "end": 950.1,
+   "text": "y montas matrices complejas de segmentación al instante."
+  },
+  {
+   "start": 950.1,
+   "end": 952.1,
+   "text": "Los famosos modelos RFM,"
+  },
+  {
+   "start": 952.1,
+   "end": 955.1,
+   "text": "Recencia, Frecuencia y Valor Monetario."
+  },
+  {
+   "start": 955.1,
+   "end": 957.1,
+   "text": "Los tienes operativos el día 1."
+  },
+  {
+   "start": 957.1,
+   "end": 959.1,
+   "text": "Identificas al comprador leal"
+  },
+  {
+   "start": 959.1,
+   "end": 961.1,
+   "text": "y al que se está fugando sin esperar meses."
+  },
+  {
+   "start": 961.1,
+   "end": 964.1,
+   "text": "Acelera el R oí del proyecto una barbaridad."
+  },
+  {
+   "start": 964.1,
+   "end": 967.1,
+   "text": "Pasando a publicidad, dos alianzas clave."
+  },
+  {
+   "start": 967.1,
+   "end": 969.1,
+   "text": "Primero, Google de V360 en beta."
+  },
+  {
+   "start": 969.1,
+   "end": 972.1,
+   "text": "Permite sincronizar audiencias de brace a Google"
+  },
+  {
+   "start": 972.1,
+   "end": 974.1,
+   "text": "para impactar o, más importante,"
+  },
+  {
+   "start": 974.1,
+   "end": 976.1,
+   "text": "suprimir anuncios en YouTube y la web abierta."
+  },
+  {
+   "start": 976.1,
+   "end": 978.1,
+   "text": "La supresión es lo más rentable."
+  },
+  {
+   "start": 978.1,
+   "end": 981.1,
+   "text": "Si un usuario ya te ha comprado un vuelo por SMS,"
+  },
+  {
+   "start": 981.1,
+   "end": 983.1,
+   "text": "es absurdo seguir gastando presupuesto"
+  },
+  {
+   "start": 983.1,
+   "end": 986.1,
+   "text": "enseñando le banners de ese vuelo por Internet."
+  },
+  {
+   "start": 986.1,
+   "end": 988.1,
+   "text": "Cierras el círculo del gasto."
+  },
+  {
+   "start": 988.1,
+   "end": 989.1,
+   "text": "Totalmente."
+  },
+  {
+   "start": 989.1,
+   "end": 991.1,
+   "text": "Y la segunda, la integración con Vdase."
+  },
+  {
+   "start": 991.1,
+   "end": 994.1,
+   "text": "Un DSP para adquisición y retargeting móvil."
+  },
+  {
+   "start": 994.1,
+   "end": 996.1,
+   "text": "Dice que sirve para reactivar inactivos"
+  },
+  {
+   "start": 996.1,
+   "end": 998.1,
+   "text": "usando segmentos de brace,"
+  },
+  {
+   "start": 998.1,
+   "end": 1000.1,
+   "text": "pero, a ver, leyendo la documentación de cerca..."
+  },
+  {
+   "start": 1000.1,
+   "end": 1001.1,
+   "text": "Ehh..."
+  },
+  {
+   "start": 1001.1,
+   "end": 1003.1,
+   "text": "Ojo aquí. Pausa obligatoria."
+  },
+  {
+   "start": 1003.1,
+   "end": 1005.1,
+   "text": "La integración es potente,"
+  },
+  {
+   "start": 1005.1,
+   "end": 1008.1,
+   "text": "pero la documentación no tiene etiqueta de estado."
+  },
+  {
+   "start": 1008.1,
+   "end": 1011.1,
+   "text": "No dice por ningún lado que esto esté en general avilable."
+  },
+  {
+   "start": 1011.1,
+   "end": 1013.1,
+   "text": "Muy buen apunte para los consultores."
+  },
+  {
+   "start": 1013.1,
+   "end": 1016.1,
+   "text": "Es que la prudencia es inegociable."
+  },
+  {
+   "start": 1016.1,
+   "end": 1018.1,
+   "text": "Si no hay etiqueta explícita de GA,"
+  },
+  {
+   "start": 1018.1,
+   "end": 1020.1,
+   "text": "trátadlo como experimental."
+  },
+  {
+   "start": 1020.1,
+   "end": 1023.1,
+   "text": "No podéis comprometer esto en un contrato a corto plazo,"
+  },
+  {
+   "start": 1023.1,
+   "end": 1025.1,
+   "text": "asumiendo que será estable."
+  },
+  {
+   "start": 1025.1,
+   "end": 1027.1,
+   "text": "Hay que probarlo en entornos aislados, primero."
+  },
+  {
+   "start": 1027.1,
+   "end": 1029.1,
+   "text": "Ni de broma lo paséis a negocio directo."
+  },
+  {
+   "start": 1029.1,
+   "end": 1031.1,
+   "text": "Queda registrado en cuarentena preventiva."
+  },
+  {
+   "start": 1031.1,
+   "end": 1033.1,
+   "text": "Y, por último,"
+  },
+  {
+   "start": 1033.1,
+   "end": 1035.1,
+   "text": "mención rápida pero obligatoria a los SDKs."
+  },
+  {
+   "start": 1035.1,
+   "end": 1037.1,
+   "text": "Hay lanzamientos mayores,"
+  },
+  {
+   "start": 1037.1,
+   "end": 1039.1,
+   "text": "los Breaking Updates,"
+  },
+  {
+   "start": 1039.1,
+   "end": 1043.1,
+   "text": "en Swift SDK 19, Android 44, Web 7 y Flutter 2.3."
+  },
+  {
+   "start": 1043.1,
+   "end": 1045.1,
+   "text": "Sin entrar en código,"
+  },
+  {
+   "start": 1045.1,
+   "end": 1047.1,
+   "text": "la palabra Breaking Update"
+  },
+  {
+   "start": 1047.1,
+   "end": 1049.1,
+   "text": "tiene que hacer saltar las alarmas en desarrollo."
+  },
+  {
+   "start": 1049.1,
+   "end": 1051.1,
+   "text": "Significa que cambian metodos profundos"
+  },
+  {
+   "start": 1051.1,
+   "end": 1053.1,
+   "text": "como el manejo de cache."
+  },
+  {
+   "start": 1053.1,
+   "end": 1055.1,
+   "text": "Subir esto a producción sin auditares"
+  },
+  {
+   "start": 1055.1,
+   "end": 1058.1,
+   "text": "comprar papeletas para romper las notificaciones push."
+  },
+  {
+   "start": 1058.1,
+   "end": 1060.1,
+   "text": "Revisen los change logs, por favor,"
+  },
+  {
+   "start": 1060.1,
+   "end": 1062.1,
+   "text": "que luego hay sustos los viernes por la tarde."
+  },
+  {
+   "start": 1062.1,
+   "end": 1064.1,
+   "text": "Evitemos los viernes de crisis, por favor."
+  },
+  {
+   "start": 1064.1,
+   "end": 1067.1,
+   "text": "Pues con esto hemos barrido todos los frentes"
+  },
+  {
+   "start": 1067.1,
+   "end": 1069.1,
+   "text": "de la release de octubre."
+  },
+  {
+   "start": 1069.1,
+   "end": 1071.1,
+   "text": "El valor es brutal."
+  },
+  {
+   "start": 1071.1,
+   "end": 1073.1,
+   "text": "Pasamos de promedios masivos a personalización algorítmica"
+  },
+  {
+   "start": 1073.1,
+   "end": 1075.1,
+   "text": "con el Decisioning Studio."
+  },
+  {
+   "start": 1075.1,
+   "end": 1077.1,
+   "text": "Tenemos observabilidad real,"
+  },
+  {
+   "start": 1077.1,
+   "end": 1079.1,
+   "text": "permisos por equipos"
+  },
+  {
+   "start": 1079.1,
+   "end": 1081.1,
+   "text": "y el histórico de Shopify a la carta."
+  },
+  {
+   "start": 1081.1,
+   "end": 1083.1,
+   "text": "Básicamente la tecnología nos quita tareas repetitivas"
+  },
+  {
+   "start": 1083.1,
+   "end": 1085.1,
+   "text": "para centrarnos en aportar valor."
+  },
+  {
+   "start": 1085.1,
+   "end": 1087.1,
+   "text": "Y esa es la reflexión con la que me gustaría"
+  },
+  {
+   "start": 1087.1,
+   "end": 1089.1,
+   "text": "que se quedara la comunidad hoy."
+  },
+  {
+   "start": 1089.1,
+   "end": 1091.1,
+   "text": "Fijaos, si Agendic Standards"
+  },
+  {
+   "start": 1091.1,
+   "end": 1094.1,
+   "text": "ya audita tus campañas en beta leyendo el manual de marca"
+  },
+  {
+   "start": 1094.1,
+   "end": 1098.1,
+   "text": "y Decisioning Studio elige la hora, la imagen y el asunto ideal,"
+  },
+  {
+   "start": 1098.1,
+   "end": 1100.1,
+   "text": "¿cuánto falta para que el consultor"
+  },
+  {
+   "start": 1100.1,
+   "end": 1102.1,
+   "text": "solo le diga a la máquina el objetivo de negocio?"
+  },
+  {
+   "start": 1102.1,
+   "end": 1104.1,
+   "text": "Y una gente de IA diseña el canvas,"
+  },
+  {
+   "start": 1104.1,
+   "end": 1107.1,
+   "text": "escriba el copy y lo envíe sin que toquemos un solo botón."
+  },
+  {
+   "start": 1107.1,
+   "end": 1109.1,
+   "text": "Mmm, da que pensar, ¿eh?"
+  },
+  {
+   "start": 1109.1,
+   "end": 1112.1,
+   "text": "Mucho. Cuando la plataforma se opere prácticamente sola."
+  },
+  {
+   "start": 1112.1,
+   "end": 1115.1,
+   "text": "Nuestro rol en Jackala ya no será configurar campañas."
+  },
+  {
+   "start": 1115.1,
+   "end": 1117.1,
+   "text": "Pasaremos a ser estrategas puros de comportamiento"
+  },
+  {
+   "start": 1117.1,
+   "end": 1119.1,
+   "text": "y economía del consumidor."
+  },
+  {
+   "start": 1119.1,
+   "end": 1121.1,
+   "text": "Datle una vuelta a eso para los próximos proyectos."
+  },
+  {
+   "start": 1121.1,
+   "end": 1123.1,
+   "text": "Una perspectiva que cambia completamente"
+  },
+  {
+   "start": 1123.1,
+   "end": 1125.1,
+   "text": "nuestra relación con la plataforma."
+  },
+  {
+   "start": 1125.1,
+   "end": 1127.1,
+   "text": "Madre mía."
+  },
+  {
+   "start": 1127.1,
+   "end": 1130.1,
+   "text": "Bueno, pues con esta disección técnica"
+  },
+  {
+   "start": 1130.1,
+   "end": 1131.1,
+   "text": "cerramos la sesión."
+  },
+  {
+   "start": 1131.1,
+   "end": 1133.1,
+   "text": "Os animamos a todo el equipo a empezar a probar"
+  },
+  {
+   "start": 1133.1,
+   "end": 1135.1,
+   "text": "las funcionalidades en GA"
+  },
+  {
+   "start": 1135.1,
+   "end": 1137.1,
+   "text": "desde hoy mismo en los entornos de prueba."
+  },
+  {
+   "start": 1137.1,
+   "end": 1139.1,
+   "text": "Hasta la próxima Inmersión."
+  },
+  {
+   "start": 1139.1,
+   "end": 1141.1,
+   "text": "Un saludo a todos."
+  }
+ ]
+}

@@ -7,7 +7,10 @@ La transcripción sirve para calcular los capítulos (scripts/podcast_chapters.p
 """
 import json
 import pathlib
+import subprocess
 import sys
+
+import numpy as np
 
 from faster_whisper import WhisperModel
 
@@ -21,8 +24,12 @@ def main(date: str) -> int:
     if not audio.exists():
         print(f"No existe {audio}", file=sys.stderr)
         return 1
+    # Se decodifica con ffmpeg (audio mono a 16 kHz) para no depender de la librería de audio de Whisper.
+    pcm = subprocess.run(["ffmpeg", "-nostdin", "-loglevel", "error", "-i", str(audio), "-f", "s16le",
+                          "-ac", "1", "-ar", "16000", "-"], capture_output=True, check=True).stdout
+    samples = np.frombuffer(pcm, np.int16).astype(np.float32) / 32768.0
     model = WhisperModel(MODEL, device="cpu", compute_type="int8")
-    segments, info = model.transcribe(str(audio), language="es", beam_size=1, vad_filter=True)
+    segments, info = model.transcribe(samples, language="es", beam_size=1, vad_filter=True)
     segs = [{"start": round(s.start, 1), "end": round(s.end, 1), "text": s.text.strip()} for s in segments]
     out.write_text(json.dumps({"date": date, "model": f"faster-whisper {MODEL}", "duration": round(info.duration, 1),
                                "segments": segs}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

@@ -1,0 +1,25 @@
+name: Temporal · prueba de capítulos con NotebookLM
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/tmp-capitulos.yml"]
+permissions:
+  contents: read
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Prueba (no guarda nada)
+        env:
+          NOTEBOOKLM_MASTER_TOKEN_JSON: ${{ secrets.NOTEBOOKLM_MASTER_TOKEN_JSON }}
+        run: |
+          pip install --quiet "notebooklm-py[headless]==0.8.6"
+          mkdir -p ~/.notebooklm/profiles/default
+          umask 077
+          printf '%s' "$NOTEBOOKLM_MASTER_TOKEN_JSON" > ~/.notebooklm/profiles/default/master_token.json
+          unset NOTEBOOKLM_MASTER_TOKEN_JSON
+          notebooklm auth refresh
+          python scripts/podcast_chapters.py --prueba 2026-11-12 2026-10-15 2026-09-17 2026-08-20

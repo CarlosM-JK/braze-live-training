@@ -76,13 +76,13 @@ def find(obj, keys):
 
 
 def texto_con_tiempos(tr: dict) -> str:
-    """Agrupa los segmentos en líneas de ~15 s: «[m:ss] texto»."""
+    """Agrupa los segmentos en líneas de ~8 s: «[m:ss] texto» (más corto = tiempos más precisos)."""
     lines, cur, buf = [], None, []
     for s in tr["segments"]:
         if cur is None:
             cur = s["start"]
         buf.append(s["text"])
-        if s["end"] - cur >= 15:
+        if s["end"] - cur >= 8:
             lines.append(f"[{int(cur)//60}:{int(cur)%60:02d}] " + " ".join(buf))
             cur, buf = None, []
     if buf:

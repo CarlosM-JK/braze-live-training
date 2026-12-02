@@ -3,8 +3,7 @@
 Uso: python scripts/transcribe_podcast.py AAAA-MM-DD
 Lee assets/podcasts/release-AAAA-MM-DD.m4a y escribe data/podcasts/transcripcion-AAAA-MM-DD.json
 con {"date", "model", "duration", "segments": [{"start", "end", "text"}]} (tiempos en segundos).
-La transcripción sirve para marcar los capítulos del episodio (los pone la tarea programada de Claude
-«Capítulos de pódcast» en data/podcasts.json).
+La transcripción sirve para marcar los capítulos del episodio (scripts/podcast_chapters.py, con NotebookLM).
 """
 import json
 import pathlib

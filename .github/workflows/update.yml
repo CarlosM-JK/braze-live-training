@@ -58,7 +58,7 @@ jobs:
         continue-on-error: true   # si no encuentra imagen, la web pone una ilustración de marca
         run: python scripts/fetch_images.py
 
-      - name: Pódcast de la nueva release (NotebookLM)
+      - name: Pódcast de la nueva release (NotebookLM) + transcripción + capítulos
         id: podcast
         if: github.event_name != 'push'
         continue-on-error: true   # si falla, la web se publica igual y se reintenta al día siguiente
@@ -75,17 +75,18 @@ jobs:
           printf '%s' "$NOTEBOOKLM_MASTER_TOKEN_JSON" > ~/.notebooklm/profiles/default/master_token.json
           unset NOTEBOOKLM_MASTER_TOKEN_JSON
           notebooklm auth refresh
-          python scripts/podcast_release.py
-
-      - name: Transcribir los pódcast nuevos (Whisper, para sus capítulos)
-        id: transcribe
-        if: github.event_name != 'push'
-        continue-on-error: true   # si falla, se reintenta al día siguiente
-        run: |
+          rc=0
+          # 1) Audio del pódcast de cada release nueva
+          python scripts/podcast_release.py || rc=$?
+          # 2) Transcripción (Whisper) de los pódcast que aún no la tienen
           pending=$(python -c "import json,pathlib; d=json.load(open('data/podcasts.json'))['podcasts']; print(' '.join(k for k in d if not pathlib.Path(f'data/podcasts/transcripcion-{k}.json').exists()))")
-          if [ -z "$pending" ]; then echo "No hay pódcast pendientes de transcribir."; exit 0; fi
-          pip install --quiet faster-whisper requests numpy
-          for d in $pending; do python scripts/transcribe_podcast.py "$d"; done
+          if [ -n "$pending" ]; then
+            pip install --quiet faster-whisper requests numpy
+            for d in $pending; do python scripts/transcribe_podcast.py "$d" || rc=1; done
+          fi
+          # 3) Capítulos con NotebookLM para los que tienen transcripción y aún no tienen capítulos
+          python scripts/podcast_chapters.py || rc=1
+          exit $rc
 
       - name: Guardar datos nuevos en el repositorio
         if: github.event_name != 'push'
@@ -155,7 +156,7 @@ jobs:
         uses: actions/deploy-pages@v4
 
       - name: Avisar si falló alguna descarga
-        if: steps.fetch.outcome == 'failure' || steps.fetch_sf.outcome == 'failure' || steps.releases.outcome == 'failure' || steps.podcast.outcome == 'failure' || steps.transcribe.outcome == 'failure'
+        if: steps.fetch.outcome == 'failure' || steps.fetch_sf.outcome == 'failure' || steps.releases.outcome == 'failure' || steps.podcast.outcome == 'failure'
         run: |
-          echo "La web se ha publicado, pero falló la descarga de sesiones (Braze o Salesforce) o de releases de Braze, o la generación del pódcast. Revisa los pasos 'Descargar ...' de esta ejecución." >&2
+          echo "La web se ha publicado, pero falló la descarga de sesiones (Braze o Salesforce) o de releases de Braze, o la generación del pódcast (audio, transcripción o capítulos). Revisa los pasos 'Descargar ...' de esta ejecución." >&2
           exit 1

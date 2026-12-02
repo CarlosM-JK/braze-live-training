@@ -24,7 +24,7 @@ Web interna de los grupos de referentes de Marketing Automation de Jakala, prote
 | `scripts/fetch_images.py` | Cada día busca la imagen oficial de las noticias de braze.com y salesforce.com. Si no hay, la web pone una ilustración de marca. |
 | `scripts/fetch_sessions.py` | Descarga las sesiones del calendario público de Braze Learning. |
 | `scripts/fetch_sessions_salesforce.py` | Descarga los próximos webinars de Salesforce (global, /eu/ y /es/) a `data/salesforce_sessions.json`. |
-| `scripts/transcribe_podcast.py` | Transcribe cada pódcast nuevo con Whisper (`data/podcasts/transcripcion-AAAA-MM-DD.json`); con esa transcripción, la tarea programada de Claude «Capítulos de pódcast» marca los capítulos en `data/podcasts.json`. |
+| `scripts/transcribe_podcast.py` | Transcribe cada pódcast nuevo con Whisper (`data/podcasts/transcripcion-AAAA-MM-DD.json`); con esa transcripción, `scripts/podcast_chapters.py` pide a NotebookLM los capítulos y los guarda en `data/podcasts.json`. Todo dentro del paso del pódcast del robot. |
 | `scripts/fetch_releases.py` | Lee braze.com/docs/releases/history y cada release de 2026 en adelante. |
 | `scripts/build_site.py` | Monta la web e inserta las sesiones dentro de las páginas. |
 | `scripts/staticrypt_template.html` | Pantalla de contraseña con la imagen de Jakala. |

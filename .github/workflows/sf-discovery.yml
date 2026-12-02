@@ -1,0 +1,17 @@
+name: Diagnóstico temporal webinars Salesforce
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/sf-discovery.yml", "scripts/tmp/**"]
+permissions:
+  contents: read
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python scripts/tmp/sf_discovery.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sfdiag
+          path: sfdiag/

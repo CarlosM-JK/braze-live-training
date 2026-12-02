@@ -1,6 +1,6 @@
 """Monta la web en la carpeta _site antes de cifrarla.
 
-- Copia las páginas (home del hub y apartado braze/ con sesiones, releases y actualidad) y la carpeta assets/.
+- Copia las páginas (home del hub, apartado braze/ (sesiones, releases y actualidad) y apartado salesforce/ (portada y sesiones)) y la carpeta assets/.
 - Inserta los datos (sesiones, releases, valoraciones del grupo y observatorio) dentro de
   cada página que los usa, para que queden cifrados junto con la página y no se publiquen sueltos.
 Lo ejecuta GitHub Actions (.github/workflows/update.yml).
@@ -17,9 +17,12 @@ PAGES = [
     "braze/sesiones/index.html",
     "braze/releases/index.html",
     "braze/actualidad/index.html",
+    "salesforce/index.html",
+    "salesforce/sesiones/index.html",
 ]
 DATA = {
     "/*__SESSIONS__*/null": "sessions.json",
+    "/*__SF_SESSIONS__*/null": "salesforce_sessions.json",
     "/*__RELEASES__*/null": "releases.json",
     "/*__RELNOTES__*/null": "releases_notas.json",
     "/*__ACTUALIDAD__*/null": "actualidad.json",

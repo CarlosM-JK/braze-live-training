@@ -44,6 +44,11 @@ jobs:
         continue-on-error: true   # si falla, se publica igualmente con los últimos datos buenos
         run: python scripts/fetch_sessions.py
 
+      - name: Descargar sesiones de Salesforce
+        id: fetch_sf
+        continue-on-error: true   # si falla, se publica igualmente con los últimos datos buenos
+        run: python scripts/fetch_sessions_salesforce.py
+
       - name: Descargar releases de Braze
         id: releases
         continue-on-error: true   # si falla, se publica con las últimas releases buenas
@@ -75,15 +80,16 @@ jobs:
       - name: Guardar datos nuevos en el repositorio
         if: github.event_name != 'push'
         run: |
-          git add -N data/releases.json 2>/dev/null || true
+          git add -N data/releases.json data/salesforce_sessions.json 2>/dev/null || true
           for f in data/podcasts.json data/podcasts assets/podcasts; do [ -e "$f" ] && git add -N "$f"; done
-          if git diff --quiet -- data/sessions.json data/releases.json data/actualidad.json data/podcasts.json data/podcasts assets/podcasts; then
+          if git diff --quiet -- data/sessions.json data/salesforce_sessions.json data/releases.json data/actualidad.json data/podcasts.json data/podcasts assets/podcasts; then
             echo "Sin cambios en sesiones, releases, actualidad ni pódcasts."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/sessions.json data/releases.json data/actualidad.json
+          [ -e data/salesforce_sessions.json ] && git add data/salesforce_sessions.json
           for f in data/podcasts.json data/podcasts assets/podcasts; do [ -e "$f" ] && git add "$f"; done
           git commit -m "Actualizar sesiones, releases, actualidad y pódcasts"
           git push
@@ -113,7 +119,7 @@ jobs:
             --template-button "Entrar / Enter" \
             --template-remember "Recordarme 30 días / Remember me" \
             --template-error "Contraseña incorrecta / Wrong password"
-          test -f ../_enc/_site/index.html && test -f ../_enc/_site/braze/index.html && test -f ../_enc/_site/braze/sesiones/index.html && test -f ../_enc/_site/braze/releases/index.html && test -f ../_enc/_site/braze/actualidad/index.html
+          test -f ../_enc/_site/index.html && test -f ../_enc/_site/braze/index.html && test -f ../_enc/_site/braze/sesiones/index.html && test -f ../_enc/_site/braze/releases/index.html && test -f ../_enc/_site/braze/actualidad/index.html && test -f ../_enc/_site/salesforce/index.html && test -f ../_enc/_site/salesforce/sesiones/index.html
 
       - name: Redirigir las direcciones antiguas (sesiones, releases, actualidad) a /braze/
         # Páginas sin contenido, solo redirigen; se añaden sin cifrar para que los enlaces antiguos sigan funcionando
@@ -138,8 +144,8 @@ jobs:
         if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
 
-      - name: Avisar si falló alguna descarga de Braze
-        if: steps.fetch.outcome == 'failure' || steps.releases.outcome == 'failure' || steps.podcast.outcome == 'failure'
+      - name: Avisar si falló alguna descarga
+        if: steps.fetch.outcome == 'failure' || steps.fetch_sf.outcome == 'failure' || steps.releases.outcome == 'failure' || steps.podcast.outcome == 'failure'
         run: |
-          echo "La web se ha publicado, pero falló la descarga de sesiones o releases de Braze, o la generación del pódcast. Revisa los pasos 'Descargar ...' de esta ejecución." >&2
+          echo "La web se ha publicado, pero falló la descarga de sesiones (Braze o Salesforce) o de releases de Braze, o la generación del pódcast. Revisa los pasos 'Descargar ...' de esta ejecución." >&2
           exit 1

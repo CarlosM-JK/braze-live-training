@@ -4,6 +4,8 @@ Web interna de los grupos de referentes de Marketing Automation de Jakala, prote
 
 - **Home** (`index.html`): elige herramienta. Braze está activa; Adobe y Salesforce, «Próximamente». Logos oficiales en `assets/logos/`.
 - **Braze · Portada** (`braze/index.html`): apartado del grupo Braze Experts Iberia con Chroco, próximas sesiones en horario ES, las últimas releases y Actualidad Braze.
+- **Salesforce · Portada** (`salesforce/index.html`): apartado Salesforce Experts Iberia con Chroco y las próximas sesiones; Producto y Actualidad, «Próximamente».
+- **Salesforce · Sesiones** (`salesforce/sesiones/index.html`): próximos webinars de Salesforce (webs global, Europa y España) en hora de Madrid, por área y producto, marcando los de horario ES.
 - **Actualidad** (`braze/actualidad/index.html`): noticias sobre Braze seleccionadas cada semana, con filtros por categoría, y el seguimiento de la compra por Salesforce.
 - **Sesiones** (`braze/sesiones/index.html`): calendario de las sesiones en directo de [Braze Learning](https://learning.braze.com/calendar) en hora de Madrid.
 - **Releases** (`braze/releases/index.html`): lanzamientos de Braze desde 2026 en una cronología con índice por meses; cada lanzamiento se despliega y muestra sus novedades en pestañas por sección, con la valoración del grupo. La portada muestra los cuatro últimos.
@@ -21,6 +23,7 @@ Web interna de los grupos de referentes de Marketing Automation de Jakala, prote
 | `data/actualidad.json` | Actualidad Braze: `noticias` (categoría, fuente, "por qué nos importa") y `salesforce` (fase, hitos y noticias con estado anunciado / rumoreado / disponible / análisis), en ES/EN/FR/IT. Lo prepara Claude cada semana. |
 | `scripts/fetch_images.py` | Cada día busca la imagen oficial de las noticias de braze.com y salesforce.com. Si no hay, la web pone una ilustración de marca. |
 | `scripts/fetch_sessions.py` | Descarga las sesiones del calendario público de Braze Learning. |
+| `scripts/fetch_sessions_salesforce.py` | Descarga los próximos webinars de Salesforce (global, /eu/ y /es/) a `data/salesforce_sessions.json`. |
 | `scripts/fetch_releases.py` | Lee braze.com/docs/releases/history y cada release de 2026 en adelante. |
 | `scripts/build_site.py` | Monta la web e inserta las sesiones dentro de las páginas. |
 | `scripts/staticrypt_template.html` | Pantalla de contraseña con la imagen de Jakala. |

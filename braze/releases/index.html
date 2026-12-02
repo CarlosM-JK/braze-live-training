@@ -216,7 +216,7 @@ function sectionsOf(r){
 }
 function evalBlock(r,it){
   const n=NOTES&&NOTES.items&&NOTES.items[r.date+"#"+it.id];
-  if(!n) return `<span class="pending">${T().pending}</span>`;
+  if(!n) return "";   /* sin valoración del grupo: no se muestra nada */
   const yn=v=>v==="si"||v==="sí"||v===true?T().yes:v==="no"||v===false?T().no:T().unknown;
   const rows=[];
   if(n.casos_uso) rows.push([T().evUse,esc(n.casos_uso)]);
@@ -224,7 +224,7 @@ function evalBlock(r,it){
   if(n.pedir!=null) rows.push([T().evAsk,yn(n.pedir)]);
   if(n.responsable) rows.push([T().evOwner,esc(n.responsable)]);
   if(n.comentario) rows.push([T().evNote,esc(n.comentario)]);
-  return rows.length?`<dl class="eval">${rows.map(x=>`<dt>${x[0]}</dt><dd>${x[1]}</dd>`).join("")}</dl>`:`<span class="pending">${T().pending}</span>`;
+  return rows.length?`<dl class="eval">${rows.map(x=>`<dt>${x[0]}</dt><dd>${x[1]}</dd>`).join("")}</dl>`:"";
 }
 
 function renderIndex(){

@@ -1,0 +1,38 @@
+name: Temporal · transcribir pódcast existentes
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/tmp-transcribir.yml"]
+permissions:
+  contents: write
+jobs:
+  transcribir:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        date: ["2026-11-12", "2026-10-15", "2026-09-17", "2026-08-20"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install faster-whisper==1.1.1
+      - run: python scripts/transcribe_podcast.py ${{ matrix.date }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: t-${{ matrix.date }}
+          path: data/podcasts/transcripcion-${{ matrix.date }}.json
+  guardar:
+    needs: transcribir
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: tmp-t, merge-multiple: true }
+      - run: |
+          cp tmp-t/*.json data/podcasts/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/podcasts/transcripcion-*.json
+          git commit -m "Transcripciones de los pódcast (Whisper)"
+          git pull --rebase
+          git push

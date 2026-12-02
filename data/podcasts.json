@@ -1,29 +1,169 @@
 {
- "_ayuda": "Pódcasts de releases generados con NotebookLM. Lo mantiene scripts/podcast_release.py.",
+ "_ayuda": "Pódcasts de releases generados con NotebookLM. Lo mantiene scripts/podcast_release.py. 'chapters': capítulos del episodio [{t: segundo de inicio, key: intro|datos|ia|shopify|orquestacion|canales|partners|sdk|cierre}], calculados a partir de la transcripción (data/podcasts/transcripcion-AAAA-MM-DD.json). Los títulos visibles los traduce la página.",
  "podcasts": {
   "2026-11-12": {
    "audio": "assets/podcasts/release-2026-11-12.m4a",
    "ficha": "data/podcasts/ficha-2026-11-12.md",
    "generado": "2026-11-15",
-   "notebook": "5836708f-3aab-494e-aa4c-6966165b2919"
+   "notebook": "5836708f-3aab-494e-aa4c-6966165b2919",
+   "chapters": [
+    {
+     "t": 0,
+     "key": "intro"
+    },
+    {
+     "t": 126,
+     "key": "datos"
+    },
+    {
+     "t": 420,
+     "key": "ia"
+    },
+    {
+     "t": 602,
+     "key": "shopify"
+    },
+    {
+     "t": 761,
+     "key": "orquestacion"
+    },
+    {
+     "t": 807,
+     "key": "sdk"
+    },
+    {
+     "t": 858,
+     "key": "cierre"
+    }
+   ]
   },
   "2026-10-15": {
    "audio": "assets/podcasts/release-2026-10-15.m4a",
    "ficha": "data/podcasts/ficha-2026-10-15.md",
    "generado": "2026-11-15",
-   "notebook": "87c5285d-1e3e-453e-ac77-2b0862873d9d"
+   "notebook": "87c5285d-1e3e-453e-ac77-2b0862873d9d",
+   "chapters": [
+    {
+     "t": 0,
+     "key": "intro"
+    },
+    {
+     "t": 129,
+     "key": "datos"
+    },
+    {
+     "t": 360,
+     "key": "ia"
+    },
+    {
+     "t": 578,
+     "key": "orquestacion"
+    },
+    {
+     "t": 729,
+     "key": "canales"
+    },
+    {
+     "t": 853,
+     "key": "shopify"
+    },
+    {
+     "t": 961,
+     "key": "partners"
+    },
+    {
+     "t": 1031,
+     "key": "sdk"
+    },
+    {
+     "t": 1062,
+     "key": "cierre"
+    }
+   ]
   },
   "2026-09-17": {
    "audio": "assets/podcasts/release-2026-09-17.m4a",
    "ficha": "data/podcasts/ficha-2026-09-17.md",
    "generado": "2026-11-15",
-   "notebook": "0953ae24-e6c7-4fcf-87bb-4a423d7a05c8"
+   "notebook": "0953ae24-e6c7-4fcf-87bb-4a423d7a05c8",
+   "chapters": [
+    {
+     "t": 0,
+     "key": "intro"
+    },
+    {
+     "t": 89,
+     "key": "datos"
+    },
+    {
+     "t": 382,
+     "key": "ia"
+    },
+    {
+     "t": 636,
+     "key": "shopify"
+    },
+    {
+     "t": 767,
+     "key": "orquestacion"
+    },
+    {
+     "t": 919,
+     "key": "canales"
+    },
+    {
+     "t": 1005,
+     "key": "partners"
+    },
+    {
+     "t": 1043,
+     "key": "sdk"
+    },
+    {
+     "t": 1073,
+     "key": "cierre"
+    }
+   ]
   },
   "2026-08-20": {
    "audio": "assets/podcasts/release-2026-08-20.m4a",
    "ficha": "data/podcasts/ficha-2026-08-20.md",
    "generado": "2026-11-16",
-   "notebook": "891bdb3b-249f-4e96-812e-4cead88faa8f"
+   "notebook": "891bdb3b-249f-4e96-812e-4cead88faa8f",
+   "chapters": [
+    {
+     "t": 0,
+     "key": "intro"
+    },
+    {
+     "t": 132,
+     "key": "datos"
+    },
+    {
+     "t": 331,
+     "key": "ia"
+    },
+    {
+     "t": 576,
+     "key": "orquestacion"
+    },
+    {
+     "t": 712,
+     "key": "canales"
+    },
+    {
+     "t": 794,
+     "key": "partners"
+    },
+    {
+     "t": 874,
+     "key": "sdk"
+    },
+    {
+     "t": 909,
+     "key": "cierre"
+    }
+   ]
   }
  }
 }

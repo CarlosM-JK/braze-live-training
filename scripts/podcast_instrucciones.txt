@@ -5,3 +5,4 @@ Dedica más tiempo a Shopify, a la IA de Braze y a las novedades de datos, expli
 Di siempre si cada funcionalidad está en GA, beta o early access, tal como indica la fuente. Si no tiene etiqueta, no digas que está en GA.
 Los cambios de SDK solo menciónalos, sin entrar en detalle.
 No inventes funcionalidades, fechas ni datos que no estén en la fuente.
+Organiza el episodio en bloques claros y anuncia en voz alta cada cambio de bloque con una frase corta (por ejemplo: "Pasamos a Shopify", "Vamos con la IA de Braze", "Ahora, orquestación", "Para terminar, los SDK"), para que se puedan marcar los capítulos del audio.

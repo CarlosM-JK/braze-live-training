@@ -106,6 +106,15 @@ button{font-family:inherit}
 .pod b{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--sky)}
 .pod span{font-size:14px;font-weight:600}
 .pod audio{flex:1 1 280px;min-width:0;height:36px}
+.pod .chap{flex:1 1 100%;display:flex;flex-direction:column;gap:10px;margin-top:4px;padding-top:14px;border-top:1px solid rgba(255,255,255,.18)}
+.pod .chap b{font-size:11px}
+.pod .chap ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.pod .chap button{display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:6px 12px;border:1px solid rgba(255,255,255,.35);background:transparent;color:var(--white);font:600 13px var(--font);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.pod .chap button:hover{border-color:var(--white)}
+.pod .chap button .ts{font-variant-numeric:tabular-nums;font-weight:800;color:var(--sky)}
+.pod .chap button[aria-current="true"]{background:var(--white);color:var(--jblue);border-color:var(--white)}
+.pod .chap button[aria-current="true"] .ts{color:var(--jblue-3)}
+.pod .chap button:focus-visible{outline:2px solid var(--sky);outline-offset:2px}
 .rel-btn .pod-tag{font-size:10.5px;font-weight:800;letter-spacing:.12em;color:var(--jblue-3)}
 .empty{padding:40px;border:1px dashed #c9cdd8;color:var(--muted-2);text-align:center}
 
@@ -165,7 +174,7 @@ let NOTES = /*__RELNOTES__*/null;
 let PODS = /*__PODCASTS__*/null;
 
 const I18N = {
- es:{ locale:"es-ES", home:"Inicio", pod:"PÓDCAST", podT:"Resumen en audio de esta release (generado con NotebookLM)", podTag:"PÓDCAST", nav1:"01 Formación", nav2:"02 Producto", nav3:"03 Actualidad", indexLabel:"Índice de lanzamientos",
+ es:{ chapH:"CAPÍTULOS", chap:{intro:"Introducción",datos:"Datos y reporting",ia:"BrazeAI",shopify:"Shopify",orquestacion:"Orquestación",canales:"Canales",partners:"Partners e integraciones",sdk:"SDK",cierre:"Cierre y reflexión"}, locale:"es-ES", home:"Inicio", pod:"PÓDCAST", podT:"Resumen en audio de esta release (generado con NotebookLM)", podTag:"PÓDCAST", nav1:"01 Formación", nav2:"02 Producto", nav3:"03 Actualidad", indexLabel:"Índice de lanzamientos",
   title:"Releases de Braze", lead:"Lanzamientos de producto publicados por Braze desde 2026. Despliega cada uno para ver sus novedades.",
   stR:"lanzamientos", stI:"funcionalidades", news:n=>`${n} novedades`, inGA:n=>`${n} en GA`, latest:"ÚLTIMO",
   labels:{ga:"GA",beta:"Beta",early:"Early access",none:"Sin etiqueta"},
@@ -173,7 +182,7 @@ const I18N = {
   pending:"Pendiente de valorar por el grupo", evUse:"Casos de uso", evInst:"¿La tenemos?", evAsk:"¿Pedirla?", evOwner:"Responsable", evNote:"Comentario",
   yes:"Sí", no:"No", unknown:"Por confirmar", noData:"Todavía no hay datos de releases. Se cargarán en la próxima actualización automática.",
   src:d=>`Fuente: release notes oficiales de Braze · Actualizado el ${d}` },
- en:{ locale:"en-GB", home:"Home", pod:"PODCAST", podT:"Audio summary of this release (generated with NotebookLM, in Spanish)", podTag:"PODCAST", nav1:"01 Training", nav2:"02 Product", nav3:"03 News", indexLabel:"Release index",
+ en:{ chapH:"CHAPTERS", chap:{intro:"Introduction",datos:"Data & reporting",ia:"BrazeAI",shopify:"Shopify",orquestacion:"Orchestration",canales:"Channels",partners:"Partners & integrations",sdk:"SDK",cierre:"Wrap-up"}, locale:"en-GB", home:"Home", pod:"PODCAST", podT:"Audio summary of this release (generated with NotebookLM, in Spanish)", podTag:"PODCAST", nav1:"01 Training", nav2:"02 Product", nav3:"03 News", indexLabel:"Release index",
   title:"Braze releases", lead:"Product releases published by Braze since 2026. Expand each one to see what's new.",
   stR:"releases", stI:"features", news:n=>`${n} updates`, inGA:n=>`${n} in GA`, latest:"LATEST",
   labels:{ga:"GA",beta:"Beta",early:"Early access",none:"No label"},
@@ -181,7 +190,7 @@ const I18N = {
   pending:"Pending group assessment", evUse:"Use cases", evInst:"Do we have it?", evAsk:"Request it?", evOwner:"Owner", evNote:"Comment",
   yes:"Yes", no:"No", unknown:"To be confirmed", noData:"No release data yet. It will load on the next automatic update.",
   src:d=>`Source: official Braze release notes · Updated on ${d}` },
- fr:{ locale:"fr-FR", home:"Accueil", pod:"PODCAST", podT:"Résumé audio de cette release (généré avec NotebookLM, en espagnol)", podTag:"PODCAST", nav1:"01 Formation", nav2:"02 Produit", nav3:"03 Actualités", indexLabel:"Index des releases",
+ fr:{ chapH:"CHAPITRES", chap:{intro:"Introduction",datos:"Données et reporting",ia:"BrazeAI",shopify:"Shopify",orquestacion:"Orchestration",canales:"Canaux",partners:"Partenaires et intégrations",sdk:"SDK",cierre:"Conclusion"}, locale:"fr-FR", home:"Accueil", pod:"PODCAST", podT:"Résumé audio de cette release (généré avec NotebookLM, en espagnol)", podTag:"PODCAST", nav1:"01 Formation", nav2:"02 Produit", nav3:"03 Actualités", indexLabel:"Index des releases",
   title:"Releases Braze", lead:"Les lancements produit publiés par Braze depuis 2026. Dépliez-en un pour voir ses nouveautés.",
   stR:"lancements", stI:"fonctionnalités", news:n=>`${n} nouveautés`, inGA:n=>`${n} en GA`, latest:"DERNIER",
   labels:{ga:"GA",beta:"Bêta",early:"Early access",none:"Sans étiquette"},
@@ -189,7 +198,7 @@ const I18N = {
   pending:"Évaluation du groupe en attente", evUse:"Cas d'usage", evInst:"L'avons-nous ?", evAsk:"La demander ?", evOwner:"Responsable", evNote:"Commentaire",
   yes:"Oui", no:"Non", unknown:"À confirmer", noData:"Pas encore de données. Elles arriveront à la prochaine mise à jour automatique.",
   src:d=>`Source : release notes officielles de Braze · Mis à jour le ${d}` },
- it:{ locale:"it-IT", home:"Home", pod:"PODCAST", podT:"Riepilogo audio di questa release (generato con NotebookLM, in spagnolo)", podTag:"PODCAST", nav1:"01 Formazione", nav2:"02 Prodotto", nav3:"03 Attualità", indexLabel:"Indice delle release",
+ it:{ chapH:"CAPITOLI", chap:{intro:"Introduzione",datos:"Dati e reporting",ia:"BrazeAI",shopify:"Shopify",orquestacion:"Orchestrazione",canales:"Canali",partners:"Partner e integrazioni",sdk:"SDK",cierre:"Chiusura"}, locale:"it-IT", home:"Home", pod:"PODCAST", podT:"Riepilogo audio di questa release (generato con NotebookLM, in spagnolo)", podTag:"PODCAST", nav1:"01 Formazione", nav2:"02 Prodotto", nav3:"03 Attualità", indexLabel:"Indice delle release",
   title:"Release di Braze", lead:"Le release di prodotto pubblicate da Braze dal 2026. Espandine una per vedere le novità.",
   stR:"release", stI:"funzionalità", news:n=>`${n} novità`, inGA:n=>`${n} in GA`, latest:"ULTIMA",
   labels:{ga:"GA",beta:"Beta",early:"Early access",none:"Senza etichetta"},
@@ -215,6 +224,25 @@ function sectionsOf(r){
   const m=new Map(); r.items.forEach(it=>m.set(it.section,(m.get(it.section)||0)+1));
   return [...m.entries()].sort((a,b)=>(/^sdk/i.test(a[0])-/^sdk/i.test(b[0]))||(b[1]-a[1]));
 }
+/* Capítulos del pódcast: saltar a un punto y resaltar el que está sonando */
+const mmss=t=>`${Math.floor(t/60)}:${String(Math.floor(t%60)).padStart(2,"0")}`;
+function chaptersBlock(pod){
+  const ch=pod.chapters||[];
+  if(ch.length<2) return "";
+  return `<div class="chap"><b>${T().chapH}</b><ol>${ch.map(c=>`<li><button type="button" data-seek="${c.t}"><span class="ts">${mmss(c.t)}</span><span>${esc(T().chap[c.key]||c.key)}</span></button></li>`).join("")}</ol></div>`;
+}
+document.addEventListener("click",ev=>{
+  const b=ev.target.closest(".chap button[data-seek]"); if(!b) return;
+  const a=b.closest(".pod").querySelector("audio"), t=+b.dataset.seek;
+  const go=()=>{ a.currentTime=t; a.play().catch(()=>{}); };
+  if(a.readyState>=1) go(); else { a.addEventListener("loadedmetadata",go,{once:true}); a.load(); }
+});
+document.addEventListener("timeupdate",ev=>{
+  const a=ev.target; if(!(a instanceof HTMLAudioElement)) return;
+  const btns=[...a.closest(".pod").querySelectorAll(".chap button")];
+  let cur=null; btns.forEach(b=>{ if(+b.dataset.seek<=a.currentTime+0.5) cur=b; });
+  btns.forEach(b=>b.setAttribute("aria-current", b===cur ? "true" : "false"));
+},true);
 function evalBlock(r,it){
   const n=NOTES&&NOTES.items&&NOTES.items[r.date+"#"+it.id];
   if(!n) return "";   /* sin valoración del grupo: no se muestra nada */
@@ -240,7 +268,7 @@ function panel(r){
   const its=r.items.filter(i=>i.section===cur);
   const pod=PODS&&PODS.podcasts&&PODS.podcasts[r.date];
   return `<div class="panel">
-    ${pod?`<div class="pod"><b>${T().pod}</b><span>${T().podT}</span><audio controls preload="none" src="../../${esc(pod.audio)}"></audio></div>`:""}
+    ${pod?`<div class="pod"><b>${T().pod}</b><span>${T().podT}</span><audio controls preload="none" src="../../${esc(pod.audio)}"></audio>${chaptersBlock(pod)}</div>`:""}
     <div class="tabs" role="tablist">${secs.map(([s,n])=>`<button type="button" class="tab" role="tab" data-d="${r.date}" data-s="${esc(s)}" aria-selected="${s===cur}">${esc(s)}<span>${n}</span></button>`).join("")}</div>
     <div class="grid" role="tabpanel">${its.map(it=>`
       <article class="item" id="${esc(r.date+"-"+it.id)}">

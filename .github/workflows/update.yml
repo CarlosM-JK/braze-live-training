@@ -77,6 +77,16 @@ jobs:
           notebooklm auth refresh
           python scripts/podcast_release.py
 
+      - name: Transcribir los pódcast nuevos (Whisper, para sus capítulos)
+        id: transcribe
+        if: github.event_name != 'push'
+        continue-on-error: true   # si falla, se reintenta al día siguiente
+        run: |
+          pending=$(python -c "import json,pathlib; d=json.load(open('data/podcasts.json'))['podcasts']; print(' '.join(k for k in d if not pathlib.Path(f'data/podcasts/transcripcion-{k}.json').exists()))")
+          if [ -z "$pending" ]; then echo "No hay pódcast pendientes de transcribir."; exit 0; fi
+          pip install --quiet faster-whisper requests numpy
+          for d in $pending; do python scripts/transcribe_podcast.py "$d"; done
+
       - name: Guardar datos nuevos en el repositorio
         if: github.event_name != 'push'
         run: |
@@ -145,7 +155,7 @@ jobs:
         uses: actions/deploy-pages@v4
 
       - name: Avisar si falló alguna descarga
-        if: steps.fetch.outcome == 'failure' || steps.fetch_sf.outcome == 'failure' || steps.releases.outcome == 'failure' || steps.podcast.outcome == 'failure'
+        if: steps.fetch.outcome == 'failure' || steps.fetch_sf.outcome == 'failure' || steps.releases.outcome == 'failure' || steps.podcast.outcome == 'failure' || steps.transcribe.outcome == 'failure'
         run: |
           echo "La web se ha publicado, pero falló la descarga de sesiones (Braze o Salesforce) o de releases de Braze, o la generación del pódcast. Revisa los pasos 'Descargar ...' de esta ejecución." >&2
           exit 1

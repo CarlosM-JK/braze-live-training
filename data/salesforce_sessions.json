@@ -1,0 +1,453 @@
+{
+ "updated": "2026-12-03T08:39:35+01:00",
+ "source": "https://www.salesforce.com/events/webinars/",
+ "timezone": "Europe/Madrid",
+ "count": 31,
+ "events": [
+  {
+   "title": "Data 360 Fast-Start Playbook",
+   "description": "Descubre cómo los Datablazers ordenan datos desordenados, potencian la IA y logran un ROI rápido, sin necesidad de un gran proyecto de limpieza.",
+   "start": "2026-12-03T11:00:00+01:00",
+   "end": "2026-12-03T11:45:00+01:00",
+   "duration": 45,
+   "url": "https://www.salesforce.com/es/events/webinars/data-360-fast-start-playbook-es/",
+   "lang": "es",
+   "edition": "espana",
+   "products": [
+    "Data 360"
+   ],
+   "industries": []
+  },
+  {
+   "title": "Automate Salesforce app development and delivery with trusted agents",
+   "description": "Discover Lifecycle Center. Learn how to govern coding agents across your development lifecycle. Build, test, and deploy using autonomous agents.",
+   "start": "2026-12-03T18:00:00+01:00",
+   "end": "2026-12-03T19:00:00+01:00",
+   "duration": 60,
+   "url": "https://www.salesforce.com/events/webinars/automate-salesforce-app-dev-and-delivery-with-trusted-agents/",
+   "lang": "en",
+   "edition": "global",
+   "products": [
+    "Einstein 1 Platform",
+    "Salesforce Platform"
+   ],
+   "industries": []
+  },
+  {
+   "title": "Turning AI Agents into Marketing Teammates",
+   "description": "See how new Marketing Cloud skills let the AI agent of your choice build segments and launch campaigns in plain language. Spend less time operating software and more time deciding what happens next.",
+   "start": "2026-12-08T18:00:00+01:00",
+   "end": "2026-12-08T19:00:00+01:00",
+   "duration": 60,
+   "url": "https://www.salesforce.com/events/webinars/turning-ai-agents-into-marketing-teammates/",
+   "lang": "en",
+   "edition": "global",
+   "products": [
+    "Marketing Cloud"
+   ],
+   "industries": []
+  },
+  {
+   "title": "Your Data Lake isn’t a Decision Engine (Yet): How Tableau Closes the Gap Between",
+   "description": "Cloud data lakes store everything but don’t put answers in business teams’ hands. See how pairing Tableau with your lake creates a unified analytics layer to cut bottlenecks, control costs, and deliver self-service visibility.",
+   "start": "2026-12-08T20:00:00+01:00",
+   "end": "2026-12-08T21:00:00+01:00",
+   "duration": 60,
+   "url": "https://www.salesforce.com/events/webinars/data-lake-decision-engine-tableau/",
+   "lang": "en",
+   "edition": "global",
+   "products": [
+    "Tableau"
+   ],
+   "industries": []
+  },
+  {
+   "title": "From HQ to the frontline: Slack for wherever work happens",
+   "description": "See how Slack Frontline connects everyone who doesn’t work behind a desk to head office and the applications your business runs on. Live, 9 December, 11:00 CET",
+   "start": "2026-12-09T11:00:00+01:00",
+   "end": "2026-12-09T11:45:00+01:00",
+   "duration": 45,
+   "url": "https://www.salesforce.com/eu/events/webinars/from-hq-to-the-front-line-slack/",
+   "lang": "en",
+   "edition": "europa",
+   "products": [
+    "Slack"
+   ],
+   "industries": []
+  },
+  {
+   "title": "Salesforce Help's AI Agent: Live in 3 Weeks, with Seamless Handoffs to Humans",
+   "description": "See how Salesforce launched an AI agent on Salesforce Help in three weeks. Learn how it resolves complex cases on its own, hands off to human reps with full context in Service Cloud, and what team and skills you need to do the same.",
+   "start": "2026-12-09T20:00:00+01:00",
+   "end": "2026-12-09T21:00:00+01:00",
+   "duration": 60,
+   "url": "https://www.salesforce.com/events/webinars/ai-agents-and-humans-solve-complex-cases/",
+   "lang": "en",
+   "edition": "global",
+   "products": [
+    "Service Cloud"
+   ],
+   "industries": []
+  },
+  {
+   "title": "Comunicaciones Proactivas para transformar el día a día del Ciudadano",
+   "description": "IA + Nuevas formas y canales de Interacción - Comunicaciones Proactivas para transformar el día a día del Ciudadano",
+   "start": "2026-12-10T10:00:00+01:00",
+   "end": "2026-12-10T11:00:00+01:00",
+   "duration": 60,
+   "url": "https://www.salesforce.com/es/events/webinars/ia-nuevas-formas-interaccion-comunicaciones-proactivas/",
+   "lang": "es",
+   "edition": "espana",
+   "products": [
+    "Agentforce",
+    "Marketing Cloud"
+   ],
+   "industries": []
+  },
+  {
+   "title": "The Data 360 Fast-Start Playbook",
+   "description": "Learn from Datablazers how to fix messy data, power AI, and drive ROI fast without a massive cleanup project.",
+   "start": "2026-12-10T11:00:00+01:00",
+   "end": "2026-12-10T11:45:00+01:00",
+   "duration": 45,
+   "url": "https://www.salesforce.com/eu/events/webinars/data-360-fast-start-playbook/",
+   "lang": "en",
+   "edition": "europa",
+   "products": [
+    "Data 360"
+   ],
+   "industries": []
+  },
+  {
+   "title": "Scale Insurance Productivity with Agentforce",
+   "description": "Discover how leading insurers use trusted AI and core systems to boost producer capacity, streamline workflows, and drive policyholder retention.",
+   "start": "2026-12-10T18:00:00+01:00",
+   "end": "2026-12-10T19:00:00+01:00",
+   "duration": 60,
+   "url": "https://www.salesforce.com/events/webinars/insurance-firms-scale-producer-productivity/",
+   "lang": "en",
+   "edition": "global",
+   "products": [],
+   "industries": [
+    "Financial Services"
+   ]
+  },
+  {
+   "title": "Giving Tuesday Recap: What Worked and What's Next in Nonprofit Fundraising (74)",
+   "description": "Get a first look at Giving Tuesday trends: revenue is up, but second gifts are falling. Learn how to beat the capacity trap and avoid burnout, and see how Nonprofit agents help fundraisers follow up with trust built in",
+   "start": "2026-12-10T20:00:00+01:00",
+   "end": "2026-12-10T21:00:00+01:00",
+   "duration": 60,
+   "url": "https://www.salesforce.com/events/webinars/ngo-webinar/",
+   "lang": "en",
+   "edition": "global",
+   "products": [
+    "Nonprofit Cloud"
+   ],
+   "industries": [
+    "Nonprofit"
+   ]
+  },
+  {
+   "title": "Salesforce Help's AI Agent: Live in 3 Weeks, with Seamless Handoffs to Humans",
+   "description": "See how Salesforce launched an AI agent on Salesforce Help in three weeks. Learn how it resolves complex cases on its own, hands off to human reps with full context in Service Cloud, and what team and skills you need to do the same.",
+   "start": "2026-12-15T11:00:00+01:00",
+   "end": "2026-12-15T12:00:00+01:00",
+   "duration": 60,
+   "url": "https://www.salesforce.com/eu/events/webinars/en-ai-agents-and-humans-solve-complex-cases/",
+   "lang": "en",
+   "edition": "europa",
+   "products": [],
+   "industries": []
+  },
+  {
+   "title": "Build Your Agentic Service Portal in 45 Minutes: A Hands-On Workshop",
+   "description": "Build an agentic self-service portal in under 45 minutes. No code required. With a Salesforce expert guiding you live, you'll launch a portal that resolves customer issues on its own, cuts case volume, and lifts CSAT.",
+   "start": "2026-12-15T18:00:00+01:00",
+   "end": "2026-12-15T19:00:00+01:00",
+   "duration": 60,
+   "url": "https://www.salesforce.com/events/webinars/build-your-service-portal-hands-on-workshop/",
+   "lang": "en",
+   "edition": "global",
+   "products": [
+    "Service Cloud"
+   ],
+   "industries": []
+  },
+  {
+   "title": "Powering Agentic Ad Sales Across Every Platform",
+   "description": "Learn how Salesforce brings trusted context and agents to where your ad sales team already works — so every RFP moves from intake to pitch deck faster, and reps spend their time on strategy, not manual workflows.",
+   "start": "2026-12-15T20:00:00+01:00",
+   "end": "2026-12-15T21:00:00+01:00",
+   "duration": 60,
+   "url": "https://www.salesforce.com/events/webinars/powering-agentic-ad-sales-across-every-platform/",
+   "lang": "en",
+   "edition": "global",
+   "products": [
+    "Media"
+   ],
+   "industries": []
+  },
+  {
+   "title": "Enroll the Right Students Faster with AI Agents and Education Cloud",
+   "description": "See how Education Cloud and Agentforce help recruitment and admissions teams engage prospects 24/7, streamline applications and reviews, and track the full funnel on one unified platform.",
+   "start": "2026-12-16T18:00:00+01:00",
+   "end": "2026-12-16T19:00:00+01:00",
+   "duration": 60,
+   "url": "https://www.salesforce.com/events/webinars/edu-webinar-student-enrollment-agents/",
+   "lang": "en",
+   "edition": "global",
+   "products": [
+    "Education Cloud"
+   ],
+   "industries": [
+    "Education"
+   ]
+  },
+  {
+   "title": "Winter ’27 Live Demo: Stop Billing by Spreadsheet",
+   "description": "See the Winter ’27 release in a live demo: automated invoicing, collections and payment matching for usage, milestone and hybrid contracts, plus the 6 areas shaping what’s next for Revenue Cloud Billing.",
+   "start": "2026-12-16T20:00:00+01:00",
+   "end": "2026-12-16T20:30:00+01:00",
+   "duration": 30,
+   "url": "https://www.salesforce.com/events/webinars/revenue-cloud-billing-winter-release-27/",
+   "lang": "en",
+   "edition": "global",
+   "products": [
+    "Revenue Cloud"
+   ],
+   "industries": []
+  },
+  {
+   "title": "AI-First Operations: How Salesforce Is Running a Faster, More Efficient Business",
+   "description": "See how Salesforce is using Regrello to reduce manual work, eliminate bottlenecks, and run a more efficient business. Explore real-world use cases, see a live demo, and learn how we're scaling AI-first operations.",
+   "start": "2026-12-17T18:00:00+01:00",
+   "end": "2026-12-17T19:00:00+01:00",
+   "duration": 60,
+   "url": "https://www.salesforce.com/events/webinars/ai-first-operations/",
+   "lang": "en",
+   "edition": "global",
+   "products": [
+    "Agentforce",
+    "Regrello"
+   ],
+   "industries": []
+  },
+  {
+   "title": "3 Steps to Run Sales Cloud Inside Microsoft Teams",
+   "description": "Learn 3 steps to bring Sales Cloud into Microsoft Teams. Act on deal insights, update records, and track pipeline without switching tabs.",
+   "start": "2026-12-17T20:00:00+01:00",
+   "end": "2026-12-17T21:00:00+01:00",
+   "duration": 60,
+   "url": "https://www.salesforce.com/events/webinars/3-steps-teams-sales-webinar/",
+   "lang": "en",
+   "edition": "global",
+   "products": [
+    "Sales Cloud"
+   ],
+   "industries": []
+  },
+  {
+   "title": "What If the Agent That Generated Marketing’s Pipeline Helped Sales Close It?",
+   "description": "See Piper for Marketing and the new Piper for Sales in action. Discover how one AI agent engages and qualifies buyers across the website and email, and brings that buyer context into virtual sales calls to help move deals forward.",
+   "start": "2027-01-05T18:00:00+01:00",
+   "end": "2027-01-05T19:00:00+01:00",
+   "duration": 60,
+   "url": "https://www.salesforce.com/events/webinars/the-agent-that-generated-marketing-pipeline-can-help-sales-close-it/",
+   "lang": "en",
+   "edition": "global",
+   "products": [
+    "Marketing Cloud"
+   ],
+   "industries": []
+  },
+  {
+   "title": "Connect Your Frontline to HQ and Manage Every Shift in One Place",
+   "description": "Most frontline teams run on group texts and paper schedules, disconnected from HQ. See how Slack Frontline gives them one simple, secure place to manage the shift, stay connected and share what's happening on the floor.",
+   "start": "2027-01-05T20:00:00+01:00",
+   "end": "2027-01-05T21:00:00+01:00",
+   "duration": 60,
+   "url": "https://www.salesforce.com/events/webinars/slack-frontline-cbs-connect-every-shift/",
+   "lang": "en",
+   "edition": "global",
+   "products": [
+    "Slack"
+   ],
+   "industries": [
+    "Travel, Transportation, and Hospitality"
+   ]
+  },
+  {
+   "title": "Good Bots vs. Bad Bots: Navigating Retail’s Agentic Tipping Point",
+   "description": "Learn how to manage good vs. bad bots and redefine retail success metrics in the new agentic era.",
+   "start": "2027-01-06T18:00:00+01:00",
+   "end": "2027-01-06T19:00:00+01:00",
+   "duration": 60,
+   "url": "https://www.salesforce.com/events/webinars/good-bots-vs-bad-bots-retail-agentic-tipping-point/",
+   "lang": "en",
+   "edition": "global",
+   "products": [
+    "Commerce Cloud"
+   ],
+   "industries": []
+  },
+  {
+   "title": "Turn Customer Conversations into Revenue Action with Sales Cloud",
+   "description": "The most important detail in your deal was probably said on a call. See live demos from the Momentum product experts of how Sales Cloud captures every conversation, helps you move deals forward with the real picture, and turns signals into action.",
+   "start": "2027-01-07T20:00:00+01:00",
+   "end": "2027-01-07T21:00:00+01:00",
+   "duration": 60,
+   "url": "https://www.salesforce.com/events/webinars/turn-customer-conversations-into-revenue-webinar/",
+   "lang": "en",
+   "edition": "global",
+   "products": [
+    "Sales Cloud"
+   ],
+   "industries": []
+  },
+  {
+   "title": "From Compliance to Confidence: Securing Data and AI in Health & Life Sciences",
+   "description": "Healthcare and life sciences organizations are putting AI to work on their most sensitive data. Join Salesforce security experts for a practical conversation on protecting data and AI in regulated environments.",
+   "start": "2027-01-12T18:00:00+01:00",
+   "end": "2027-01-12T19:00:00+01:00",
+   "duration": 60,
+   "url": "https://www.salesforce.com/events/webinars/securing-data-and-ai-healthcare-life-sciences/",
+   "lang": "en",
+   "edition": "global",
+   "products": [
+    "Health Cloud"
+   ],
+   "industries": [
+    "Healthcare and Life Sciences"
+   ]
+  },
+  {
+   "title": "Spring ’27 Platform Roadmap for Builders & Admins: Build Fast, Scale AI Securely",
+   "description": "Get a sneak preview of the Spring ’27 Salesforce Platform innovations, from AI-powered development and flexible UI frameworks to scalable compute, agent observability, and data security. Hear from experts and get ahead of your 2027 technical roadmap.",
+   "start": "2027-01-12T18:00:00+01:00",
+   "end": "2027-01-12T19:00:00+01:00",
+   "duration": 60,
+   "url": "https://www.salesforce.com/events/webinars/spring-platform-roadmap-for-builders-and-admins/",
+   "lang": "en",
+   "edition": "global",
+   "products": [
+    "Einstein 1 Platform"
+   ],
+   "industries": []
+  },
+  {
+   "title": "Nuevas ediciones de Sales & Service para la empresa agéntica",
+   "description": "Descubra las ediciones Core, Advanced y Max de Salesforce para Sales y Service Cloud: IA nativa, gobernanza y datos fiables para actuar con total confianza.",
+   "start": "2027-01-13T13:00:00+01:00",
+   "end": "2027-01-13T13:45:00+01:00",
+   "duration": 45,
+   "url": "https://www.salesforce.com/es/events/webinars/sales-service-max-webinar-es/",
+   "lang": "es",
+   "edition": "espana",
+   "products": [
+    "Sales Cloud",
+    "Service Cloud",
+    "Sales and Service Cloud"
+   ],
+   "industries": []
+  },
+  {
+   "title": "5 Steps to Design AI Agents That Deliver True Business Value",
+   "description": "Deploying an agent is only the beginning. Join Salesforce experts for a five-step framework that anchors AI agents in measurable business goals, while turning them into a real driver of how work gets done.",
+   "start": "2027-01-14T20:00:00+01:00",
+   "end": "2027-01-14T21:00:00+01:00",
+   "duration": 60,
+   "url": "https://www.salesforce.com/events/webinars/5-steps-to-design-ai-agents-that-deliver-true-business-value/",
+   "lang": "en",
+   "edition": "global",
+   "products": [
+    "Customer Success"
+   ],
+   "industries": []
+  },
+  {
+   "title": "Trusted Context for Every Agent: Introducing Agent Memory",
+   "description": "Get a first look at Agent Memory, new from Data 360. Learn how to turn enterprise knowledge into trusted context for every agent, model, and harness. Watch a demo and get your questions answered live.",
+   "start": "2027-01-14T20:00:00+01:00",
+   "end": "2027-01-14T21:00:00+01:00",
+   "duration": 60,
+   "url": "https://www.salesforce.com/events/webinars/trusted-context-for-every-agent/",
+   "lang": "en",
+   "edition": "global",
+   "products": [
+    "Data 360"
+   ],
+   "industries": []
+  },
+  {
+   "title": "Winter ’27 Live Demo: Stop Billing by Spreadsheet",
+   "description": "See the Winter ’27 release in a live demo: automated invoicing, collections and payment matching for usage, milestone and hybrid contracts, plus the 6 areas shaping what’s next for Revenue Cloud Billing.",
+   "start": "2027-01-19T11:00:00+01:00",
+   "end": "2027-01-19T11:45:00+01:00",
+   "duration": 45,
+   "url": "https://www.salesforce.com/eu/events/webinars/revenue-cloud-billing-winter-release-27-emea/",
+   "lang": "en",
+   "edition": "europa",
+   "products": [
+    "Revenue Cloud"
+   ],
+   "industries": []
+  },
+  {
+   "title": "Vibe code analytics with any agent — host and scale on Tableau",
+   "description": "Beyond vibe coding: Learn how to create conversationally built AI data apps using Claude or ChatGPT, ground them in governed data for guaranteed accuracy, and publish securely at scale with Tableau Data Apps.",
+   "start": "2027-01-20T15:00:00+01:00",
+   "end": "2027-01-20T15:45:00+01:00",
+   "duration": 45,
+   "url": "https://www.salesforce.com/eu/events/webinars/vibe-code-host-scale-dashboards-tableau-data-apps-emea/",
+   "lang": "en",
+   "edition": "europa",
+   "products": [
+    "Tableau"
+   ],
+   "industries": []
+  },
+  {
+   "title": "Crea análisis con vibe coding y agentes: aloja y escala en Tableau",
+   "description": "Más allá del vibe coding: crea apps de datos con IA conversacional usando Claude o ChatGPT, básalas en datos gobernados para garantizar la precisión y publícalas de forma segura y a escala con Tableau Data Apps.",
+   "start": "2027-01-21T11:00:00+01:00",
+   "end": "2027-01-21T11:45:00+01:00",
+   "duration": 45,
+   "url": "https://www.salesforce.com/es/events/webinars/vibe-code-host-scale-dashboards-tableau-data-apps-es/",
+   "lang": "es",
+   "edition": "espana",
+   "products": [
+    "Tableau"
+   ],
+   "industries": []
+  },
+  {
+   "title": "Less Admin, More Underwriting: Meet Agentic Insurance Underwriting",
+   "description": "Get a first look at Agentic Insurance Underwriting. See a demo of agents that cut manual admin so underwriters can focus on the right risks, hear from a customer, and preview the roadmap.",
+   "start": "2027-01-21T18:00:00+01:00",
+   "end": "2027-01-21T19:00:00+01:00",
+   "duration": 60,
+   "url": "https://www.salesforce.com/events/webinars/agentic-insurance-underwriting-first-look/",
+   "lang": "en",
+   "edition": "global",
+   "products": [],
+   "industries": [
+    "Financial Services"
+   ]
+  },
+  {
+   "title": "Missionforce Community of Practice: Making Service Simple at Scale",
+   "description": "Join the Missionforce Community of Practice for a state of the industry briefing from Salesforce Government Affairs, plus live Q&A on helping citizens, Service members, and constituents find and finish what they need.",
+   "start": "2027-01-27T17:00:00+01:00",
+   "end": "2027-01-27T18:00:00+01:00",
+   "duration": 60,
+   "url": "https://www.salesforce.com/events/webinars/pubsec-webinar-making-service-simple/",
+   "lang": "en",
+   "edition": "global",
+   "products": [],
+   "industries": [
+    "Public Sector"
+   ]
+  }
+ ]
+}

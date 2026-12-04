@@ -15,8 +15,11 @@ Web interna de los grupos de referentes de Marketing Automation de Jakala, prote
 | Archivo | Qué hace |
 |---|---|
 | `index.html`, `braze/…/index.html` | Las páginas (diseño y textos en ES/EN/FR/IT). |
+| `assets/css/hub.css` | Estilos compartidos por todas las páginas: colores, tipografía, cabecera, pie, botones, filtros. Las reglas de diseño están en `DESIGN.md`. |
+| `assets/css/portada.css`, `assets/js/portada.js` | Diseño y lógica de las portadas de cada herramienta (Chroco, la ruta de las próximas dos semanas, agenda, releases y actualidad). Sin datos: los datos siguen dentro de cada página, cifrados. |
+| `assets/fonts/` | Tipografía Archivo (licencia OFL), alojada aquí en vez de en Google Fonts. |
 | `scripts/redirects/` | Redirigen las direcciones antiguas (`/sesiones/`, `/releases/`, `/actualidad/`) a `/braze/…`. |
-| `assets/` | Logos de Jakala, logos de las herramientas (`logos/`) y las tres poses de Chroco. |
+| `assets/` | Logos de Jakala, logos de las herramientas (`logos/`), las tres poses de Chroco, ilustraciones, estilos, scripts y tipografía. |
 | `data/sessions.json` | Sesiones de Braze Learning. Lo actualiza el robot. |
 | `data/releases.json` | Release notes de Braze desde 2026. Lo actualiza el robot. |
 | `data/releases_notas.json` | Valoración del grupo por funcionalidad (casos de uso, si la tenemos, si pedirla, responsable). Se edita a mano. |

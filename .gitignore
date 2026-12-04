@@ -1,0 +1,5 @@
+# Salida del montaje y del cifrado (los genera el robot)
+_site/
+_enc/
+__pycache__/
+*.pyc

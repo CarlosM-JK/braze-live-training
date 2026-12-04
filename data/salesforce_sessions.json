@@ -1,38 +1,9 @@
 {
- "updated": "2026-12-03T08:39:35+01:00",
+ "updated": "2026-12-04T07:19:54+01:00",
  "source": "https://www.salesforce.com/events/webinars/",
  "timezone": "Europe/Madrid",
- "count": 31,
+ "count": 30,
  "events": [
-  {
-   "title": "Data 360 Fast-Start Playbook",
-   "description": "Descubre cómo los Datablazers ordenan datos desordenados, potencian la IA y logran un ROI rápido, sin necesidad de un gran proyecto de limpieza.",
-   "start": "2026-12-03T11:00:00+01:00",
-   "end": "2026-12-03T11:45:00+01:00",
-   "duration": 45,
-   "url": "https://www.salesforce.com/es/events/webinars/data-360-fast-start-playbook-es/",
-   "lang": "es",
-   "edition": "espana",
-   "products": [
-    "Data 360"
-   ],
-   "industries": []
-  },
-  {
-   "title": "Automate Salesforce app development and delivery with trusted agents",
-   "description": "Discover Lifecycle Center. Learn how to govern coding agents across your development lifecycle. Build, test, and deploy using autonomous agents.",
-   "start": "2026-12-03T18:00:00+01:00",
-   "end": "2026-12-03T19:00:00+01:00",
-   "duration": 60,
-   "url": "https://www.salesforce.com/events/webinars/automate-salesforce-app-dev-and-delivery-with-trusted-agents/",
-   "lang": "en",
-   "edition": "global",
-   "products": [
-    "Einstein 1 Platform",
-    "Salesforce Platform"
-   ],
-   "industries": []
-  },
   {
    "title": "Turning AI Agents into Marketing Teammates",
    "description": "See how new Marketing Cloud skills let the AI agent of your choice build segments and launch campaigns in plain language. Spend less time operating software and more time deciding what happens next.",
@@ -244,6 +215,20 @@
    "edition": "global",
    "products": [
     "Sales Cloud"
+   ],
+   "industries": []
+  },
+  {
+   "title": "Put Agentforce to Work Faster with Job-Ready Agents",
+   "description": "Put Agentforce to work faster. Discover a growing family of pre-built, job-ready agents, watch them handle a customer journey across teams, and learn how to pick your first use case",
+   "start": "2027-01-05T18:00:00+01:00",
+   "end": "2027-01-05T19:00:00+01:00",
+   "duration": 60,
+   "url": "https://www.salesforce.com/events/webinars/activate-agents-across-your-enterprise/",
+   "lang": "en",
+   "edition": "global",
+   "products": [
+    "Agentforce"
    ],
    "industries": []
   },

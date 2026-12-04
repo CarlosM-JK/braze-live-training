@@ -4,219 +4,39 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#040066">
 <title>Braze Experts Iberia · JAKALA</title>
 <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
 <link rel="icon" type="image/png" href="../assets/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-<style>
-/* Home "Narrativa" (A4): blanco con malla hexagonal, tipografía grande con contorno, secciones 01-02-03.
-   Rojo solo sobre blanco; Chroco siempre sobre fondo claro. */
-:root{
-  --jblue:#040066; --jblue-2:#040ab2; --jblue-3:#1941fa; --jblue-4:#3c82ff; --sky:#8caaff;
-  --ink:#0d0b33; --black:#000; --red:#f00a0a; --muted:#4a4a63; --muted-2:#6b6b80;
-  --line:#e3e6ef; --tint:#eef1fb; --white:#fff;
-  --font:"Raleway",-apple-system,"Segoe UI",Arial,sans-serif;
-  color-scheme:light;
-}
-*{box-sizing:border-box}
-html,body{margin:0}
-body{background:var(--white);color:var(--ink);font:400 16px/1.6 var(--font);-webkit-font-smoothing:antialiased}
-a{color:var(--jblue-3);text-decoration:none}
-a:hover{color:var(--jblue)}
-h1,h2,h3{margin:0;text-wrap:balance}
-.wrap{max-width:1320px;margin:0 auto;padding:0 48px}
-.hex{clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
-.mesh{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-:focus-visible{outline:2px solid var(--jblue-3);outline-offset:3px}
-
-/* Cabecera */
-.top{background:var(--white)}
-.top .wrap{height:84px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
-.brand{display:flex;align-items:center;gap:18px}
-.brand img{height:22px;display:block}
-.brand i{width:1px;height:22px;background:#cfcfcf}
-.brand span{font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--black)}
-.nav{display:flex;align-items:center;gap:30px;font-size:14px;font-weight:700;flex-wrap:wrap}
-.nav a{color:var(--black)}
-.nav a:hover{color:var(--jblue-3)}
-.back{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:var(--jblue)!important;padding:7px 14px;border:1px solid #cfd4e2;border-radius:999px}
-.back:hover{border-color:var(--jblue-3)}
-.langs{display:flex;gap:4px;padding-left:22px;border-left:1px solid #e3e3e8}
-.langs button{background:none;border:0;font:700 12px var(--font);letter-spacing:.08em;color:#8a8a99;padding:6px 6px;cursor:pointer;border-bottom:2px solid transparent}
-.langs button[aria-pressed="true"]{color:var(--black);border-bottom-color:var(--red)}
-
-/* Portada */
-.hero{position:relative;overflow:hidden;border-bottom:1px solid #e8e8ee}
-.hero .wrap{position:relative;padding-top:72px;padding-bottom:88px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(460px,100%),1fr));gap:40px;align-items:center}
-.eyebrow{margin:0;display:flex;align-items:center;gap:12px;font-size:12px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--black)}
-.eyebrow b{width:14px;height:16px;background:var(--red)}
-.hero h1{font-size:clamp(56px,8vw,104px);line-height:.95;letter-spacing:-.035em;color:var(--jblue);font-weight:900;margin-top:30px}
-.hero h1 .thin{font-weight:300}
-.hero h1 .stroke{color:transparent;-webkit-text-stroke:2px var(--jblue)}
-.hero .lead{margin:30px 0 0;font-size:18px;color:#3d3d5c;max-width:46ch}
-.stage{justify-self:center;position:relative;width:460px;max-width:100%;aspect-ratio:1/1.1547;display:flex;align-items:center;justify-content:center}
-.stage svg{position:absolute;inset:0;width:100%;height:100%}
-
-/* Chroco */
-@keyframes chFloat{0%,100%{translate:0 0}50%{translate:0 -10px}}
-@keyframes chWave{from{rotate:-2deg}to{rotate:3deg}}
-@keyframes emBob{0%,100%{translate:0 0}50%{translate:0 -7px}}
-@keyframes emGlow{0%,100%{opacity:.35}50%{opacity:.9}}
-.chroco{position:relative;width:300px;height:330px;margin-top:-20px;animation:chFloat 5s ease-in-out infinite;cursor:pointer}
-.chroco img{position:absolute;bottom:0;left:50%}
-.ch-normal{height:250px;transform:translateX(-50%) scaleX(-1)}
-.ch-smile{height:262px;transform:translateX(-50%) scaleX(-1)}
-.ch-wave{height:264px;transform:translateX(-50%);transform-origin:50% 100%;opacity:0;transition:opacity .15s}
-.ch-face,.emote,.brow{opacity:0;transition:opacity .3s}
-.chroco[data-mood="normal"] .ch-normal,
-.chroco[data-mood="doubt"] .ch-normal,.chroco[data-mood="doubt"] .em-doubt,.chroco[data-mood="doubt"] .brow,
-.chroco[data-mood="idea"] .ch-smile,.chroco[data-mood="idea"] .em-idea,
-.chroco[data-mood="happy"] .ch-smile,.chroco[data-mood="happy"] .em-happy{opacity:1}
-.chroco:hover .ch-face,.chroco:hover .emote,.chroco:hover .brow{opacity:0!important}
-.chroco:hover .ch-wave{opacity:1;animation:chWave .45s ease-in-out infinite alternate}
-.brow{position:absolute;width:15px;height:4.5px;border-radius:3px;background:#5a0000}
-.brow-a{left:111px;top:99px;rotate:-30deg}
-.brow-b{left:137px;top:106px;rotate:20deg}
-.emote{position:absolute;pointer-events:none}
-.em-doubt{top:4px;left:150px;display:flex;align-items:flex-end;gap:4px;font-weight:800;color:var(--jblue);line-height:1}
-.em-doubt span:first-child{font-size:52px;rotate:-12deg;animation:emBob 1.6s ease-in-out infinite}
-.em-doubt span:last-child{font-size:36px;rotate:10deg;animation:emBob 1.6s ease-in-out -.8s infinite}
-.em-idea{top:-8px;left:138px}
-.em-idea .rays{animation:emGlow 1.2s ease-in-out infinite}
-.em-happy{top:10px;left:120px;width:130px;height:80px}
-.em-happy span{position:absolute;animation:emBob 1.6s ease-in-out infinite}
-.em-happy span:nth-child(2){animation-delay:-.8s}
-
-/* Separador */
-.band{position:relative;height:56px;background:var(--jblue);overflow:hidden}
-
-/* Secciones */
-.sec{position:relative}
-.sec .wrap{position:relative;padding-top:104px;padding-bottom:104px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr));gap:56px}
-.intro{display:flex;flex-direction:column;gap:22px;align-items:flex-start}
-.num{font-size:140px;line-height:.8;font-weight:900;color:transparent;-webkit-text-stroke:2px var(--jblue-3)}
-.intro h2{font-size:44px;line-height:1.05;font-weight:800;letter-spacing:-.02em;color:var(--jblue)}
-.intro p{margin:0;font-size:16px;color:var(--muted);max-width:36ch}
-.cta{display:inline-flex;align-items:center;gap:10px;height:50px;padding:0 24px;background:var(--jblue);color:var(--white);font-size:15px;font-weight:800}
-.cta:hover{background:var(--jblue-3);color:var(--white)}
-.soon{display:inline-flex;align-items:center;height:36px;padding:0 14px;border:1px solid #c9cdd8;color:var(--muted-2);font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
-.content{grid-column:span 2;min-width:0}
-@media (max-width:900px){.content{grid-column:auto}}
-
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:18px}
-.scard{display:flex;flex-direction:column;gap:14px;padding:24px;border:1px solid var(--line);background:var(--white);color:var(--ink);transition:transform .2s,box-shadow .2s,border-color .2s}
-.scard:hover{transform:translateY(-4px);box-shadow:0 22px 44px -24px rgba(4,0,102,.35);border-color:var(--jblue-3);color:var(--ink)}
-.scard .row{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
-.scard .d{display:flex;align-items:baseline;gap:8px}
-.scard .d b{font-size:44px;font-weight:900;line-height:1;color:var(--jblue)}
-.scard .d span{font-size:12px;font-weight:800;letter-spacing:.1em;color:var(--muted-2);text-transform:uppercase}
-.scard .t{font-size:15px;font-weight:800;color:var(--jblue-3)}
-.scard .title{font-size:17px;font-weight:700;line-height:1.3}
-.scard .meta{margin-top:auto;font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--muted-2)}
-.empty{padding:32px;border:1px dashed #c9cdd8;color:var(--muted-2)}
-
-.alt{background:var(--tint);overflow:hidden}
-.timeline{position:relative;padding-left:40px}
-.timeline::before{content:"";position:absolute;left:11px;top:10px;bottom:10px;width:2px;background:#c3cdf2}
-.tl{position:relative;display:grid;background:var(--white);border:1px solid #dbe1f2;padding:22px 24px;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center}
-.tl+.tl{margin-top:16px}
-.tl::before{content:"";position:absolute;left:-38px;top:50%;translate:0 -50%;width:20px;height:23px;background:#c3cdf2;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
-.sk{display:block;height:12px;background:#e6eaf6;border-radius:2px}
-a.tl{color:var(--ink);transition:transform .2s,box-shadow .2s,border-color .2s}
-a.tl:hover{transform:translateX(4px);box-shadow:0 18px 36px -24px rgba(4,0,102,.35);border-color:var(--jblue-3);color:var(--ink)}
-.tl.live::before{background:var(--jblue-3)}
-.tl.live.first::before{background:var(--red)}
-.tl.rel{grid-template-columns:172px minmax(0,1fr) auto}
-.tl .mon{display:flex;flex-direction:column;line-height:1.05}
-.tl .mon b{font-size:24px;font-weight:900;color:var(--jblue);text-transform:capitalize}
-.tl .mon span{font-size:13px;font-weight:700;color:var(--muted-2)}
-.tl .hl{display:flex;flex-direction:column;gap:4px;min-width:0}
-.tl .hl small{font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted-2)}
-.tl .hl span{font-size:15px;font-weight:700;line-height:1.35}
-.tl .cnt{display:flex;flex-direction:column;align-items:flex-end}
-.tl .cnt b{font-size:30px;font-weight:900;line-height:1;color:var(--jblue)}
-.tl .cnt span{font-size:12px;font-weight:700;color:var(--muted-2)}
-@media (max-width:640px){.tl.rel{grid-template-columns:1fr auto}.tl.rel .hl{grid-column:1/-1;grid-row:2}}
-.tl .sec{font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted-2)}
-.tl .ttl{font-size:17px;font-weight:800;line-height:1.3}
-.tl .sum{font-size:13.5px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.pill{justify-self:end;font-size:10.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:4px 8px;white-space:nowrap}
-.pill.ga{background:var(--jblue);color:#fff}.pill.beta{background:var(--jblue-3);color:#fff}
-.pill.early{background:#fff;color:var(--jblue-3);box-shadow:inset 0 0 0 1px var(--jblue-3)}.pill.none{background:#f2f3f8;color:var(--muted-2)}
-.tl-note{margin:20px 0 0;font-size:14px;color:var(--muted-2)}
-
-/* Actualidad Braze (diseño X2): carrusel a pantalla completa con filtros */
-.obs{position:relative;overflow:hidden;background:#000;color:#fff;min-height:640px}
-.slide{position:absolute;inset:0;opacity:0;transition:opacity 1s ease}
-.slide.on{opacity:1}
-.slide .img{position:absolute;inset:0;background:var(--jblue);background-size:cover;background-position:center}
-.slide.on .img{animation:kb 8s ease-out both}
-@keyframes kb{from{transform:scale(1)}to{transform:scale(1.08)}}
-.slide .art{position:absolute;right:6%;top:50%;width:min(440px,38vw);aspect-ratio:1/1.1547;transform:translateY(-50%);display:grid;place-items:center;background:rgba(140,170,255,.14);color:#c9d3ff;font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
-.slide .art::before{content:"";position:absolute;inset:14%;background:rgba(140,170,255,.12);clip-path:inherit}
-.slide .art span{position:relative}
-.slide .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.92) 0%,rgba(0,0,0,.6) 40%,rgba(0,0,0,0) 62%)}
-.obs .wrap{position:relative;padding-top:96px;padding-bottom:88px;display:flex;flex-direction:column;gap:22px;min-height:640px}
-.obs .num{-webkit-text-stroke-color:var(--sky)}
-.chips{display:flex;gap:10px;flex-wrap:wrap}
-.chips button{border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;padding:6px 14px;font:800 13px var(--font);cursor:pointer}
-.chips button[aria-pressed="true"]{background:#fff;color:#000;border-color:#fff}
-.story{display:flex;flex-direction:column;gap:16px;max-width:640px}
-.story .tags{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
-.story .cat{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--sky)}
-.story .st{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;background:#fff;color:#000;padding:4px 9px}
-.story .src{font-size:13px;font-weight:600;color:#c4c4d4}
-.story h3{font-size:clamp(30px,3.6vw,46px);line-height:1.08;font-weight:800;letter-spacing:-.015em}
-.story p{margin:0;font-size:17px;line-height:1.6;color:#d0d0dc}
-.story p b{color:#fff}
-.story a{font-size:14px;font-weight:800;color:var(--sky)}
-.obs-nav{margin-top:auto;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
-.bars{display:flex;gap:8px}
-.bars button{width:20px;height:4px;padding:0;border:0;background:#4a4a5c;cursor:pointer;transition:width .3s}
-.bars button[aria-current="true"]{width:48px;background:#fff}
-.obs-nav .all{margin-left:auto;font-size:14px;font-weight:800;color:#fff}
-
-footer{background:#000;border-top:4px solid var(--red);color:#b5b5c0;font-size:13px}
-footer .wrap{padding-top:32px;padding-bottom:32px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
-footer img{height:18px;display:block}
-
-@media (max-width:640px){
-  .wrap{padding:0 20px}
-  .nav{gap:16px;font-size:13px}
-  .langs{padding-left:12px}
-  .num{font-size:96px}
-  .intro h2{font-size:34px}
-  .story h3{font-size:30px}
-  .tl{grid-template-columns:1fr}
-}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-</style>
+<link rel="preload" href="../assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/hub.css">
+<link rel="stylesheet" href="../assets/css/portada.css">
 </head>
 <body>
+<a class="skip" href="#main" data-t="skip"></a>
 
-<header class="top">
+<header class="hub-top">
   <div class="wrap">
-    <a class="brand" href="../"><img src="../assets/jakala-logo-full.png" alt="JAKALA"><i></i><span>Braze Experts Iberia</span></a>
-    <nav class="nav" aria-label="Secciones">
-      <a class="back" href="../"><span aria-hidden="true">←</span> <span data-t="tools"></span></a>
+    <a class="hub-brand" href="../"><img src="../assets/jakala-logo-full.png" alt="JAKALA" width="76" height="20"><span>Braze Experts Iberia</span></a>
+    <nav class="hub-nav" data-t-aria="navLabel">
+      <a class="up" href="../"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 3L5 8l5 5"/></svg><span data-t="tools"></span></a>
       <a href="sesiones/" data-t="nav1"></a>
       <a href="releases/" data-t="nav2"></a>
       <a href="actualidad/" data-t="nav3"></a>
-      <span class="langs" role="group" aria-label="Idioma / Language">
-        <button type="button" data-lang="es">ES</button><button type="button" data-lang="en">EN</button><button type="button" data-lang="fr">FR</button><button type="button" data-lang="it">IT</button>
-      </span>
     </nav>
+    <div class="hub-langs" role="group" aria-label="Idioma / Language">
+      <button type="button" data-lang="es">ES</button><button type="button" data-lang="en">EN</button><button type="button" data-lang="fr">FR</button><button type="button" data-lang="it">IT</button>
+    </div>
   </div>
 </header>
 
+<main id="main">
 <section class="hero">
   <svg class="mesh" aria-hidden="true"><defs><pattern id="hx1" width="48" height="83" patternUnits="userSpaceOnUse"><path d="M24 0L48 13.9V41.6L24 55.4L0 41.6V13.9Z M24 55.4V83" fill="none" stroke="#e3e8f8" stroke-width="1"/></pattern><linearGradient id="hf1" x1="0" x2="1"><stop offset=".35" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity="1"/></linearGradient><mask id="hm1"><rect width="100%" height="100%" fill="url(#hf1)"/></mask></defs><rect width="100%" height="100%" fill="url(#hx1)" mask="url(#hm1)"/></svg>
   <div class="wrap">
-    <div>
-      <p class="eyebrow"><b class="hex" aria-hidden="true"></b><span data-t="eyebrow"></span></p>
-      <h1 data-h="h1"></h1>
+    <div class="hero-text">
+      <p class="kicker"><i class="hex" aria-hidden="true"></i><span data-t="eyebrow"></span></p>
+      <h1 data-t="h1"></h1>
       <p class="lead" data-t="lead"></p>
     </div>
     <div class="stage">
@@ -240,52 +60,61 @@ footer img{height:18px;display:block}
   </div>
 </section>
 
-<div class="band" aria-hidden="true"><svg class="mesh"><defs><pattern id="hx2" width="40" height="69" patternUnits="userSpaceOnUse"><path d="M20 0L40 11.5V34.6L20 46.2L0 34.6V11.5Z M20 46.2V69" fill="none" stroke="#3c5bd6" stroke-width="1"/></pattern></defs><rect width="100%" height="100%" fill="url(#hx2)"/></svg></div>
+<section class="route" aria-labelledby="routeT">
+  <div class="wrap">
+    <div class="route-head">
+      <h2 id="routeT" data-t="routeT"></h2>
+      <p data-t="routeD"></p>
+    </div>
+    <div class="route-scroll"><ol class="route-track" id="route"></ol></div>
+  </div>
+</section>
 
-<section class="sec" id="formacion">
+<section class="sec" id="formacion" aria-labelledby="s1t">
   <div class="wrap">
     <div class="intro">
-      <span class="num" aria-hidden="true">01</span>
-      <h2 data-t="s1t"></h2>
+      <h2 id="s1t" data-t="s1t"></h2>
       <p data-t="s1d"></p>
-      <a class="cta" href="sesiones/"><span data-t="s1cta"></span> <span aria-hidden="true">→</span></a>
+      <a class="btn" href="sesiones/" data-t="s1cta"></a>
     </div>
-    <div class="content"><div class="cards" id="sessions"></div></div>
+    <div class="content"><div class="agenda" id="sessions"></div></div>
   </div>
 </section>
 
-<section class="sec alt" id="releases">
-  <svg class="mesh" aria-hidden="true" style="opacity:.7"><defs><pattern id="hx3" width="48" height="83" patternUnits="userSpaceOnUse"><path d="M24 0L48 13.9V41.6L24 55.4L0 41.6V13.9Z M24 55.4V83" fill="none" stroke="#dbe2f8" stroke-width="1"/></pattern></defs><rect width="100%" height="100%" fill="url(#hx3)"/></svg>
+<section class="sec sec--mist" id="releases" aria-labelledby="s2t">
   <div class="wrap">
     <div class="intro">
-      <span class="num" aria-hidden="true">02</span>
-      <h2 data-t="s2t"></h2>
+      <h2 id="s2t" data-t="s2t"></h2>
       <p data-t="s2d"></p>
-      <a class="cta" href="releases/#todas"><span data-t="s2cta"></span> <span aria-hidden="true">→</span></a>
+      <a class="btn" href="releases/#todas" data-t="s2cta"></a>
     </div>
-    <div class="content">
-      <div class="timeline" id="relList"></div>
-    </div>
+    <div class="content"><div class="rrows" id="relList"></div><p class="note" data-t="s2live"></p></div>
   </div>
 </section>
 
-<section class="obs" id="actualidad">
-  <div id="slides"></div>
+<section class="sec news" id="actualidad" aria-labelledby="s3t">
   <div class="wrap">
-    <span class="num" aria-hidden="true">03</span>
-    <div class="chips" id="chips" role="group" data-t-aria="s3over"></div>
-    <div class="story" id="story" aria-live="polite"></div>
-    <div class="obs-nav"><span class="bars" id="dots"></span><a class="all" href="actualidad/" data-t="s3cta"></a></div>
+    <div class="news-head">
+      <h2 id="s3t" data-t="s3over"></h2>
+      <div class="chips-row" id="chips" role="group" data-t-aria="s3filter"></div>
+    </div>
+    <div class="news-grid">
+      <article class="lead-story" id="story" aria-live="polite"></article>
+      <ol class="headlines" id="headlines"></ol>
+    </div>
+    <a class="more" href="actualidad/" data-t="s3cta"></a>
   </div>
 </section>
+</main>
 
-<footer>
+<footer class="hub-foot">
   <div class="wrap">
-    <img src="../assets/jakala-logo-white.png" alt="JAKALA">
+    <img src="../assets/jakala-logo-white.png" alt="JAKALA" width="61" height="16">
     <span data-t="footer"></span>
   </div>
 </footer>
 
+<script src="../assets/js/portada.js"></script>
 <script>
 let INLINE = /*__SESSIONS__*/null;
 let RELEASES = /*__RELEASES__*/null;
@@ -293,55 +122,63 @@ let RELNOTES = /*__RELNOTES__*/null;
 let ACT = /*__ACTUALIDAD__*/null;
 
 const I18N = {
- es:{ tools:"Herramientas", s2hl:"Destacados", s2nov:"novedades", s2cta:"Ver todas las releases", s2live:"Los cuatro últimos lanzamientos de Braze. Fuente: release notes oficiales.", lab:{"ga":"GA","beta":"Beta","early":"Early access","none":"Sin etiqueta"}, locale:"es-ES", nav1:"01 Formación", nav2:"02 Producto", nav3:"03 Actualidad", eyebrow:"Hub interno del grupo de referentes",
-  h1:'Braze,<br><span class="thin">contado por</span><br><span class="stroke">quienes</span> lo<br>usamos.',
+ es:{ skip:"Ir al contenido", navLabel:"Secciones", tools:"Herramientas", nav1:"Formación", nav2:"Producto", nav3:"Actualidad", eyebrow:"Hub interno del grupo de referentes",
+  h1:"Braze, contado por quienes lo usamos.",
   lead:"Formación, novedades de producto y lo que se mueve alrededor de Braze, contado por y para el equipo de Jakala.",
-  chroco:"Chroco, la mascota del grupo",
+  chroco:"Chroco, la mascota del grupo", locale:"es-ES",
+  routeT:"Las próximas dos semanas", routeD:"Sesiones en directo de Braze Learning en horario ES, en hora de Madrid.", today:"Hoy", routeEmpty:"No hay sesiones en horario ES en los próximos 14 días.", more:n=>`+${n} más`,
   s1t:"Sesiones de formación", s1d:"El calendario en directo de Braze Learning, en hora de Madrid y ordenado por área.", s1cta:"Ver todas las sesiones",
-  s2t:"Releases de Braze", s2d:"Cada novedad explicada: qué es, para qué casos de uso sirve y si la tenemos en GA.", soon:"Próximamente",
-  s2note:"Esta sección se conectará con las release notes oficiales de Braze.",
-  s3over:"Actualidad Braze", s3cta:"Ver toda la actualidad →", why:"Por qué nos importa", filters:["Todo", "Noticias", "Braze + Salesforce"], cats:{"producto": "Producto", "mercado": "Mercado", "eventos": "Eventos", "corporativo": "Corporativo", "casos": "Casos de cliente", "salesforce": "Braze + Salesforce"}, st:{"anunciado": "Anunciado", "rumoreado": "Rumoreado", "disponible": "Disponible", "analisis": "Análisis"}, readMore:"Leer la fuente →", slide:"Noticia",
+  s2t:"Releases de Braze", s2d:"Cada novedad explicada: qué es, para qué casos de uso sirve y si la tenemos en GA.", s2cta:"Ver todas las releases",
+  s2hl:"Destacados", s2nov:"novedades", s2latest:"Última", s2live:"Los cuatro últimos lanzamientos. Fuente: release notes oficiales de Braze.",
+  s3over:"Actualidad Braze", s3filter:"Filtrar la actualidad", s3cta:"Ver toda la actualidad", why:"Por qué nos importa", filters:["Todo","Noticias","Braze + Salesforce"],
+  cats:{producto:"Producto",mercado:"Mercado",eventos:"Eventos",corporativo:"Corporativo",casos:"Casos de cliente",salesforce:"Braze + Salesforce"},
+  st:{anunciado:"Anunciado",rumoreado:"Rumoreado",disponible:"Disponible",analisis:"Análisis"}, readMore:"Leer la fuente", show:"Mostrar",
   noSessions:"No hay sesiones próximas en horario ES.", footer:"Braze Experts Iberia · Uso interno del grupo",
   dow:["Dom","Lun","Mar","Mié","Jue","Vie","Sáb"],
   areas:{orq:"Orquestación",can:"Canales",dat:"Datos e integraciones",ia:"IA y personalización",uc:"Casos de uso",cert:"Certificación",otr:"Otros"} },
- en:{ tools:"Tools", s2hl:"Highlights", s2nov:"updates", s2cta:"See all releases", s2live:"Braze's four latest releases. Source: official release notes.", lab:{"ga":"GA","beta":"Beta","early":"Early access","none":"No label"}, locale:"en-GB", nav1:"01 Training", nav2:"02 Product", nav3:"03 News", eyebrow:"Internal hub of the Braze champions group",
-  h1:'Braze,<br><span class="thin">told by</span><br><span class="stroke">those who</span><br>use it.',
+ en:{ skip:"Skip to content", navLabel:"Sections", tools:"Tools", nav1:"Training", nav2:"Product", nav3:"News", eyebrow:"Internal hub of the Braze champions group",
+  h1:"Braze, told by the people who use it.",
   lead:"Training, product news and what is happening around Braze, by and for the Jakala team.",
-  chroco:"Chroco, the group's mascot",
+  chroco:"Chroco, the group's mascot", locale:"en-GB",
+  routeT:"The next two weeks", routeD:"Braze Learning live sessions in Spain hours, in Madrid time.", today:"Today", routeEmpty:"No sessions in Spain hours in the next 14 days.", more:n=>`+${n} more`,
   s1t:"Training sessions", s1d:"Braze Learning's live calendar, in Madrid time and sorted by area.", s1cta:"See all sessions",
-  s2t:"Braze releases", s2d:"Every new feature explained: what it is, which use cases it enables and whether we have it in GA.", soon:"Coming soon",
-  s2note:"This section will connect to Braze's official release notes.",
-  s3over:"Braze news", s3cta:"See all news →", why:"Why it matters", filters:["All", "News", "Braze + Salesforce"], cats:{"producto": "Product", "mercado": "Market", "eventos": "Events", "corporativo": "Corporate", "casos": "Customer stories", "salesforce": "Braze + Salesforce"}, st:{"anunciado": "Announced", "rumoreado": "Rumoured", "disponible": "Available", "analisis": "Analysis"}, readMore:"Read the source →", slide:"Story",
+  s2t:"Braze releases", s2d:"Every new feature explained: what it is, which use cases it enables and whether we have it in GA.", s2cta:"See all releases",
+  s2hl:"Highlights", s2nov:"updates", s2latest:"Latest", s2live:"The four latest releases. Source: Braze's official release notes.",
+  s3over:"Braze news", s3filter:"Filter news", s3cta:"See all news", why:"Why it matters", filters:["All","News","Braze + Salesforce"],
+  cats:{producto:"Product",mercado:"Market",eventos:"Events",corporativo:"Corporate",casos:"Customer stories",salesforce:"Braze + Salesforce"},
+  st:{anunciado:"Announced",rumoreado:"Rumoured",disponible:"Available",analisis:"Analysis"}, readMore:"Read the source", show:"Show",
   noSessions:"No upcoming sessions in Spain hours.", footer:"Braze Experts Iberia · Internal use",
   dow:["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],
   areas:{orq:"Orchestration",can:"Channels",dat:"Data & integrations",ia:"AI & personalisation",uc:"Use cases",cert:"Certification",otr:"Other"} },
- fr:{ tools:"Outils", s2hl:"À retenir", s2nov:"nouveautés", s2cta:"Voir toutes les releases", s2live:"Les quatre derniers lancements de Braze. Source : release notes officielles.", lab:{"ga":"GA","beta":"Bêta","early":"Early access","none":"Sans étiquette"}, locale:"fr-FR", nav1:"01 Formation", nav2:"02 Produit", nav3:"03 Actualités", eyebrow:"Hub interne du groupe de référents",
-  h1:'Braze,<br><span class="thin">raconté par</span><br><span class="stroke">ceux qui</span><br>l\'utilisent.',
+ fr:{ skip:"Aller au contenu", navLabel:"Sections", tools:"Outils", nav1:"Formation", nav2:"Produit", nav3:"Actualités", eyebrow:"Hub interne du groupe de référents",
+  h1:"Braze, raconté par ceux qui l'utilisent.",
   lead:"Formation, nouveautés produit et actualité autour de Braze, par et pour l'équipe Jakala.",
-  chroco:"Chroco, la mascotte du groupe",
+  chroco:"Chroco, la mascotte du groupe", locale:"fr-FR",
+  routeT:"Les deux prochaines semaines", routeD:"Sessions en direct de Braze Learning en horaire Espagne, à l'heure de Madrid.", today:"Aujourd'hui", routeEmpty:"Aucune session en horaire Espagne dans les 14 prochains jours.", more:n=>`+${n} autres`,
   s1t:"Sessions de formation", s1d:"Le calendrier en direct de Braze Learning, à l'heure de Madrid et classé par domaine.", s1cta:"Voir toutes les sessions",
-  s2t:"Releases Braze", s2d:"Chaque nouveauté expliquée : ce que c'est, les cas d'usage possibles et si nous l'avons en GA.", soon:"Bientôt",
-  s2note:"Cette section sera reliée aux release notes officielles de Braze.",
-  s3over:"Actualités Braze", s3cta:"Voir toutes les actualités →", why:"Pourquoi c'est important", filters:["Tout", "Actualités", "Braze + Salesforce"], cats:{"producto": "Produit", "mercado": "Marché", "eventos": "Événements", "corporativo": "Entreprise", "casos": "Cas clients", "salesforce": "Braze + Salesforce"}, st:{"anunciado": "Annoncé", "rumoreado": "Rumeur", "disponible": "Disponible", "analisis": "Analyse"}, readMore:"Lire la source →", slide:"Actualité",
+  s2t:"Releases Braze", s2d:"Chaque nouveauté expliquée : ce que c'est, les cas d'usage possibles et si nous l'avons en GA.", s2cta:"Voir toutes les releases",
+  s2hl:"À retenir", s2nov:"nouveautés", s2latest:"Dernière", s2live:"Les quatre derniers lancements. Source : release notes officielles de Braze.",
+  s3over:"Actualités Braze", s3filter:"Filtrer les actualités", s3cta:"Voir toutes les actualités", why:"Pourquoi c'est important", filters:["Tout","Actualités","Braze + Salesforce"],
+  cats:{producto:"Produit",mercado:"Marché",eventos:"Événements",corporativo:"Entreprise",casos:"Cas clients",salesforce:"Braze + Salesforce"},
+  st:{anunciado:"Annoncé",rumoreado:"Rumeur",disponible:"Disponible",analisis:"Analyse"}, readMore:"Lire la source", show:"Afficher",
   noSessions:"Aucune session à venir en horaire Espagne.", footer:"Braze Experts Iberia · Usage interne",
   dow:["Dim","Lun","Mar","Mer","Jeu","Ven","Sam"],
   areas:{orq:"Orchestration",can:"Canaux",dat:"Données et intégrations",ia:"IA et personnalisation",uc:"Cas d'usage",cert:"Certification",otr:"Autres"} },
- it:{ tools:"Strumenti", s2hl:"In evidenza", s2nov:"novità", s2cta:"Vedi tutte le release", s2live:"Le ultime quattro release di Braze. Fonte: release notes ufficiali.", lab:{"ga":"GA","beta":"Beta","early":"Early access","none":"Senza etichetta"}, locale:"it-IT", nav1:"01 Formazione", nav2:"02 Prodotto", nav3:"03 Attualità", eyebrow:"Hub interno del gruppo di referenti",
-  h1:'Braze,<br><span class="thin">raccontato da</span><br><span class="stroke">chi lo</span><br>usa.',
+ it:{ skip:"Vai al contenuto", navLabel:"Sezioni", tools:"Strumenti", nav1:"Formazione", nav2:"Prodotto", nav3:"Attualità", eyebrow:"Hub interno del gruppo di referenti",
+  h1:"Braze, raccontato da chi lo usa.",
   lead:"Formazione, novità di prodotto e ciò che succede intorno a Braze, da e per il team Jakala.",
-  chroco:"Chroco, la mascotte del gruppo",
+  chroco:"Chroco, la mascotte del gruppo", locale:"it-IT",
+  routeT:"Le prossime due settimane", routeD:"Sessioni dal vivo di Braze Learning in orario Spagna, ora di Madrid.", today:"Oggi", routeEmpty:"Nessuna sessione in orario Spagna nei prossimi 14 giorni.", more:n=>`+${n} altre`,
   s1t:"Sessioni di formazione", s1d:"Il calendario dal vivo di Braze Learning, in orario di Madrid e ordinato per area.", s1cta:"Vedi tutte le sessioni",
-  s2t:"Release di Braze", s2d:"Ogni novità spiegata: cos'è, quali casi d'uso abilita e se l'abbiamo in GA.", soon:"Prossimamente",
-  s2note:"Questa sezione sarà collegata alle release notes ufficiali di Braze.",
-  s3over:"Attualità Braze", s3cta:"Vedi tutte le notizie →", why:"Perché ci interessa", filters:["Tutto", "Notizie", "Braze + Salesforce"], cats:{"producto": "Prodotto", "mercado": "Mercato", "eventos": "Eventi", "corporativo": "Azienda", "casos": "Casi cliente", "salesforce": "Braze + Salesforce"}, st:{"anunciado": "Annunciato", "rumoreado": "Indiscrezione", "disponible": "Disponibile", "analisis": "Analisi"}, readMore:"Leggi la fonte →", slide:"Notizia",
+  s2t:"Release di Braze", s2d:"Ogni novità spiegata: cos'è, quali casi d'uso abilita e se l'abbiamo in GA.", s2cta:"Vedi tutte le release",
+  s2hl:"In evidenza", s2nov:"novità", s2latest:"Ultima", s2live:"Le ultime quattro release. Fonte: release notes ufficiali di Braze.",
+  s3over:"Attualità Braze", s3filter:"Filtra le notizie", s3cta:"Vedi tutte le notizie", why:"Perché ci interessa", filters:["Tutto","Notizie","Braze + Salesforce"],
+  cats:{producto:"Prodotto",mercado:"Mercato",eventos:"Eventi",corporativo:"Azienda",casos:"Casi cliente",salesforce:"Braze + Salesforce"},
+  st:{anunciado:"Annunciato",rumoreado:"Indiscrezione",disponible:"Disponibile",analisis:"Analisi"}, readMore:"Leggi la fonte", show:"Mostra",
   noSessions:"Nessuna sessione in arrivo in orario Spagna.", footer:"Braze Experts Iberia · Uso interno",
   dow:["Dom","Lun","Mar","Mer","Gio","Ven","Sab"],
   areas:{orq:"Orchestrazione",can:"Canali",dat:"Dati e integrazioni",ia:"IA e personalizzazione",uc:"Casi d'uso",cert:"Certificazione",otr:"Altro"} }
 };
-let LANG = "es";
-try { const s = localStorage.getItem("blt-lang"); if (I18N[s]) LANG = s; else { const n = (navigator.language||"").slice(0,2); if (I18N[n]) LANG = n; } } catch(e) {}
-const T = () => I18N[LANG];
-const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
 function areaOf(t){
   if(/bootcamp/i.test(t)) return "cert";
@@ -359,118 +196,25 @@ function typeOf(t,u){
   if(/get started/i.test(t)) return "Get Started";
   return "Live training";
 }
-
-/* Próximas sesiones en horario ES (lunes a viernes, inicio 8:30–20:00, en inglés) */
-function upcoming(){
+/* Sesiones de Braze Learning en horario ES (lunes a viernes, inicio 8:30–20:00, en inglés) */
+function sessions(){
   if(!INLINE || !INLINE.events) return [];
-  const now = Date.now();
   return INLINE.events.map(e => {
-    const s=e.start, y=+s.slice(0,4), m=+s.slice(5,7), d=+s.slice(8,10), hh=s.slice(11,16);
-    const dow=new Date(Date.UTC(y,m-1,d)).getUTCDay(), mins=+hh.slice(0,2)*60 + +hh.slice(3,5);
+    const s=e.start, hh=s.slice(11,16), mins=+hh.slice(0,2)*60 + +hh.slice(3,5);
+    const y=+s.slice(0,4), m=+s.slice(5,7), d=+s.slice(8,10), dow=new Date(Date.UTC(y,m-1,d)).getUTCDay();
     const ja=(e.tags||[]).includes("ja") || /[぀-ヿ一-鿿]/.test(e.title);
-    return { title:e.title, url:"https://learning.braze.com"+(e.url||""), ts:Date.parse(s), d, dow, hh, ok: !ja && dow>=1 && dow<=5 && mins>=510 && mins<=1200 };
-  }).filter(e => e.ok && e.ts >= now - 3600e3).sort((a,b) => a.ts-b.ts).slice(0,6);
+    return { title:e.title.replace(/^Get Started with Braze: /,"Get Started: "), url:"https://learning.braze.com"+(e.url||""),
+      ts:Date.parse(s), y, m, d, dow, hh, area:areaOf(e.title), type:typeOf(e.title,e.url||""),
+      ok: !ja && dow>=1 && dow<=5 && mins>=510 && mins<=1200 };
+  }).filter(e => e.ok);
 }
 
-function renderSessions(){
-  const list = upcoming(), el = document.getElementById("sessions");
-  el.innerHTML = list.length ? list.map(s => `
-    <a class="scard" href="${esc(s.url)}" target="_blank" rel="noopener">
-      <span class="row"><span class="d"><b>${s.d}</b><span>${T().dow[s.dow]}</span></span><span class="t">${s.hh}</span></span>
-      <span class="title">${esc(s.title.replace(/^Get Started with Braze: /,"Get Started: "))}</span>
-      <span class="meta">${T().areas[areaOf(s.title)]} · ${typeOf(s.title,s.url)}</span>
-    </a>`).join("") : `<div class="empty">${T().noSessions}</div>`;
-}
-
-/* Releases: cronología de los cuatro últimos lanzamientos.
-   Destacados: los que fije el grupo en releases_notas.json ("destacados": {"AAAA-MM-DD": ["id", ...]})
-   o, si no, las primeras novedades en GA de las secciones con más peso (sin SDK ni Partnerships). */
-function highlights(r){
-  const pick=RELNOTES&&RELNOTES.destacados&&RELNOTES.destacados[r.date];
-  if(pick&&pick.length) return pick.map(id=>r.items.find(i=>i.id===id)).filter(Boolean).slice(0,2);
-  const cnt={}; r.items.forEach(i=>cnt[i.section]=(cnt[i.section]||0)+1);
-  const secs=Object.keys(cnt).filter(x=>!/^(sdk|partnerships)/i.test(x)).sort((a,b)=>cnt[b]-cnt[a]);
-  const out=[];
-  for(const sec of secs){ const it=r.items.find(i=>i.section===sec&&i.label==="ga")||r.items.find(i=>i.section===sec); if(it) out.push(it); if(out.length===2) break; }
-  return out;
-}
-function renderReleases(){
-  const box=document.getElementById("relList");
-  const rs=(RELEASES&&RELEASES.releases||[]).slice(0,4);
-  if(!rs.length){ box.innerHTML=[0,1,2].map(()=>`<div class="tl" aria-hidden="true"><span style="display:flex;flex-direction:column;gap:10px"><span class="sk" style="width:60%;height:14px"></span><span class="sk" style="width:40%"></span></span><span class="sk" style="width:46px;height:20px"></span></div>`).join(""); return; }
-  box.innerHTML=rs.map((r,k)=>{
-    const d=new Date(r.date+"T12:00:00Z");
-    const mon=d.toLocaleDateString(T().locale,{month:"long",timeZone:"UTC"});
-    return `<a class="tl rel live${k===0?" first":""}" href="releases/#${r.date}">
-      <span class="mon"><b>${mon}</b><span>${d.getUTCDate()} · ${d.getUTCFullYear()}</span></span>
-      <span class="hl"><small>${T().s2hl}</small><span>${highlights(r).map(i=>esc(i.title)).join(" · ")}</span></span>
-      <span class="cnt"><b>${r.items.length}</b><span>${T().s2nov}</span></span></a>`;
-  }).join("");
-}
-
-/* Ilustración de reserva (estilo I2) para noticias sin imagen oficial: siempre la misma para cada noticia */
-const ILUS_CATS=["producto","casos","mercado","eventos","corporativo","salesforce"];
-function ilus(it, base){
-  const cat=ILUS_CATS.includes(it.cat)?it.cat:"mercado";
-  let h=0; for(const ch of String(it.url||tr(it.title)||"")) h=(h*31+ch.charCodeAt(0))>>>0;
-  return `${base}assets/ilustraciones/${cat}-${h%3+1}.svg`;
-}
-/* Actualidad Braze: noticias + seguimiento Braze + Salesforce, en un carrusel con filtros */
-let obsF = "all", obsI = 0, obsTimer = null;
-const tr = o => (o||{})[LANG] || (o||{}).es || "";
-function fmtDate(iso){ return new Date(iso+"T12:00:00Z").toLocaleDateString(T().locale,{day:"numeric",month:"long",year:"numeric",timeZone:"UTC"}); }
-function actItems(){
-  if(!ACT) return [];
-  const news = (ACT.noticias||[]).map(n => Object.assign({kind:"news"}, n));
-  const sf = ((ACT.salesforce||{}).items||[]).map(n => Object.assign({kind:"sf", cat:"salesforce"}, n));
-  const all = obsF==="news" ? news : obsF==="sf" ? sf : news.concat(sf);
-  return all.sort((a,b) => (b.date||"").localeCompare(a.date||"")).slice(0,6);
-}
-function renderObs(){
-  const sec = document.getElementById("actualidad");
-  if(!ACT || !((ACT.noticias||[]).length || ((ACT.salesforce||{}).items||[]).length)){ sec.hidden = true; return; }
-  sec.hidden = false;
-  const items = actItems(); if(obsI >= items.length) obsI = 0;
-  const ch = document.getElementById("chips");
-  ch.innerHTML = ["all","news","sf"].map((f,k) => `<button type="button" data-f="${f}" aria-pressed="${f===obsF}">${T().filters[k]}</button>`).join("");
-  ch.querySelectorAll("button").forEach(b => b.onclick = () => { obsF = b.dataset.f; obsI = 0; renderObs(); startObs(); });
-  document.getElementById("slides").innerHTML = items.map((it,k) => `<div class="slide${k===obsI?" on":""}"><div class="img" style="background-image:url('${esc(it.image||ilus(it,"../"))}')"></div><div class="shade"></div></div>`).join("");
-  const it = items[obsI];
-  const badge = it.kind==="sf" ? `<span class="st">${esc(T().st[it.status]||it.status||"")}</span>` : `<span class="cat">${esc(T().cats[it.cat]||it.cat||"")}</span>`;
-  const body = it.kind==="sf" ? esc(tr(it.text)) : `<b>${T().why} · </b>${esc(tr(it.why))}`;
-  document.getElementById("story").innerHTML = `<div class="tags">${badge}<span class="src">${fmtDate(it.date)} · ${esc(it.source||"")}</span></div>
-    <h3>${esc(tr(it.title))}</h3><p>${body}</p>
-    ${it.url?`<a href="${esc(it.url)}" target="_blank" rel="noopener">${T().readMore}</a>`:""}`;
-  const dots = document.getElementById("dots");
-  dots.innerHTML = items.length>1 ? items.map((_,k)=>`<button type="button" data-k="${k}" aria-current="${k===obsI}" aria-label="${T().slide} ${k+1}"></button>`).join("") : "";
-  dots.querySelectorAll("button").forEach(b => b.onclick = () => { obsI=+b.dataset.k; renderObs(); startObs(); });
-}
-function startObs(){ clearInterval(obsTimer); if(actItems().length>1) obsTimer=setInterval(()=>{ obsI=(obsI+1)%actItems().length; renderObs(); },8000); }
-
-/* Chroco: normal → dudando → normal → idea → contento */
-(function mood(){
-  const el = document.getElementById("chroco");
-  const seq = [["normal",2600],["doubt",3200],["normal",1800],["idea",3000],["happy",2200]];
-  let k = 0;
-  (function tick(){ el.dataset.mood = seq[k][0]; setTimeout(()=>{ k=(k+1)%seq.length; tick(); }, seq[k][1]); })();
-})();
-
-function renderAll(){
-  document.documentElement.lang = LANG;
-  document.querySelectorAll("[data-t]").forEach(el => el.textContent = T()[el.dataset.t]);
-  document.querySelectorAll("[data-h]").forEach(el => el.innerHTML = T()[el.dataset.h]);
-  document.querySelectorAll("[data-t-aria]").forEach(el => el.setAttribute("aria-label", T()[el.dataset.tAria]));
-  document.querySelectorAll(".langs button").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang===LANG));
-  renderSessions(); renderReleases(); renderObs();
-}
-document.querySelectorAll(".langs button").forEach(b => b.onclick = () => { LANG=b.dataset.lang; try{localStorage.setItem("blt-lang",LANG);}catch(e){} renderAll(); });
-
-renderAll(); startObs();
-/* Vista previa local: si la página no lleva los datos insertados, los lee de data/ */
-if(!RELNOTES) fetch("../data/releases_notas.json").then(r=>r.json()).then(j=>{ RELNOTES=j; renderReleases(); }).catch(()=>{});
-if(!RELEASES) fetch("../data/releases.json").then(r=>r.json()).then(j=>{ RELEASES=j; renderReleases(); }).catch(()=>{});
-if(!INLINE) fetch("../data/sessions.json").then(r=>r.json()).then(j=>{ INLINE=j; renderSessions(); }).catch(()=>{});
-if(!ACT) fetch("../data/actualidad.json").then(r=>r.json()).then(j=>{ ACT=j; renderObs(); startObs(); }).catch(()=>{});
+Portada.start({
+  I18N, sessions, base:"../",
+  releases:()=>RELEASES, relnotes:()=>RELNOTES, act:()=>ACT,
+  load:{ "../data/sessions.json":j=>INLINE=j, "../data/releases.json":j=>RELEASES=j, "../data/releases_notas.json":j=>RELNOTES=j, "../data/actualidad.json":j=>ACT=j },
+  need:()=>({ "../data/sessions.json":!INLINE, "../data/releases.json":!RELEASES, "../data/releases_notas.json":!RELNOTES, "../data/actualidad.json":!ACT })
+});
 </script>
 </body>
 </html>

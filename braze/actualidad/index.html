@@ -7,132 +7,78 @@
 <title>Actualidad Braze · Braze Experts Iberia</title>
 <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
 <link rel="icon" type="image/png" href="../../assets/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#040066">
+<link rel="preload" href="../../assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/hub.css">
 <style>
-/* Actualidad Braze (diseño X2 · Feed con seguimiento): noticias seleccionadas cada semana
-   + panel fijo de seguimiento Braze + Salesforce. Datos de data/actualidad.json. */
-:root{
-  --jblue:#040066; --jblue-2:#040ab2; --jblue-3:#1941fa; --jblue-4:#3c82ff; --sky:#8caaff; --rail:#c3cdf2;
-  --ink:#0d0b33; --black:#000; --red:#f00a0a; --muted:#4a4a63; --muted-2:#6b6b80;
-  --line:#e3e6ef; --tint:#eef1fb; --soft:#f6f7fb; --white:#fff;
-  --font:"Raleway",-apple-system,"Segoe UI",Arial,sans-serif;
-  color-scheme:light;
-}
-*{box-sizing:border-box}
-html,body{margin:0}
-html{scroll-behavior:smooth}
-body{background:var(--white);color:var(--ink);font:400 16px/1.6 var(--font);-webkit-font-smoothing:antialiased}
-a{color:var(--jblue-3);text-decoration:none}
-a:hover{color:var(--jblue)}
-h1,h2,h3{margin:0;text-wrap:balance}
-button{font-family:inherit}
-.wrap{max-width:1320px;margin:0 auto;padding:0 48px}
-.mesh{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-.hex{clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
-:focus-visible{outline:2px solid var(--jblue-3);outline-offset:3px}
-
-.top{background:var(--white);border-bottom:1px solid #e8e8ee}
-.top .wrap{height:84px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
-.brand{display:flex;align-items:center;gap:18px;color:inherit}
-.brand img{height:22px;display:block}
-.brand i{width:1px;height:22px;background:#cfcfcf}
-.brand span{font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--black)}
-.nav{display:flex;align-items:center;gap:30px;font-size:14px;font-weight:700;flex-wrap:wrap}
-.nav a{color:var(--black)}
-.nav a[aria-current="page"]{color:var(--jblue-3)}
-.back{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:var(--jblue);padding:7px 14px;border:1px solid #cfd4e2;border-radius:999px}
-.back:hover{border-color:var(--jblue)}
-.langs{display:flex;gap:4px;padding-left:22px;border-left:1px solid #e3e3e8}
-.langs button{background:none;border:0;font:700 12px var(--font);letter-spacing:.08em;color:#8a8a99;padding:6px;cursor:pointer;border-bottom:2px solid transparent}
-.langs button[aria-pressed="true"]{color:var(--black);border-bottom-color:var(--red)}
-
-.head{position:relative;overflow:hidden;background:var(--tint)}
-.head .wrap{position:relative;padding-top:56px;padding-bottom:48px;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:32px}
-.num{font-size:110px;line-height:.8;font-weight:900;color:transparent;-webkit-text-stroke:2px var(--jblue-3)}
-.head h1{font-size:clamp(40px,5vw,56px);line-height:1.02;font-weight:800;letter-spacing:-.02em;color:var(--jblue);margin-top:18px}
-.head p{margin:12px 0 0;font-size:17px;color:var(--muted);max-width:56ch}
-.stats{display:flex;gap:36px;flex-wrap:wrap}
-.stat b{display:block;font-size:40px;font-weight:900;line-height:1;color:var(--jblue)}
-.stat span{display:block;margin-top:6px;font-size:13px;font-weight:600;color:var(--muted-2)}
-
-.body{padding-top:40px;padding-bottom:96px;display:flex;flex-wrap:wrap;gap:40px;align-items:flex-start}
-.feedw{flex:999 1 640px;min-width:0;position:relative;padding-left:42px}
-.feedw::before{content:"";position:absolute;left:10px;top:76px;bottom:20px;width:2px;background:var(--rail)}
-.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
-.filters button{padding:7px 14px;border:1px solid #cfd4e2;background:var(--white);color:var(--ink);font:700 13px var(--font);cursor:pointer}
-.filters button[aria-pressed="true"]{background:var(--jblue);border-color:var(--jblue);color:var(--white)}
-.filters button span{opacity:.6;margin-left:4px}
-.feed{display:flex;flex-direction:column;gap:14px}
-.news{position:relative;display:grid;grid-template-columns:220px minmax(0,1fr);border:1px solid var(--line);background:var(--white)}
-.news .node{position:absolute;left:-41px;top:26px;width:20px;height:23px;background:var(--rail)}
-.news:first-child .node{background:var(--jblue-3)}
-.news .pic{position:relative;overflow:hidden;min-height:170px;background:var(--jblue) center/cover no-repeat;display:grid;place-items:center}
-.news .pic span{position:relative;font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#c9d3ff;padding:0 12px;text-align:center}
-.news .txt{padding:20px 24px;display:flex;flex-direction:column;gap:8px}
-.news .meta{display:flex;gap:12px;align-items:center;flex-wrap:wrap;font-size:12px;color:var(--muted-2)}
-.news .cat{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--jblue-3)}
-.news h2{font-size:19px;line-height:1.3;font-weight:800}
-.news p{margin:0;font-size:14px;line-height:1.55;color:var(--muted)}
-.news p b{color:var(--jblue)}
-.news .go{font-size:13px;font-weight:800}
-.pill{flex:none;font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:4px 8px;white-space:nowrap}
-.pill.anunciado{background:var(--jblue);color:var(--white)}
-.pill.rumoreado{background:var(--white);color:var(--jblue);box-shadow:inset 0 0 0 1px var(--jblue)}
-.pill.disponible{background:var(--jblue-3);color:var(--white)}
-.pill.analisis{background:var(--tint);color:var(--jblue)}
-.side{flex:1 1 340px;max-width:400px;position:sticky;top:24px;background:var(--soft);padding:28px;display:flex;flex-direction:column;gap:22px}
-.side .over{margin:0;font-size:12px;font-weight:800;letter-spacing:.14em;color:var(--jblue-3)}
-.side h2{margin-top:6px;font-size:26px;font-weight:800;color:var(--jblue)}
-.side .phase{margin:8px 0 0;font-size:14px;font-weight:700;color:var(--muted)}
-.miles{display:flex;flex-direction:column}
-.mile{position:relative;padding:0 0 16px 28px}
-.mile::before{content:"";position:absolute;left:6px;top:20px;bottom:0;width:2px;background:#d9dce8}
+/* Actualidad Braze: noticias seleccionadas cada semana + panel fijo de seguimiento Braze + Salesforce.
+   Datos de data/actualidad.json. */
+.body{padding-top:var(--s7);padding-bottom:var(--s9);display:flex;flex-wrap:wrap;gap:var(--s7);align-items:flex-start}
+.feedw{flex:999 1 640px;min-width:0}
+.filters{display:flex;gap:var(--s2);flex-wrap:wrap;padding-bottom:var(--s5);border-bottom:2px solid var(--navy)}
+.filters button{display:inline-flex;align-items:center;gap:var(--s2);min-height:34px;padding:0 var(--s4);border:1px solid var(--rule-2);border-radius:var(--pill);background:var(--paper);color:var(--text);font:600 var(--fs-xs)/1 var(--font);cursor:pointer}
+.filters button:hover{border-color:var(--navy)}
+.filters button[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:var(--paper)}
+.filters button span{opacity:.65;font-variant-numeric:tabular-nums}
+.feed{display:flex;flex-direction:column}
+.news{position:relative;display:grid;grid-template-columns:240px minmax(0,1fr);gap:var(--s5);padding:var(--s5) 0;border-bottom:1px solid var(--rule)}
+.news .node{display:none}
+.news .pic{position:relative;overflow:hidden;aspect-ratio:4/3;background:var(--navy) center/cover no-repeat}
+.news .txt{display:flex;flex-direction:column;gap:var(--s2);min-width:0}
+.news .meta{display:flex;gap:var(--s3);align-items:center;flex-wrap:wrap;font-size:var(--fs-xs);color:var(--text-3)}
+.news .cat{font-weight:700;color:var(--signal)}
+.news h2{font-size:var(--fs-xl);line-height:1.15;font-weight:800;font-stretch:var(--wide);letter-spacing:-.015em}
+.news p{font-size:var(--fs-m);line-height:1.55;color:var(--text-2);max-width:68ch}
+.news p b{color:var(--navy)}
+.news .go{font-size:var(--fs-s);font-weight:700;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1.5px;align-self:flex-start}
+.pill.anunciado{background:var(--navy);color:var(--paper)}
+.pill.rumoreado{background:var(--paper);color:var(--navy);box-shadow:inset 0 0 0 1px var(--navy)}
+.pill.disponible{background:var(--signal);color:var(--paper)}
+.pill.analisis{background:var(--mist);color:var(--navy)}
+.side{flex:1 1 340px;max-width:400px;position:sticky;top:var(--s5);border-top:2px solid var(--navy);padding-top:var(--s5);display:flex;flex-direction:column;gap:var(--s5)}
+.side .over{font-size:var(--fs-xs);font-weight:700;color:var(--signal)}
+.side h2{margin-top:var(--s1);font-size:var(--fs-xl);font-stretch:var(--wide);letter-spacing:-.015em}
+.side .phase{margin-top:var(--s2);font-size:var(--fs-s);color:var(--text-2)}
+.miles{display:flex;flex-direction:column;background:var(--mist);padding:var(--s5) var(--s5) var(--s2)}
+.mile{position:relative;padding:0 0 var(--s4) 28px}
+.mile::before{content:"";position:absolute;left:6px;top:20px;bottom:0;width:2px;background:var(--rail)}
 .mile:last-child::before{display:none}
-.mile i{position:absolute;left:0;top:4px;width:14px;height:16px;background:#d9dce8}
-.mile.done i{background:var(--jblue)}.mile.next i{background:var(--jblue-3)}
-.mile b{display:block;font-size:14px;color:var(--ink)}
-.mile.todo b{color:var(--muted-2)}
-.mile span{display:block;margin-top:2px;font-size:12px;color:var(--muted-2)}
-.sfi{padding:14px 0;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:6px}
-.sfi .meta{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:12px;color:var(--muted-2)}
-.sfi a{font-size:14px;font-weight:800;line-height:1.35;color:var(--ink)}
-.sfi a:hover{color:var(--jblue-3)}
-.sfi p{margin:0;font-size:13px;color:var(--muted)}
-.empty{padding:40px;border:1px dashed #c9cdd8;color:var(--muted-2);text-align:center}
-
-footer{background:#000;border-top:4px solid var(--red);color:#b5b5c0;font-size:13px}
-footer .wrap{padding-top:32px;padding-bottom:32px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
-footer img{height:18px;display:block}
-
+.mile i{position:absolute;left:0;top:4px;width:14px;height:16px;background:var(--rail)}
+.mile.done i{background:var(--navy)}.mile.next i{background:var(--signal)}
+.mile b{display:block;font-size:var(--fs-s);color:var(--text)}
+.mile.todo b{color:var(--text-3);font-weight:600}
+.mile span{display:block;margin-top:2px;font-size:12px;color:var(--text-3)}
+.sfi{padding:var(--s4) 0;border-top:1px solid var(--rule);display:flex;flex-direction:column;gap:var(--s2)}
+.sfi .meta{display:flex;gap:var(--s3);align-items:center;flex-wrap:wrap;font-size:12px;color:var(--text-3)}
+.sfi a{font-size:var(--fs-s);font-weight:700;line-height:1.35;color:var(--navy)}
+.sfi a:hover{color:var(--signal)}
+.sfi p{font-size:var(--fs-xs);color:var(--text-2)}
 @media (max-width:900px){.side{position:static;max-width:none}}
-@media (max-width:640px){.wrap{padding:0 20px}.nav{gap:14px;font-size:13px}.langs{padding-left:10px}.num{font-size:80px}.feedw{padding-left:30px}.feedw::before{left:6px}.news{grid-template-columns:1fr}.news .node{left:-31px}.news .pic{min-height:150px}}
-@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media (max-width:640px){.news{grid-template-columns:1fr}.news .pic{aspect-ratio:16/9}}
 </style>
 </head>
 <body>
+<a class="skip" href="#main" data-t="skip"></a>
 
-<header class="top">
+<header class="hub-top">
   <div class="wrap">
-    <a class="brand" href="../../"><img src="../../assets/jakala-logo-full.png" alt="JAKALA"><i></i><span>Braze Experts Iberia</span></a>
-    <nav class="nav" aria-label="Secciones">
-      <a class="back" href="../"><span aria-hidden="true">←</span> <span data-t="home"></span></a>
+    <a class="hub-brand" href="../"><img src="../../assets/jakala-logo-full.png" alt="JAKALA" width="76" height="20"><span>Braze Experts Iberia</span></a>
+    <nav class="hub-nav" aria-label="Secciones">
+      <a class="up" href="../"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 3L5 8l5 5"/></svg><span data-t="home"></span></a>
       <a href="../sesiones/" data-t="nav1"></a>
       <a href="../releases/" data-t="nav2"></a>
       <a href="./" aria-current="page" data-t="nav3"></a>
-      <span class="langs" role="group" aria-label="Idioma / Language">
-        <button type="button" data-lang="es">ES</button><button type="button" data-lang="en">EN</button><button type="button" data-lang="fr">FR</button><button type="button" data-lang="it">IT</button>
-      </span>
     </nav>
+    <div class="hub-langs" role="group" aria-label="Idioma / Language">
+      <button type="button" data-lang="es">ES</button><button type="button" data-lang="en">EN</button><button type="button" data-lang="fr">FR</button><button type="button" data-lang="it">IT</button>
+    </div>
   </div>
 </header>
 
-<section class="head">
-  <svg class="mesh" aria-hidden="true" style="opacity:.7"><defs><pattern id="hx" width="48" height="83" patternUnits="userSpaceOnUse"><path d="M24 0L48 13.9V41.6L24 55.4L0 41.6V13.9Z M24 55.4V83" fill="none" stroke="#dbe2f8" stroke-width="1"/></pattern></defs><rect width="100%" height="100%" fill="url(#hx)"/></svg>
+<main id="main">
+<section class="page-head">
   <div class="wrap">
     <div>
-      <span class="num" aria-hidden="true">03</span>
       <h1 data-t="title"></h1>
       <p data-t="lead"></p>
     </div>
@@ -146,10 +92,11 @@ footer img{height:18px;display:block}
   </div>
   <aside class="side" id="side"></aside>
 </div>
+</main>
 
-<footer>
+<footer class="hub-foot">
   <div class="wrap">
-    <img src="../../assets/jakala-logo-white.png" alt="JAKALA">
+    <img src="../../assets/jakala-logo-white.png" alt="JAKALA" width="61" height="16">
     <span id="src"></span>
   </div>
 </footer>
@@ -158,30 +105,30 @@ footer img{height:18px;display:block}
 let DATA = /*__ACTUALIDAD__*/null;
 
 const I18N = {
- es:{ locale:"es-ES", home:"Inicio", nav1:"01 Formación", nav2:"02 Producto", nav3:"03 Actualidad", filtersLabel:"Filtrar por categoría",
+ es:{ locale:"es-ES", home:"Inicio", skip:"Ir al contenido", nav1:"Formación", nav2:"Producto", nav3:"Actualidad", filtersLabel:"Filtrar por categoría",
   title:"Actualidad Braze", lead:"Lo más relevante alrededor de Braze, seleccionado y explicado cada semana por Braze Experts Iberia. A la derecha, el seguimiento de la compra por Salesforce.",
-  all:"Todas", why:"Por qué nos importa", read:s=>`Leer en ${s} ↗`, track:"SEGUIMIENTO", sfTitle:"Braze + Salesforce",
+  all:"Todas", why:"Por qué nos importa", read:s=>`Leer en ${s} ↗`, track:"Seguimiento", sfTitle:"Braze + Salesforce",
   cats:{producto:"Producto",mercado:"Mercado",eventos:"Eventos",corporativo:"Corporativo",casos:"Casos de cliente",salesforce:"Braze + Salesforce"},
   st:{anunciado:"Anunciado",rumoreado:"Rumoreado",disponible:"Disponible",analisis:"Análisis"},
   noData:"Todavía no hay noticias. Llegarán con la próxima selección semanal.",
   src:d=>`Selección semanal de Braze Experts Iberia · Actualizado el ${d}` },
- en:{ locale:"en-GB", home:"Home", nav1:"01 Training", nav2:"02 Product", nav3:"03 News", filtersLabel:"Filter by category",
+ en:{ locale:"en-GB", home:"Home", skip:"Skip to content", nav1:"Training", nav2:"Product", nav3:"News", filtersLabel:"Filter by category",
   title:"Braze news", lead:"The most relevant news around Braze, selected and explained every week by Braze Experts Iberia. On the right, tracking of the Salesforce acquisition.",
-  all:"All", why:"Why it matters", read:s=>`Read on ${s} ↗`, track:"TRACKING", sfTitle:"Braze + Salesforce",
+  all:"All", why:"Why it matters", read:s=>`Read on ${s} ↗`, track:"Tracking", sfTitle:"Braze + Salesforce",
   cats:{producto:"Product",mercado:"Market",eventos:"Events",corporativo:"Corporate",casos:"Customer stories",salesforce:"Braze + Salesforce"},
   st:{anunciado:"Announced",rumoreado:"Rumoured",disponible:"Available",analisis:"Analysis"},
   noData:"No news yet. It will arrive with the next weekly selection.",
   src:d=>`Weekly selection by Braze Experts Iberia · Updated on ${d}` },
- fr:{ locale:"fr-FR", home:"Accueil", nav1:"01 Formation", nav2:"02 Produit", nav3:"03 Actualités", filtersLabel:"Filtrer par catégorie",
+ fr:{ locale:"fr-FR", home:"Accueil", skip:"Aller au contenu", nav1:"Formation", nav2:"Produit", nav3:"Actualités", filtersLabel:"Filtrer par catégorie",
   title:"Actualités Braze", lead:"L'essentiel de l'actualité autour de Braze, sélectionné et expliqué chaque semaine par Braze Experts Iberia. À droite, le suivi du rachat par Salesforce.",
-  all:"Toutes", why:"Pourquoi c'est important", read:s=>`Lire sur ${s} ↗`, track:"SUIVI", sfTitle:"Braze + Salesforce",
+  all:"Toutes", why:"Pourquoi c'est important", read:s=>`Lire sur ${s} ↗`, track:"Suivi", sfTitle:"Braze + Salesforce",
   cats:{producto:"Produit",mercado:"Marché",eventos:"Événements",corporativo:"Entreprise",casos:"Cas clients",salesforce:"Braze + Salesforce"},
   st:{anunciado:"Annoncé",rumoreado:"Rumeur",disponible:"Disponible",analisis:"Analyse"},
   noData:"Pas encore d'actualités. Elles arriveront avec la prochaine sélection hebdomadaire.",
   src:d=>`Sélection hebdomadaire de Braze Experts Iberia · Mis à jour le ${d}` },
- it:{ locale:"it-IT", home:"Home", nav1:"01 Formazione", nav2:"02 Prodotto", nav3:"03 Attualità", filtersLabel:"Filtra per categoria",
+ it:{ locale:"it-IT", home:"Home", skip:"Vai al contenuto", nav1:"Formazione", nav2:"Prodotto", nav3:"Attualità", filtersLabel:"Filtra per categoria",
   title:"Attualità Braze", lead:"Le notizie più rilevanti su Braze, selezionate e spiegate ogni settimana da Braze Experts Iberia. A destra, il monitoraggio dell'acquisizione da parte di Salesforce.",
-  all:"Tutte", why:"Perché ci interessa", read:s=>`Leggi su ${s} ↗`, track:"MONITORAGGIO", sfTitle:"Braze + Salesforce",
+  all:"Tutte", why:"Perché ci interessa", read:s=>`Leggi su ${s} ↗`, track:"Monitoraggio", sfTitle:"Braze + Salesforce",
   cats:{producto:"Prodotto",mercado:"Mercato",eventos:"Eventi",corporativo:"Azienda",casos:"Casi cliente",salesforce:"Braze + Salesforce"},
   st:{anunciado:"Annunciato",rumoreado:"Indiscrezione",disponible:"Disponibile",analisis:"Analisi"},
   noData:"Ancora nessuna notizia. Arriverà con la prossima selezione settimanale.",
@@ -226,9 +173,9 @@ function renderFeed(){
   el.innerHTML=list.map((it,k)=>`<article class="news">
       <span class="node hex" aria-hidden="true"></span>${pic(it,k)}
       <div class="txt">
-        <div class="meta">${it.kind==="sf"?`<span class="pill ${esc(it.status)}">${esc(T().st[it.status]||it.status)}</span>`:`<span class="cat">${esc(T().cats[it.cat]||it.cat)}</span>`}<span>${fmt(it.date)} · ${esc(it.source||"")}</span></div>
+        <div class="meta">${it.kind==="sf"?`<span class="pill ${esc(it.status)}">${esc(T().st[it.status]||it.status)}</span>`:`<span class="cat">${esc(T().cats[it.cat]||it.cat)}</span>`}<span>${fmt(it.date)}</span><span>${esc(it.source||"")}</span></div>
         <h2>${esc(tr(it.title))}</h2>
-        <p>${it.kind==="sf"?esc(tr(it.text)):`<b>${T().why} · </b>${esc(tr(it.why))}`}</p>
+        <p>${it.kind==="sf"?esc(tr(it.text)):`<b>${T().why}.</b> ${esc(tr(it.why))}`}</p>
         ${it.url?`<a class="go" href="${esc(it.url)}" target="_blank" rel="noopener">${T().read(esc(it.source||"la fuente"))}</a>`:""}
       </div></article>`).join("");
 }
@@ -244,11 +191,11 @@ function renderAll(){
   document.documentElement.lang=LANG;
   document.querySelectorAll("[data-t]").forEach(el=>el.textContent=T()[el.dataset.t]);
   document.querySelectorAll("[data-t-aria]").forEach(el=>el.setAttribute("aria-label",T()[el.dataset.tAria]));
-  document.querySelectorAll(".langs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===LANG));
+  document.querySelectorAll(".hub-langs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===LANG));
   document.getElementById("src").textContent=DATA&&DATA.updated?T().src(fmt(DATA.updated)):"";
   renderFilters(); renderFeed(); renderSide();
 }
-document.querySelectorAll(".langs button").forEach(b=>b.onclick=()=>{LANG=b.dataset.lang;try{localStorage.setItem("blt-lang",LANG);}catch(e){}renderAll();});
+document.querySelectorAll(".hub-langs button").forEach(b=>b.onclick=()=>{LANG=b.dataset.lang;try{localStorage.setItem("blt-lang",LANG);}catch(e){}renderAll();});
 renderAll();
 if(!DATA) fetch("../../data/actualidad.json").then(r=>r.json()).then(j=>{DATA=j;renderAll();}).catch(()=>{});
 </script>

@@ -1,6 +1,6 @@
 {
  "_ayuda": "Actualidad Braze. Lo prepara Claude cada semana. noticias: cat = producto | casos | mercado | eventos | corporativo. salesforce.items: status = anunciado | rumoreado | disponible | analisis. hitos: state = done | next | todo. Deja image vacío: el robot busca la imagen oficial de la fuente (solo braze.com y salesforce.com). source: nombre corto y neutro de la fuente (Braze Blog, Business Wire, Salesforce, CIO.com…).",
- "updated": "2026-12-01",
+ "updated": "2026-12-05",
  "noticias": [
   {
    "date": "2026-11-30",
@@ -249,6 +249,25 @@
    }
   ],
   "items": [
+   {
+    "date": "2026-12-04",
+    "status": "analisis",
+    "source": "MKSE (Martech Weekly)",
+    "url": "https://www.mkse.com/71-procent-av-kunderna-vill-byta-bort-braze-efter-salesforce-forvarv/2026/12/04",
+    "image": "",
+    "title": {
+     "es": "Encuesta: parte de los clientes de Braze y de SFMC estudian alternativas tras la compra",
+     "en": "Survey: some Braze and SFMC customers are weighing alternatives after the deal",
+     "fr": "Enquête : une partie des clients de Braze et SFMC étudient des alternatives après le rachat",
+     "it": "Sondaggio: parte dei clienti Braze e SFMC valuta alternative dopo l'acquisizione"
+    },
+    "text": {
+     "es": "Martech Weekly (42 clientes): 71% de los de Braze y 50% de los de SFMC miran alternativas por miedo a subidas de precio y lock-in. Muestra pequeña; anticipa estas dudas en renovaciones.",
+     "en": "Martech Weekly (42 customers): 71% of Braze and 50% of SFMC respondents are looking at alternatives over pricing and lock-in fears. Small sample; expect these questions at renewals.",
+     "fr": "Martech Weekly (42 clients) : 71 % des clients Braze et 50 % des clients SFMC regardent des alternatives (craintes sur les prix et le verrouillage). Petit échantillon ; anticipez ces questions aux renouvellements.",
+     "it": "Martech Weekly (42 clienti): il 71% dei clienti Braze e il 50% di quelli SFMC valuta alternative per timori su prezzi e lock-in. Campione ridotto; prevedere queste domande ai rinnovi."
+    }
+   },
    {
     "date": "2026-11-30",
     "status": "anunciado",

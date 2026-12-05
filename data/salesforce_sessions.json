@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-04T07:19:54+01:00",
+ "updated": "2026-12-05T07:16:04+01:00",
  "source": "https://www.salesforce.com/events/webinars/",
  "timezone": "Europe/Madrid",
- "count": 30,
+ "count": 31,
  "events": [
   {
    "title": "Turning AI Agents into Marketing Teammates",
@@ -273,6 +273,20 @@
    "edition": "global",
    "products": [
     "Commerce Cloud"
+   ],
+   "industries": []
+  },
+  {
+   "title": "The 2-Week IT Service Playbook",
+   "description": "See how Astroff went live in two weeks with an employee agent in Slack answering everyday IT questions so a small team could stay focused on building the platform its students need. Join us to see how they did it and how you can start just as fast.",
+   "start": "2027-01-07T18:00:00+01:00",
+   "end": "2027-01-07T19:00:00+01:00",
+   "duration": 60,
+   "url": "https://www.salesforce.com/events/webinars/two-week-it-service-playbook/",
+   "lang": "en",
+   "edition": "global",
+   "products": [
+    "Service Cloud"
    ],
    "industries": []
   },
